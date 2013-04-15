@@ -1,3 +1,7 @@
+## What is the version of the JDK to use ?
+
+WUIC library is currently compiled with the JDK v1.6u31 !
+
 ## What J2EE server can I use ?
 
 WUIC is designed to be used on any kind of servlet container. However, not all of them have been tested. You can follow the state of the tests [here](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers) 
