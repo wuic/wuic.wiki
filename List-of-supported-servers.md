@@ -35,12 +35,12 @@ If the version appears explicitly, it means that WUIC has been tested under it. 
     <td>CentOS</td>
   </tr>
   <tr>
-    <td>Version -1</td>
+    <td><b>Version -1</b></td>
     <td>7</td>
     <td></td>
   </tr>
   <tr>
-    <td>Last version</td>
+    <td><b>Last version</b></td>
     <td></td>
     <td>6</td>
   </tr>
