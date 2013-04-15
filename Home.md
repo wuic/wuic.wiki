@@ -12,7 +12,3 @@ The purpose of WUIC is to help the developer to automate as much as possible the
 ## Quick start
 
 comming soon...
-
-## Design & architecture
-
-comming soon...
