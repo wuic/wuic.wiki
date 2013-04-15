@@ -1,0 +1,3 @@
+A WuicResource is the representation of any resource defined in a group. The interface just provide an openStream-method used to read the resource and an hasChanged-method helping for caching consideration.
+
+Behind the scene, a WuicResource could hide a file exposed through FTP, HTTP, in the classpath or direclty in the deployed webapp. The concept allow WUIC to integrate any file accessing it using any kind of protocol.
