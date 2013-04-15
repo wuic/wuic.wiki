@@ -9,8 +9,6 @@ However, people do not apply those good practices. The truth is that it is a too
 
 The purpose of WUIC is to help the developer to automate as much as possible these tasks with the maximum of flexibility to guarantee that the device will not be deprecated in the future.
 
-## License (see license [here](https://github.com/gdrouet/wuic/wiki/License))
-
 ## Quick start
 
 comming soon...
