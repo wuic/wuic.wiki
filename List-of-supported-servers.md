@@ -22,7 +22,7 @@ If the version appears explicitely, it means that WUIC has been tested under it.
     <td></td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>7</td>
     <td></td>
   </tr>
   <tr>
@@ -35,6 +35,6 @@ If the version appears explicitely, it means that WUIC has been tested under it.
     <td></td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>6</td>
   </tr>
 </table>
