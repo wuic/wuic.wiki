@@ -1,5 +1,3 @@
-## Getting started guide
-
 This guide will show you how to integrate the WUIC library inside your project and how you can configure it.
 
 ### Prerequities
