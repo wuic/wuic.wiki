@@ -5,11 +5,11 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
 <table>
   <tr>
     <td>Root</td>
-    <td>Level 0</td>
-    <td>Level 1</td>
-    <td>Level 2</td>
-    <td>Level 3</td>
-    <td>Level 4</td>
+    <td>L. 0</td>
+    <td>L. 1</td>
+    <td>L. 2</td>
+    <td>L. 3</td>
+    <td>L. 4</td>
     <td>Description</td>
   </tr>
   <tr>
@@ -32,7 +32,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   </tr>
   <tr>
     <td>|</td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>factory</td>
     <td></td>
     <td></td>
@@ -42,7 +42,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td>|</td>
     <td></td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>properties</td>
     <td></td>
     <td></td>
@@ -52,22 +52,22 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|</td>
     <td></td>
     <td></td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>property</td>
     <td></td>
-    <td></td>
+    <td>A property used to initialize the factory. Defines a 'key' attribute.</td>
   </tr>
   <tr>
     <td>|</td>
     <td></td>
     <td></td>
     <td></td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>value</td>
-    <td></td>
+    <td>The property's value</td>
   </tr>
   <tr>
-    <td>|_____</td>
+    <td>|___</td>
     <td>groups</td>
     <td></td>
     <td></td>
@@ -77,7 +77,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   </tr>
   <tr>
     <td>|</td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>group</td>
     <td></td>
     <td></td>
@@ -87,7 +87,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td>|</td>
     <td></td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>resource</td>
     <td></td>
     <td></td>
@@ -97,13 +97,13 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|</td>
     <td></td>
     <td></td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>value</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td>|_____</td>
+    <td>|___</td>
     <td>configurations</td>
     <td></td>
     <td></td>
@@ -113,7 +113,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   </tr>
   <tr>
     <td>|</td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>configuration</td>
     <td></td>
     <td></td>
@@ -123,7 +123,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td>|</td>
     <td></td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>aggregate</td>
     <td></td>
     <td></td>
@@ -133,7 +133,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|</td>
     <td></td>
     <td>|</td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>value</td>
     <td></td>
     <td></td>
@@ -141,7 +141,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td>|</td>
     <td></td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>compress</td>
     <td></td>
     <td></td>
@@ -151,7 +151,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|</td>
     <td></td>
     <td>|</td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>value</td>
     <td></td>
     <td></td>
@@ -159,7 +159,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td>|</td>
     <td></td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>cache</td>
     <td></td>
     <td></td>
@@ -169,7 +169,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|</td>
     <td></td>
     <td>|</td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>value</td>
     <td></td>
     <td></td>
@@ -177,7 +177,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td>|</td>
     <td></td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>charset</td>
     <td></td>
     <td></td>
@@ -187,13 +187,13 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|</td>
     <td></td>
     <td></td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>value</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td>|_____</td>
+    <td>|___</td>
     <td>engines</td>
     <td></td>
     <td></td>
@@ -203,7 +203,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   </tr>
   <tr>
     <td>|</td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>engine</td>
     <td></td>
     <td></td>
@@ -211,7 +211,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td></td>
   </tr>
   <tr>
-    <td>|_____</td>
+    <td>|___</td>
     <td>requests</td>
     <td></td>
     <td></td>
@@ -221,7 +221,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   </tr>
   <tr>
     <td></td>
-    <td>|_____</td>
+    <td>|___</td>
     <td>request</td>
     <td></td>
     <td></td>
@@ -231,11 +231,10 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td></td>
     <td></td>
-    <td>|____</td>
+    <td>|___</td>
     <td>engine-ref</td>
     <td></td>
     <td></td>
     <td></td>
   </tr>
 </table>
-
