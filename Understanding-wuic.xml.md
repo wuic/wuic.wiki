@@ -1,13 +1,16 @@
 ####<font color="red">This page is the target description of how the wuic.xml will be deisgned in the v0.4.0 of the project !
 
+The table bellow describes each tag and their hierarchy in the wuic.xml file :
+
 <table>
   <tr>
-    <td>Root tag</td>
-    <td>Level 0 tag</td>
-    <td>Level 1 tag</td>
-    <td>Level 2 tag</td>
-    <td>Level 3 tag</td>
-    <td>Level 4 tag</td>
+    <td>Root</td>
+    <td>Level 0</td>
+    <td>Level 1</td>
+    <td>Level 2</td>
+    <td>Level 3</td>
+    <td>Level 4</td>
+    <td>Description</td>
   </tr>
   <tr>
     <td>wuic</td>
@@ -16,6 +19,7 @@
     <td></td>
     <td></td>
     <td></td>
+    <td>Root tag. Nothing else.</td>
   </tr>
   <tr>
     <td>|_____</td>
@@ -24,6 +28,7 @@
     <td></td>
     <td></td>
     <td></td>
+    <td>The WuicResource factories usable in the context.</td>
   </tr>
   <tr>
     <td>|</td>
@@ -32,6 +37,7 @@
     <td></td>
     <td></td>
     <td></td>
+    <td>Each factory creates a WuicResource thanks to a String representing its path.</td>
   </tr>
   <tr>
     <td>|</td>
@@ -40,6 +46,7 @@
     <td>properties</td>
     <td></td>
     <td></td>
+    <td>Factory's specific properties used to build new instances.</td>
   </tr>
   <tr>
     <td>|</td>
@@ -47,6 +54,7 @@
     <td></td>
     <td>|_____</td>
     <td>property</td>
+    <td></td>
     <td></td>
   </tr>
   <tr>
@@ -56,10 +64,12 @@
     <td></td>
     <td>|_____</td>
     <td>value</td>
+    <td></td>
   </tr>
   <tr>
     <td>|_____</td>
     <td>groups</td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
@@ -72,12 +82,14 @@
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>|</td>
     <td></td>
     <td>|_____</td>
     <td>resource</td>
+    <td></td>
     <td></td>
     <td></td>
   </tr>
@@ -88,10 +100,12 @@
     <td>|_____</td>
     <td>value</td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>|_____</td>
     <td>configurations</td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
@@ -104,12 +118,14 @@
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>|</td>
     <td></td>
     <td>|_____</td>
     <td>aggregate</td>
+    <td></td>
     <td></td>
     <td></td>
   </tr>
@@ -119,6 +135,7 @@
     <td>|</td>
     <td>|_____</td>
     <td>value</td>
+    <td></td>
     <td></td>
   </tr>
   <tr>
@@ -128,6 +145,7 @@
     <td>compress</td>
     <td></td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>|</td>
@@ -135,6 +153,7 @@
     <td>|</td>
     <td>|_____</td>
     <td>value</td>
+    <td></td>
     <td></td>
   </tr>
   <tr>
@@ -144,6 +163,7 @@
     <td>cache</td>
     <td></td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>|</td>
@@ -151,6 +171,7 @@
     <td>|</td>
     <td>|_____</td>
     <td>value</td>
+    <td></td>
     <td></td>
   </tr>
   <tr>
@@ -160,6 +181,7 @@
     <td>charset</td>
     <td></td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>|</td>
@@ -168,10 +190,12 @@
     <td>|_____</td>
     <td>value</td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>|_____</td>
     <td>engines</td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
@@ -184,10 +208,12 @@
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>|_____</td>
     <td>requests</td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
@@ -200,6 +226,7 @@
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td></td>
@@ -208,7 +235,7 @@
     <td>engine-ref</td>
     <td></td>
     <td></td>
+    <td></td>
   </tr>
-
 </table>
 
