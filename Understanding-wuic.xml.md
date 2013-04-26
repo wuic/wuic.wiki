@@ -14,7 +14,12 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   </tr>
   <tr>
     <td>wuic</td>
-    <td collspan="6">Root tag. Nothing else.</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>Root tag. Nothing else.</td>
   </tr>
   <tr>
     <td>|_____</td>
