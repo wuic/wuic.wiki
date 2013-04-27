@@ -1,16 +1,16 @@
-# Tutorials
+## Tutorials
  * [Get started guide](https://github.com/gdrouet/wuic/wiki/Get-started-guide)
 
-# References
+## References
  * [List of supported servers](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers)
  * [License](https://github.com/gdrouet/wuic/wiki/License)
  * [FAQ](https://github.com/gdrouet/wuic/wiki/FAQ)
 
-# Design
+## Design
  * [Group](https://github.com/gdrouet/wuic/wiki/Group)
  * [WuicResource](https://github.com/gdrouet/wuic/wiki/WuicResource)
  * [Engine](https://github.com/gdrouet/wuic/wiki/Engine)
 
-# API
+## API
 * [Understanding wuic.xml](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml)
 * [Javadoc](http://gdrouet.github.io/wuic/apidocs/)
