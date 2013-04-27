@@ -9,8 +9,6 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>L. 1</td>
     <td>L. 2</td>
     <td>L. 3</td>
-    <td>L. 4</td>
-    <td>Description</td>
   </tr>
   <tr>
     <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wuic">wuic</a></td>
@@ -18,13 +16,10 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td></td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
   </tr>
   <tr>
     <td>|_____</td>
-    <td>factories</td>
-    <td></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#factories">factories</a></td>
     <td></td>
     <td></td>
     <td></td>
@@ -33,8 +28,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td>|</td>
     <td>|___</td>
-    <td>factory</td>
-    <td></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#factory">factory</a></td>
     <td></td>
     <td></td>
     <td>Each factory creates a WuicResource thanks to a String representing its path.</td>
@@ -43,8 +37,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|</td>
     <td></td>
     <td>|___</td>
-    <td>properties</td>
-    <td></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#properties">properties</a> </td>
     <td></td>
     <td>Factory's specific properties used to build new instances.</td>
   </tr>
@@ -53,24 +46,12 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td></td>
     <td></td>
     <td>|___</td>
-    <td>property</td>
-    <td></td>
-    <td>A property used to initialize the factory. Defines a 'key' attribute.</td>
-  </tr>
-  <tr>
-    <td>|</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td>|___</td>
-    <td>value</td>
-    <td>The property's value</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#property">property</a></td>
+    <td>A property used to initialize the factory. Defines a 'key' and a 'value' attributes.</td>
   </tr>
   <tr>
     <td>|___</td>
-    <td>groups</td>
-    <td></td>
-    <td></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#groups">groups</a></td>
     <td></td>
     <td></td>
     <td></td>
@@ -78,45 +59,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td>|</td>
     <td>|___</td>
-    <td>group</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>|</td>
-    <td></td>
-    <td>|___</td>
-    <td>resource</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>|</td>
-    <td></td>
-    <td></td>
-    <td>|___</td>
-    <td>value</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>|___</td>
-    <td>configurations</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>|</td>
-    <td>|___</td>
-    <td>configuration</td>
-    <td></td>
-    <td></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#group">group</a></td>
     <td></td>
     <td></td>
   </tr>
@@ -124,79 +67,13 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|</td>
     <td></td>
     <td>|___</td>
-    <td>aggregate</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#resource">ressource</a></td>
     <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>|</td>
-    <td></td>
-    <td>|</td>
-    <td>|___</td>
-    <td>value</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>|</td>
-    <td></td>
-    <td>|___</td>
-    <td>compress</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>|</td>
-    <td></td>
-    <td>|</td>
-    <td>|___</td>
-    <td>value</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>|</td>
-    <td></td>
-    <td>|___</td>
-    <td>cache</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>|</td>
-    <td></td>
-    <td>|</td>
-    <td>|___</td>
-    <td>value</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>|</td>
-    <td></td>
-    <td>|___</td>
-    <td>charset</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>|</td>
-    <td></td>
-    <td></td>
-    <td>|___</td>
-    <td>value</td>
-    <td></td>
-    <td></td>
+    <td>The resource defines eventually a specific factory attribute. Also has the path which allow to access it has child</td>
   </tr>
   <tr>
     <td>|___</td>
-    <td>engines</td>
-    <td></td>
-    <td></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#configurations">configurations</a></td>
     <td></td>
     <td></td>
     <td></td>
@@ -204,17 +81,54 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td>|</td>
     <td>|___</td>
-    <td>engine</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#configuration">configuration</a></td>
     <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>|</td>
+    <td></td>
+    <td>|___</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#aggregate">aggregate</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>|</td>
+    <td></td>
+    <td>|___</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#compress">compress</a></td>
+    <td></td>
+  <tr>
+    <td>|</td>
+    <td></td>
+    <td>|___</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#cache">cache</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>|</td>
+    <td></td>
+    <td>|___</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#charset">charset</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>|___</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#engines">engines</a></td>
     <td></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
+    <td>|</td>
     <td>|___</td>
-    <td>requests</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#engine">engine</a></td>
     <td></td>
     <td></td>
+  </tr>
+  <tr>
+    <td>|___</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#requests">requests</a></td>
     <td></td>
     <td></td>
     <td></td>
@@ -222,9 +136,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td></td>
     <td>|___</td>
-    <td>request</td>
-    <td></td>
-    <td></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#request">request</a></td>
     <td></td>
     <td></td>
   </tr>
@@ -232,9 +144,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td></td>
     <td></td>
     <td>|___</td>
-    <td>engine-ref</td>
-    <td></td>
-    <td></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#engine-ref">engine-ref</a></td>
     <td></td>
   </tr>
 </table>
