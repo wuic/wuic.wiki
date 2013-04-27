@@ -1,4 +1,25 @@
 # Home
 ## Introduction
 
-Don't forget read the [website](http://gdrouet.github.io/wuic/) !
+Don't forget to take a look at the [website](http://gdrouet.github.io/wuic/), you will find several informations and of course the introduction to WUIC !
+
+## Caution
+
+<font color="red">Some page have been written for the next [major release](https://github.com/gdrouet/wuic/issues?labels=0.4.0&page=1&state=open) of WUIC. They don't match with the actual features of the official release.</font>
+
+## Tutorials
+ * [Get started guide](https://github.com/gdrouet/wuic/wiki/Get-started-guide)
+
+## References
+ * [List of supported servers](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers)
+ * [License](https://github.com/gdrouet/wuic/wiki/License)
+ * [FAQ](https://github.com/gdrouet/wuic/wiki/FAQ)
+
+## Design
+ * [Group](https://github.com/gdrouet/wuic/wiki/Group)
+ * [WuicResource](https://github.com/gdrouet/wuic/wiki/WuicResource)
+ * [Engine](https://github.com/gdrouet/wuic/wiki/Engine)
+
+## API
+* [Understanding wuic.xml](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml)
+* [Javadoc](http://gdrouet.github.io/wuic/apidocs/)
