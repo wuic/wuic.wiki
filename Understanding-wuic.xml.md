@@ -196,7 +196,7 @@ The resources are the compositions of the group.
 
 #### resource
 
-The resource defines eventually a specific builder attribute. Also hold the path which allow to access it has child node. A group could also be considered as a resource in order to compose your group with other groups.
+The resource defines eventually a specific builder attribute. Also hold the path which allow to access it has child node. A group could also be considered as a resource in order to compose your group with other groups. Finally, you ca, represent a set of resources with the regex attribute (false by default).
 
 ```xml
 <wuic>
@@ -204,6 +204,7 @@ The resource defines eventually a specific builder attribute. Also hold the path
         <group id="common-js" defaultBuilder="classPathBuilder">
             <resources>
                 <resource>/js/common.js</resource>
+                <resource regex="true">/js/misc/*.js</resource>
             </resources>
         </group>
         <group id="homepage-js" defaultBuilder="http-resource-builder">
