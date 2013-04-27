@@ -13,4 +13,5 @@
 
 ## API
 * [Understanding wuic.xml](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml)
+* [Core API](https://github.com/gdrouet/wuic/wiki/Core-API)
 * [Javadoc](http://gdrouet.github.io/wuic/apidocs/)
