@@ -173,7 +173,7 @@ Each builder creates a WuicResourceFactory thanks to a set of properties. When a
 ```xml
 <wuic>
     <builders>
-        <builder id="http-resource-builder" class="com.github.wuic.core.resource.impl.HttpWuicResourcebuilder">
+        <builder id="http-resource-builder" class="com.github.wuic.core.resource.impl.HttpWuicResourceBuilder">
             ...
         <builder>
     </builders>
