@@ -309,11 +309,61 @@ A configuration is always identified by an ID to be referenced at runtime. Also 
 
 #### charset
 
+The configuration tells through this property the charset to use when parsing text resources. Default is UTF-8.
+
+```xml
+<wuic>
+   <configurations>
+       <configuration id="production-js" type="JAVASCRIPT">
+           <charset>UTF-8</charset>
+       </configuration>
+   </configurations>
+</wuic>
+```
+
 #### cache
+
+The configuration indicates through this property to engines which support caching if it should cache or not. Default value is true.
+
+```xml
+<wuic>
+   <configurations>
+       <configuration id="production-js" type="JAVASCRIPT">
+           <cache>true</cache>
+       </configuration>
+   </configurations>
+</wuic>
+```
 
 #### aggregate
 
+
+The configuration indicates through this property to engines which support aggregation if it should aggregateor not. Default value is true.
+
+```xml
+<wuic>
+   <configurations>
+       <configuration id="production-js" type="JAVASCRIPT">
+           <aggregate>true</aggregate>
+       </configuration>
+   </configurations>
+</wuic>
+```
+
 #### compress
+
+
+The configuration indicates through this property to engines which support compression if it should compress or not. Default value is true.
+
+```xml
+<wuic>
+   <configurations>
+       <configuration id="production-js" type="JAVASCRIPT">
+           <compress>true</compress>
+       </configuration>
+   </configurations>
+</wuic>
+```
 
 #### engines
 
