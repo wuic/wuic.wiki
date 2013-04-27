@@ -67,24 +67,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|</td>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#aggregate">aggregate</a></td>
-  </tr>
-  <tr>
-    <td>|</td>
-    <td></td>
-    <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#compress">compress</a></td>
-  <tr>
-    <td>|</td>
-    <td></td>
-    <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#cache">cache</a></td>
-  </tr>
-  <tr>
-    <td>|</td>
-    <td></td>
-    <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#charset">charset</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#param">param</a></td>
   </tr>
   <tr>
     <td>|_________</td>
@@ -248,74 +231,28 @@ Defines all the configurations you want to apply when parsing a group of resourc
 
 #### configuration
 
-A configuration is always identified by an ID to be referenced at runtime. Also defines the 'type' of resource it will support. Possible values :
-* JAVASCRIPT
-* CSS
-* SPRITE
+A configuration is always identified by an ID to be referenced at runtime.
 
 ```xml
 <wuic>
    <configurations>
-       <configuration id="production-js" type="JAVASCRIPT">
+       <configuration id="production-js">
            ...
        </configuration>
    </configurations>
 </wuic>
 ```
 
-#### charset
+#### param
 
-The configuration tells through this property the charset to use when parsing text resources. Default is UTF-8.
-
-```xml
-<wuic>
-   <configurations>
-       <configuration id="production-js" type="JAVASCRIPT">
-           <charset>UTF-8</charset>
-       </configuration>
-   </configurations>
-</wuic>
-```
-
-#### cache
-
-The configuration indicates through this property to engines which support caching if it should cache or not. Default value is true.
+The configuration indicates through a set of parameters the expected behaviour of each engine.
 
 ```xml
 <wuic>
    <configurations>
-       <configuration id="production-js" type="JAVASCRIPT">
-           <cache>true</cache>
-       </configuration>
-   </configurations>
-</wuic>
-```
-
-#### aggregate
-
-
-The configuration indicates through this property to engines which support aggregation if it should aggregateor not. Default value is true.
-
-```xml
-<wuic>
-   <configurations>
-       <configuration id="production-js" type="JAVASCRIPT">
-           <aggregate>true</aggregate>
-       </configuration>
-   </configurations>
-</wuic>
-```
-
-#### compress
-
-
-The configuration indicates through this property to engines which support compression if it should compress or not. Default value is true.
-
-```xml
-<wuic>
-   <configurations>
-       <configuration id="production-js" type="JAVASCRIPT">
-           <compress>true</compress>
+       <configuration id="production-js">
+           <param key="c.g.wuic.engine.cache">true</param>
+           <param key="c.g.wuic.engine.charset">UTF-8</param>
        </configuration>
    </configurations>
 </wuic>
@@ -375,7 +312,6 @@ A RequestFactory builder is always identified by an unique ID to be referenced s
 #### engine-factory-builder-ref
 
 Referenced to an EngineFactory builder. Order of declaration in the RequestFactory builder will be kept when created Engine will be chained.
-
 
 ```xml
 <wuic>
