@@ -280,7 +280,32 @@ The resource defines eventually a specific builder attribute. Also hold the path
 
 #### configurations
 
+Defines all the configurations you want to apply when parsing a group of resources.
+
+```xml
+<wuic>
+   <configurations>
+       ...
+   </configurations>
+</wuic>
+```
+
 #### configuration
+
+A configuration is always identified by an ID to be referenced at runtime. Also defines the 'type' of resource it will support. Possible values :
+* JAVASCRIPT
+* CSS
+* SPRITE
+
+```xml
+<wuic>
+   <configurations>
+       <configuration id="production-js" type="JAVASCRIPT">
+           ...
+       </configuration>
+   </configurations>
+</wuic>
+```
 
 #### charset
 
