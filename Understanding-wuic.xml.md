@@ -23,7 +23,6 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td></td>
     <td></td>
     <td></td>
-    <td>The WuicResource factories usable in the context.</td>
   </tr>
   <tr>
     <td>|</td>
@@ -31,7 +30,6 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#factory">factory</a></td>
     <td></td>
     <td></td>
-    <td>Each factory creates a WuicResource thanks to a String representing its path.</td>
   </tr>
   <tr>
     <td>|</td>
@@ -39,7 +37,6 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|___</td>
     <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#properties">properties</a> </td>
     <td></td>
-    <td>Factory's specific properties used to build new instances.</td>
   </tr>
   <tr>
     <td>|</td>
@@ -47,7 +44,6 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td></td>
     <td>|___</td>
     <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#property">property</a></td>
-    <td>A property used to initialize the factory. Defines a 'key' and a 'value' attributes.</td>
   </tr>
   <tr>
     <td>|___</td>
@@ -69,7 +65,6 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|___</td>
     <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#resource">ressource</a></td>
     <td></td>
-    <td>The resource defines eventually a specific factory attribute. Also has the path which allow to access it has child</td>
   </tr>
   <tr>
     <td>|___</td>
@@ -152,3 +147,49 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
 ### wuic
 
 Root tag. Nothing else.
+
+### factories
+
+The WuicResource factories usable in the context.
+
+### factory
+
+Each factory creates a WuicResource thanks to a String representing its path.
+
+### properties
+
+Factory's specific properties used to build new instances.
+
+#### property
+
+A property used to initialize the factory. Defines a 'key' and a 'value' attributes.
+
+#### groups
+
+#### group
+
+#### resources
+
+The resource defines eventually a specific factory attribute. Also has the path which allow to access it has child
+
+#### configurations
+
+#### configuration
+
+#### charset
+
+#### cache
+
+#### aggregate
+
+#### compress
+
+#### engines
+
+#### engine
+
+#### requests
+
+#### request
+
+#### engine-ref
