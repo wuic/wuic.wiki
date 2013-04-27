@@ -19,7 +19,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   </tr>
   <tr>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#builders">builders</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#resource-factory-builders">resource-factory-builders</a></td>
     <td></td>
     <td></td>
     <td></td>
@@ -27,7 +27,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td>|</td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#builder">builder</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#resource-factory-builder">resource-factory-builder</a></td>
     <td></td>
     <td></td>
   </tr>
@@ -109,7 +109,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   </tr>
   <tr>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#engines">engines</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#engine-factory-builders">engine-factory-builders</a></td>
     <td></td>
     <td></td>
     <td></td>
@@ -117,13 +117,13 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td>|</td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#engine">engine</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#engine-factory-builder">engine-factory-builder</a></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#requests">requests</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#request-factory-builders">request-factory-builders</a></td>
     <td></td>
     <td></td>
     <td></td>
@@ -131,7 +131,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#request">request</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#request-factory-builder">request-factory-builder</a></td>
     <td></td>
     <td></td>
   </tr>
@@ -139,7 +139,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td></td>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#engine-ref">engine-ref</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#engine-factory-builder-ref">engine-factory-builder-ref</a></td>
     <td></td>
   </tr>
 </table>
@@ -154,29 +154,29 @@ This is simply the root tag, [nothing else matter](http://www.youtube.com/watch?
 </wuic>
 ```
 
-### builders
+### resource-factory-builders
 
 The WuicResourceFactory builders usable in the context. Each builder will be usable from the [group](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#group) or [resource](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#resource) tag.
 
 ```xml
 <wuic>
-    <builders>
+    <resource-factory-builders>
         ...
-    </builders>
+    </resource-factory-builders>
 </wuic>
 ```
 
-### builder
+### resource-factory-builder
 
 Each builder creates a WuicResourceFactory thanks to a set of properties. When a factory is created, it is used to build WuicResource thanks to a String represention of its path. Defines an unique ID to be referenced somewhere else. Also declares the class name as a 'class' attribute.
 
 ```xml
 <wuic>
-    <builders>
-        <builder id="http-resource-builder" class="com.github.wuic.core.resource.impl.HttpWuicResourceBuilder">
+    <resource-factory-builders>
+        <resource-factory-builder id="http-resource-builder" class="com.github.wuic.resource.impl.HttpWuicResourceBuilder">
             ...
-        <builder>
-    </builders>
+        <resource-factory-builder>
+    </resource-factory-builders>
 </wuic>
 ```
 
@@ -186,13 +186,13 @@ builder's specific properties used to build new instances. Each property is rela
 
 ```xml
 <wuic>
-    <builders>
-        <builder id="http-resource-builder" class="com.github.wuic.core.resource.impl.HttpWuicResourcebuilder">
+    <resource-factory-builders>
+        <resource-factory-builder id="http-resource-builder" class="com.github.wuic.resource.impl.HttpWuicResourcebuilder">
             <properties>
                 ...
             </properties>
-        <builder>
-    </builders>
+        <resource-factory-builder>
+    </resource-factory-builders>
 </wuic>
 ```
 
@@ -202,14 +202,14 @@ A property used to initialize the builder. Defines a 'key' attribute and a 'valu
 
 ```xml
 <wuic>
-    <builders>
-        <builder id="http-resource-builder" class="com.github.wuic.core.resource.impl.HttpWuicResourcebuilder">
+    <resource-factory-builders>
+        <resource-factory-builder id="http-resource-builder" class="com.github.wuic.resource.impl.HttpWuicResourcebuilder">
             <properties>
                 <property key="c.g.wuic.httpUserName">user</property>
                 <property key="c.g.wuic.httpUserPassword">password</property>
             </properties>
-        <builder>
-    </builders>
+        <resource-factory-builder>
+    </resource-factory-builders>
 </wuic>
 ```
 
@@ -365,12 +365,68 @@ The configuration indicates through this property to engines which support compr
 </wuic>
 ```
 
-#### engines
+#### engine-factory-builders
 
-#### engine
+Defines the WuicEngineFactory builders usable in any request.
 
-#### requests
+```xml
+<wuic>
+   <engine-factory-builders>
+       ...
+   </engine-factory-builders>
+</wuic>
+```
 
-#### request
+#### engine-factory-builder
 
-#### engine-ref
+A WuicEngineFactoryBuilder is always identified by an unique ID to be referenced somewhere else. Also
+defines the class to be instanciated.
+
+```xml
+<wuic>
+   <engine-factory-builders>
+       <engine-factory-builders id="yuicomspressor-js" class="com.github.wuic.engine.impl.yuicompressor.YuiCompressorEngineFactoryBuilder" />
+   </engine-factory-builders>
+</wuic>
+```
+
+#### request-factory-builders
+
+Defines all the RequestFactory builders to usable when performing a invokation of a set of engines to parse a group of resources.
+
+```xml
+<wuic>
+   <request-factory-builders>
+       ...
+   </request-factory-builders>
+</wuic>
+```
+
+#### request-factory-builder
+
+A RequestFactory builder is always identified by an unique ID to be referenced somewhere else.
+
+```xml
+<wuic>
+   <request-factory-builders>
+       <request-factory-builder id="js-request">
+           ...
+       </request-factory-builder>
+   </request-factory-builders>
+</wuic>
+```
+
+#### engine-factory-builder-ref
+
+Referenced to an EngineFactory builder. Order of declaration in the RequestFactory builder will be kept when created Engine will be chained.
+
+
+```xml
+<wuic>
+   <request-factory-builders>
+       <request-factory-builder id="js-request">
+           <engine-factory-builder-ref>yuicompressor-js</engine-factory-builder-ref>
+       </request-factory-builder>
+   </request-factory-builders>
+</wuic>
+```
