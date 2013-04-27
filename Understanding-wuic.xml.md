@@ -425,6 +425,7 @@ Referenced to an EngineFactory builder. Order of declaration in the RequestFacto
 <wuic>
    <request-factory-builders>
        <request-factory-builder id="js-request">
+           <engine-factory-builder-ref>ehcache</engine-factory-builder-ref>
            <engine-factory-builder-ref>yuicompressor-js</engine-factory-builder-ref>
        </request-factory-builder>
    </request-factory-builders>
