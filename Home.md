@@ -5,7 +5,7 @@ Don't forget to take a look at the [website](http://gdrouet.github.io/wuic/), yo
 
 ## Caution
 
-<font color="red">Some pages have been written for the next [major release](https://github.com/gdrouet/wuic/issues?labels=0.4.0&page=1&state=open) of WUIC. They don't match with the actual features of the official release.</font>
+<font color="red">Some pages have been written for the next [major release](https://github.com/gdrouet/wuic/issues?labels=0.4.0&page=1&state=open) of WUIC. They don't match with the actual features of the official release. You will find a warning at the beginning of every concerned pages.</font>
 
 ## Tutorials
  * [Get started guide](https://github.com/gdrouet/wuic/wiki/Get-started-guide)
