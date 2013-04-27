@@ -10,3 +10,7 @@
  * [Group](https://github.com/gdrouet/wuic/wiki/Group)
  * [WuicResource](https://github.com/gdrouet/wuic/wiki/WuicResource)
  * [Engine](https://github.com/gdrouet/wuic/wiki/Engine)
+
+# API
+[Understanding wuic.xml](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml)
+[Javadoc](http://gdrouet.github.io/wuic/apidocs/)
