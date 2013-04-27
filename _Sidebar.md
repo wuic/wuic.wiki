@@ -12,5 +12,5 @@
  * [Engine](https://github.com/gdrouet/wuic/wiki/Engine)
 
 # API
-[Understanding wuic.xml](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml)
-[Javadoc](http://gdrouet.github.io/wuic/apidocs/)
+* [Understanding wuic.xml](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml)
+* [Javadoc](http://gdrouet.github.io/wuic/apidocs/)
