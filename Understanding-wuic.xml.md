@@ -243,6 +243,7 @@ A group is identified by an unique ID and must defines a builder to use by defau
 
 The resources are the compositions of the group.
 
+```xml
 <wuic>
     <groups>
         <group id="common-js" defaultBuilder="classPathBuilder">
@@ -252,11 +253,13 @@ The resources are the compositions of the group.
         <group>
     </groups>
 </wuic>
+```
 
 #### resource
 
 The resource defines eventually a specific builder attribute. Also hold the path which allow to access it has child node. A group could also be considered as a resource in order to compose your group with other groups.
 
+```xml
 <wuic>
     <groups>
         <group id="common-js" defaultBuilder="classPathBuilder">
@@ -273,6 +276,7 @@ The resource defines eventually a specific builder attribute. Also hold the path
         <group>
     </groups>
 </wuic>
+```
 
 #### configurations
 
