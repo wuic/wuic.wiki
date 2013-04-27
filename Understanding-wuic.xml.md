@@ -13,13 +13,13 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>Description</td>
   </tr>
   <tr>
-    <td>wuic</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wuic">wuic</a></td>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
-    <td>Root tag. Nothing else.</td>
+    <td></td>
   </tr>
   <tr>
     <td>|_____</td>
@@ -238,3 +238,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td></td>
   </tr>
 </table>
+
+### wuic
+
+Root tag. Nothing else.
