@@ -166,12 +166,12 @@ Defines the different groups of resources you can load in your application.
 
 #### group
 
-A group is identified by an unique ID and must defines a builder to use by default (defaultBuilder attribute). The builder is referenced thanks to its ID.
+A group is identified by an unique ID and must defines a builder to use by default (default-builder attribute). The builder is referenced thanks to its ID.
 
 ```xml
 <wuic>
     <groups>
-        <group id="common-js" defaultBuilder="classPathBuilder">
+        <group id="common-js" default-builder="classPathBuilder">
             ... 
         </group>
     </groups>
@@ -185,7 +185,7 @@ The resources are the compositions of the group.
 ```xml
 <wuic>
     <groups>
-        <group id="common-js" defaultBuilder="classPathBuilder">
+        <group id="common-js" default-builder="classPathBuilder">
             <resources>
                 ...
             </resources>
@@ -201,13 +201,13 @@ The resource defines eventually a specific builder attribute. Also hold the path
 ```xml
 <wuic>
     <groups>
-        <group id="common-js" defaultBuilder="classPathBuilder">
+        <group id="common-js" default-builder="classPathBuilder">
             <resources>
                 <resource>/js/common.js</resource>
                 <resource regex="true">/js/misc/*.js</resource>
             </resources>
         </group>
-        <group id="homepage-js" defaultBuilder="http-resource-builder">
+        <group id="homepage-js" default-builder="http-resource-builder">
             <resources>
                 <group ref-id="common-js" />    
                 <resource builder="classPathBuilder">/js/foo.hs</resource>
