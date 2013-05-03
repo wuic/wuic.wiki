@@ -145,8 +145,8 @@ A property used to initialize the builder. Defines a 'key' attribute and a 'valu
 <wuic>
     <resource-factory-builders>
         <resource-factory-builder id="http-resource-builder" class="com.github.wuic.resource.impl.HttpWuicResourcebuilder">
-            <property key="c.g.wuic.httpUserName">user</property>
-            <property key="c.g.wuic.httpUserPassword">password</property>
+            <property key="c.g.wuic.httpServerDomain">gdrouet.github.io</property>
+            <property key="c.g.wuic.httpBasePath">wuic</property>
         <resource-factory-builder>
     </resource-factory-builders>
 </wuic>
