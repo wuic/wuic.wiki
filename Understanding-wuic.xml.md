@@ -127,10 +127,12 @@ The WuicResourceFactory builders usable in the context. Each builder will be usa
 
 Each builder creates a WuicResourceFactory thanks to a set of properties. When a factory is created, it is used to build WuicResource thanks to a String represention of its path. Defines an unique ID to be referenced somewhere else. Also declares the class name as a 'class' attribute.
 
+Finally, an optional regex attribute could be specified (default value is false). If true, the resource names must be a compilable [pattern](http://docs.oracle.com/javase/1.4.2/docs/api/java/util/regex/Pattern.html). 
+
 ```xml
 <wuic>
     <resource-factory-builders>
-        <resource-factory-builder id="http-resource-builder" class="com.github.wuic.resource.impl.HttpWuicResourceBuilder">
+        <resource-factory-builder id="http-resource-builder" class="com.github.wuic.resource.impl.HttpWuicResourceBuilder" regex="true">
             ...
         <resource-factory-builder>
     </resource-factory-builders>
