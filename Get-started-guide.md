@@ -7,7 +7,7 @@ You need to install first :
 * Maven 3
 * Servlet container (we advise to use Jetty 8 or Tomcat 7 which have been already tested)
 
-### Chosing the right dependency
+### Chosing the right dependencies
 
 To integrate the WUIC library into your application, you have the choice between two maven dependencies. It depends of the use of JSPs to build the pages in your applicatoin.
 
@@ -27,9 +27,11 @@ If you don't use JSP, you can't use the tag so just add this dependency :
      <dependency>
          <groupId>com.github.wuic</groupId>
          <artifactId>wuic-servlet</artifactId>
-         <version>0.3.0</version>
+         <version>0.3.1</version>
       </dependency>
 ```
+
+TODO : add link to dependencies page with extension modules.
 
 ### Configure your web.xml
 
@@ -39,7 +41,7 @@ You need to declare the WUIC servlet which will treat all the requests from the 
     <servlet>
         <description>WUIC servlet</description>
         <servlet-name>wuic</servlet-name>
-        <servlet-class>com.github.wuic.servlet.WuicTagServlet</servlet-class>
+        <servlet-class>com.github.wuic.servlet.WuicServlet</servlet-class>
         <init-param>
             <param-name>c.g.w.wuicContextPath</param-name>
             <param-value>/wuic/</param-value>
@@ -48,7 +50,7 @@ You need to declare the WUIC servlet which will treat all the requests from the 
     </servlet>
 ```
 
-Note that you need to specify the context path which handles the WUIC's requests as an init-param only if you use the JSP tag. In that case, the path must be the same chosen in the servlet mapping :
+Note that you need to specify the context path which handles the WUIC's requests as an init-param only if you use the JSP tag. In that case, the path must be the same as chosen in the servlet mapping :
 
 ```xml
     <servlet-mapping>
@@ -67,24 +69,24 @@ First of all, add those lines :
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE wuic SYSTEM 'http://capgemini.com/wuic/wuic.dtd'>
 <wuic ehcache-provider="com.github.wuic.configuration.impl.DefaultEhCacheProvider">
-    <sourceRootProviders>
-        <sourceRootProvider id="sourceRootProvider" class="com.github.wuic.helper.configuration.ClasspathSourceRootProvider" />
-    </sourceRootProviders>
+    <resource-factory-builders>
+        <resource-factory-builder id="sourceRootProvider" class="com.github.wuic.resource.impl.classpath.ClasspathWuicResourceFactoryBuilder" />
+    </resource-factory-builders>
 </wuic>
 ```
 
 * ehcache-provider is the class which provides the cache to use if you want to enable it. Currently WUIC uses explicitely EhCache to cache the resources but it will change in the future. So for the moment, if you want to cache what WUIC does, provide an ehcache.xml file at the root of your classpath and declare a cache named 'wuicCache'.
-* sourceRootProvider : specifies the way the resources will be loaded. Here we use a provider which looks inside the classpath. It means that we will add the resources in src/main/resources in order to find them at runtime.
+* resource-factory-builder: specifies the way the resources will be loaded. Here we use a builder which looks inside the classpath. It means that we will add the resources in src/main/resources in order to find them at runtime.
 
 Add the groups as a sibling of sourceRootProviders tag :
 
 ```xml
     <groups>
-        <group id="js" configuration="yuicompressor-js" sourceRootProvider="sourceRootProvider">
+        <group id="js" configuration="yuicompressor-js" default-builder="sourceRootProvider">
             <file>js/tiger.js</file>
             <file>js/dragon.js</file>
         </group>
-	<group id="css" configuration="yuicompressor-css" sourceRootProvider="sourceRootProvider">
+	<group id="css" configuration="yuicompressor-css" default-builder="sourceRootProvider">
 		<file>css/style.css</file>
 		<file>css/foo.css</file>
 	</group>
@@ -99,7 +101,7 @@ Finally, we just have to specify the configurations previously mentionned. Add t
 
 ```xml
     <configurations>
-	<configuration id="yuicompressor-css" type="CSS">
+        <configuration id="yuicompressor-css" type="CSS">
 		<aggregate>true</aggregate>
 		<charset>UTF-8</charset>
 		<compress>true</compress>
@@ -129,15 +131,15 @@ The final result may looks like this :
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE wuic SYSTEM 'http://capgemini.com/wuic/wuic.dtd'>
 <wuic ehcache-provider="com.github.wuic.configuration.impl.DefaultEhCacheProvider">
-    <sourceRootProviders>
-        <sourceRootProvider id="sourceRootProvider" class="com.github.wuic.helper.configuration.ClasspathSourceRootProvider" />
-    </sourceRootProviders>
+    <resource-factory-builders>
+        <resource-factory-builder id="sourceRootProvider" class="com.github.wuic.resource.impl.classpath.ClasspathWuicResourceFactoryBuilder" />
+    </resource-factory-builders>
     <groups>
-        <group id="js" configuration="yuicompressor-js" sourceRootProvider="sourceRootProvider">
+        <group id="js" configuration="yuicompressor-js" default-builder="sourceRootProvider">
             <file>js/tiger.js</file>
             <file>js/dragon.js</file>
         </group>
-	<group id="css" configuration="yuicompressor-css" sourceRootProvider="sourceRootProvider">
+	<group id="css" configuration="yuicompressor-css" default-builder="sourceRootProvider">
 		<file>css/style.css</file>
 		<file>css/foo.css</file>
 	</group>
