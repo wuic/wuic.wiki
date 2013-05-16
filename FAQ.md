@@ -1,7 +1,7 @@
 * [What is the version of the JDK to use ?](https://github.com/gdrouet/wuic/wiki/FAQ#https://github.com/gdrouet/wuic/wiki/FAQ#what-is-the-version-of-the-jdk-to-use-)
 * [What about performances ?](https://github.com/gdrouet/wuic/wiki/FAQ#what-about-performances-)
 * [What J2EE server can I use ?](https://github.com/gdrouet/wuic/wiki/FAQ#what-j2ee-server-can-i-use-)
-* [I turn on the regex option in my wuic.xml and no resource match my regular expression](https://github.com/gdrouet/wuic/wiki/_preview#i-turn-on-the-regex-option-in-my-wuicxml-and-no-resource-match-my-regular-expression)
+* [I turn on the regex option in my wuic.xml and no resource match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#i-turn-on-the-regex-option-in-my-wuicxml-and-no-resource-match-my-regular-expression)
 
 
 ### What is the version of the JDK to use ?
