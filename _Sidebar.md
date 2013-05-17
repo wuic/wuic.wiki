@@ -5,6 +5,7 @@
  * [List of supported servers](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers)
  * [License](https://github.com/gdrouet/wuic/wiki/License)
  * [FAQ](https://github.com/gdrouet/wuic/wiki/FAQ)
+ * [Resource access protocol](https://github.com/gdrouet/wuic/wiki/Resource-access-protocol)
 
 ## Design
  * [Group](https://github.com/gdrouet/wuic/wiki/Group)
