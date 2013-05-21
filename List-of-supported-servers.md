@@ -10,9 +10,17 @@ If the version appears explicitly, it means that WUIC has been tested under it. 
     <td>Weblogic</td>
   </tr>
   <tr>
+    <td><b>Version -2</b></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
     <td><b>Version -1</b></td>
     <td>8</td>
-    <td></td>
+    <td>6</td>
     <td></td>
     <td></td>
     <td></td>
