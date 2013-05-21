@@ -3,6 +3,7 @@
 * [What J2EE server can I use ?](https://github.com/gdrouet/wuic/wiki/FAQ#what-j2ee-server-can-i-use-)
 * [I turn on the regex option in my wuic.xml and no resources match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#i-turn-on-the-regex-option-in-my-wuicxml-and-no-resources-match-my-regular-expression)
 * [How can I show the logs of WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#how-can-i-show-the-logs-of-wuic-)
+* [Got NoClassDefFoundError or NoClassDefFoundException when I use WUIC](https://github.com/gdrouet/wuic/wiki/FAQ#got-noclassdeffounderror-or-noclassdeffoundexception-when-i-use-wuic)
 
 ### What is the version of the JDK to use ?
 
@@ -30,3 +31,9 @@ However, the JAVA API won't be always used to check if a resource matches or not
 ### How can I show the logs of WUIC ?
 
 WUIC uses SLF4J as logging facade. You can refer to the SLF4J documentation to see how configure logs. Usually, if your log level filter strategy is based on package, keep in mind that all classes of WUIC are under the com.github.wuic package.
+
+### Got NoClassDefFoundError or NoClassDefFoundException when I use WUIC
+
+The problem is certainly related to your dependency management. You can take a look at [our design decisions](https://github.com/gdrouet/wuic/wiki/Dependency-management) about dependency management. Keep in mind that :
+* You need to explicitly delcare the dependencies to EHCache and YUICompressor if you want to use the engines based on those projects.
+* Some protocol supports like FTP and SSH have a dedicated module in WUIC that you need to add to your pom.xml
