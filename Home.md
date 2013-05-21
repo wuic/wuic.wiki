@@ -19,6 +19,7 @@ Don't forget to take a look at the [website](http://gdrouet.github.io/wuic/), yo
  * [Group](https://github.com/gdrouet/wuic/wiki/Group)
  * [WuicResource](https://github.com/gdrouet/wuic/wiki/WuicResource)
  * [Engine](https://github.com/gdrouet/wuic/wiki/Engine)
+ * [Dependency management](https://github.com/gdrouet/wuic/wiki/Dependency-management)
 
 ## API
 * [Understanding wuic.xml](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml)
