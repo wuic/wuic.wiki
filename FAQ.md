@@ -1,8 +1,8 @@
 * [What is the version of the JDK to use ?](https://github.com/gdrouet/wuic/wiki/FAQ#https://github.com/gdrouet/wuic/wiki/FAQ#what-is-the-version-of-the-jdk-to-use-)
 * [What about performances ?](https://github.com/gdrouet/wuic/wiki/FAQ#what-about-performances-)
 * [What J2EE server can I use ?](https://github.com/gdrouet/wuic/wiki/FAQ#what-j2ee-server-can-i-use-)
-* [I turn on the regex option in my wuic.xml and no resource match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#i-turn-on-the-regex-option-in-my-wuicxml-and-no-resource-match-my-regular-expression)
-
+* [I turn on the regex option in my wuic.xml and no resources match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#i-turn-on-the-regex-option-in-my-wuicxml-and-no-resources-match-my-regular-expression)
+* [How can I show the logs of WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#how-can-i-show-the-logs-of-wuic)
 
 ### What is the version of the JDK to use ?
 
@@ -18,7 +18,7 @@ What is important is the cache strategy you want to choose to not redo the same 
 
 WUIC is designed to be used on any kind of servlet container. However, not all of them have been tested. You can follow the state of the tests [here](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers) 
 
-### I turn on the regex option in my wuic.xml and no resource match my regular expression
+### I turn on the regex option in my wuic.xml and no resources match my regular expression
 
 First of all, your regex will always be compiled by the [Pattern](http://docs.oracle.com/javase/6/docs/api/java/util/regex/Pattern.html) class in the JAVA API.
 
@@ -26,3 +26,7 @@ However, the JAVA API won't be always used to check if a resource matches or not
 * Classpath, disk and FTP : the [Matcher](http://docs.oracle.com/javase/6/docs/api/java/util/regex/Matcher.html) in Java API will be used. Just keep in mind that test excludes the base path you configured for the [resource factory builder](http://gdrouet.github.io/wuic/apidocs/com/github/wuic/resource/WuicResourceFactoryBuilder.html). For example, if your base path is /foo/bar, two files /foo/image.png and /foo/bar/wuic/image.png exist and your pattern is .*wuic*.png, then only /foo/bar/wuic.png will match because /foo/image.png is outside the base path.
 * SSH : depends on the command software used on the remote server. If it is /bin/sh, then refer to [find command](http://www.linuxmanpages.com/man1/find.1.php). If it is cmd.exe, refer to [dir command](http://www.computerhope.com/dirhlp.htm). No other command is currently supported.
 * HTTP : not supported. Applying a research based on a regular expression is tricky and maybe not possible.
+
+### How can I show the logs of WUIC ?
+
+WUIC uses SLF4J as logging facade. You can refer to the SLF4J documentation to see how configure logs. Usually, if your log level filter strategy is based on package, keep in mind that all classes of WUIC are under the com.github.wuic package.
