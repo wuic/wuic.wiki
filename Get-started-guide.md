@@ -9,7 +9,30 @@ You need to install first :
 
 ### Chosing the right dependencies
 
-To integrate the WUIC library into your application, you have the choice between two maven dependencies. It depends of the use of JSPs to build the pages in your applicatoin.
+We use SLF4J and WUIC comes with the API as dependency. Please refer to the [documentation](http://www.slf4j.org/manual.html) to import the logger you want.
+
+Currently, we require the use of YUICompressor and EHCache to cache and compress. You need to explicitely import them.
+
+```xml
+    <dependency>
+        <groupId>com.yahoo.platform.yui</groupId>
+        <artifactId>yuicompressor</artifactId>
+        <version>2.3.6</version>
+        <scope>runtime</scope>
+        <exclusions>
+            <exclusion>
+                <groupId>rhino</groupId>
+                <artifactId>js</artifactId>
+            </exclusion>
+        </exclusions>
+    </dependency>
+    <dependency>
+        <groupId>net.sf.ehcache</groupId>
+        <artifactId>ehcache-core</artifactId>
+        <version>2.5.3</version>
+        <scope>runtime</scope>
+    </dependency>
+```
 
 If you use JSP, add this dependency to your pom.xml :
 ```xml
@@ -19,6 +42,8 @@ If you use JSP, add this dependency to your pom.xml :
          <version>0.3.0</version>
       </dependency>
 ```
+
+To integrate the WUIC library into your application, you have the choice between two maven dependencies. It depends of the use of JSPs to build the pages in your applicatoin.
 
 In this case, you will be able to use the JSP tag !
 
@@ -31,7 +56,7 @@ If you don't use JSP, you can't use the tag so just add this dependency :
       </dependency>
 ```
 
-TODO : add link to dependencies page with extension modules.
+If you need some extensions to support FTP or SSH, you can refer to the [dependency management](https://github.com/gdrouet/wuic/wiki/Dependency-management) section to see how it works !
 
 ### Configure your web.xml
 
