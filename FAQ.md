@@ -2,7 +2,7 @@
 * [What about performances ?](https://github.com/gdrouet/wuic/wiki/FAQ#what-about-performances-)
 * [What J2EE server can I use ?](https://github.com/gdrouet/wuic/wiki/FAQ#what-j2ee-server-can-i-use-)
 * [I turn on the regex option in my wuic.xml and no resources match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#i-turn-on-the-regex-option-in-my-wuicxml-and-no-resources-match-my-regular-expression)
-* [How can I show the logs of WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#how-can-i-show-the-logs-of-wuic)
+* [How can I show the logs of WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#how-can-i-show-the-logs-of-wuic-)
 
 ### What is the version of the JDK to use ?
 
