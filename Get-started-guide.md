@@ -39,7 +39,7 @@ If you use JSP, add this dependency to your pom.xml :
      <dependency>
          <groupId>com.github.wuic</groupId>
          <artifactId>wuic-tag</artifactId>
-         <version>0.3.0</version>
+         <version>0.3.3</version>
       </dependency>
 ```
 
@@ -52,7 +52,7 @@ If you don't use JSP, you can't use the tag so just add this dependency :
      <dependency>
          <groupId>com.github.wuic</groupId>
          <artifactId>wuic-servlet</artifactId>
-         <version>0.3.1</version>
+         <version>0.3.3</version>
       </dependency>
 ```
 
