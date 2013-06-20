@@ -1,9 +1,20 @@
+#### Common ####
 * [What is the version of the JDK to use ?](https://github.com/gdrouet/wuic/wiki/FAQ#https://github.com/gdrouet/wuic/wiki/FAQ#what-is-the-version-of-the-jdk-to-use-)
 * [What about performances ?](https://github.com/gdrouet/wuic/wiki/FAQ#what-about-performances-)
 * [What J2EE server can I use ?](https://github.com/gdrouet/wuic/wiki/FAQ#what-j2ee-server-can-i-use-)
-* [I turn on the regex option in my wuic.xml and no resources match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#i-turn-on-the-regex-option-in-my-wuicxml-and-no-resources-match-my-regular-expression)
 * [How can I show the logs of WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#how-can-i-show-the-logs-of-wuic-)
+* How my CSS classes names are generated when sprites are computed ?
+
+#### Advanced ####
+* [I turn on the regex option in my wuic.xml and no resources match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#i-turn-on-the-regex-option-in-my-wuicxml-and-no-resources-match-my-regular-expression)
 * [Got NoClassDefFoundError or NoClassDefFoundException when I use WUIC](https://github.com/gdrouet/wuic/wiki/FAQ#got-noclassdeffounderror-or-noclassdeffoundexception-when-i-use-wuic)
+* Can resources processed by WUIC have the same name ?
+* My resources referenced in CSS with @import or background-url are not processed by WUIC
+
+#### Contribute ####
+* WUIC is pretty, how to follow the project ?
+* How can I help by using WUIC ?
+* How can I help by coding ?
 
 ### What is the version of the JDK to use ?
 
