@@ -4,7 +4,7 @@
 * [What J2EE server can I use ?](https://github.com/gdrouet/wuic/wiki/FAQ#what-j2ee-server-can-i-use-)
 * [How can I show the logs of WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#how-can-i-show-the-logs-of-wuic-)
 * How my CSS classes names are generated when sprites are computed ?
-* [Why so many logs are generated from com.github.wuic.engine.impl.yuicompressor.JavascriptYuiCompressorErrorReporter ?](https://github.com/gdrouet/wuic/wiki/FAQ#why-so-many-logs-are-generated-from-JavascriptYuiCompressorErrorReporter-)
+* [Why so many logs are generated from JavascriptYuiCompressorErrorReporter ?](https://github.com/gdrouet/wuic/wiki/FAQ#why-so-many-logs-are-generated-from-JavascriptYuiCompressorErrorReporter-)
 
 #### Advanced ####
 * [I turn on the regex option in my wuic.xml and no resources match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#i-turn-on-the-regex-option-in-my-wuicxml-and-no-resources-match-my-regular-expression)
@@ -44,7 +44,7 @@ However, the JAVA API won't be always used to check if a resource matches or not
 
 WUIC uses SLF4J as logging facade. You can refer to the SLF4J documentation to see how configure logs. Usually, if your log level filter strategy is based on package, keep in mind that all classes of WUIC are under the com.github.wuic package.
 
-### Why so many logs are generated from com.github.wuic.engine.impl.yuicompressor.JavascriptYuiCompressorErrorReporter ?
+### Why so many logs are generated from JavascriptYuiCompressorErrorReporter ?
 
 This class is an implemetation of an ErrorReporter from YUICompressor to see every issues detected by YUICompressor when it processes Javascript files. It often detects a lot of warnings and, if you are ok with that, you may want to disable those logs. For instance, in LOG4J :
 
