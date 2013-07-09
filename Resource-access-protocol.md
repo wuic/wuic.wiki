@@ -13,6 +13,8 @@ Here are the possible classes for each protocol :
 * FTP : com.github.wuic.ftp.FtpWuicResourceFactoryBuilder
 * Webapp : com.github.wuic.servlet.WebappWuicResourceFactoryBuilder
 * Disk : com.github.wuic.resource.impl.disk.DiskWuicResourceFactoryBuilder
+* Amazon S3 : com.github.wuic.s3.S3WuicResourceFactoryBuilder
+* Google Storage : com.github.wuic.gstorage.GStorageWuicResourceFactoryBuilder
 
 Each time you specify a class, you can override its default properties. You can find each possible property in the [javadoc](http://gdrouet.github.io/wuic/apidocs/com/github/wuic/ApplicationConfig.html). For instance, you will override the FTP domain server like this :
 
