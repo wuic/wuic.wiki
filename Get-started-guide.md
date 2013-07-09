@@ -7,6 +7,10 @@ You need to install first :
 * Maven 3
 * Servlet container (we advise to use Jetty 8 or Tomcat 7 which have been already tested)
 
+### Define your WUIC version
+
+Define in your pom.xml a property 'wuic.version' with the latest release available on [maven central](http://search.maven.org/#search|ga|1|wuic)
+
 ### Chosing the right dependencies
 
 We use SLF4J and WUIC comes with the API as dependency. Please refer to the [documentation](http://www.slf4j.org/manual.html) to import the logger you want.
@@ -39,7 +43,7 @@ If you use JSP, add this dependency to your pom.xml :
      <dependency>
          <groupId>com.github.wuic</groupId>
          <artifactId>wuic-tag</artifactId>
-         <version>0.3.3</version>
+         <version>${wuic.version}</version>
       </dependency>
 ```
 
@@ -52,7 +56,7 @@ If you don't use JSP, you can't use the tag so just add this dependency :
      <dependency>
          <groupId>com.github.wuic</groupId>
          <artifactId>wuic-servlet</artifactId>
-         <version>0.3.3</version>
+         <version>${wuic.version}</version>
       </dependency>
 ```
 
