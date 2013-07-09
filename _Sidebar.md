@@ -7,6 +7,7 @@
  * [FAQ](https://github.com/gdrouet/wuic/wiki/FAQ)
  * [Resource access protocol](https://github.com/gdrouet/wuic/wiki/Resource-access-protocol)
  * [Error codes](https://github.com/gdrouet/wuic/wiki/Error-codes)
+
 ## Design
  * [Group](https://github.com/gdrouet/wuic/wiki/Group)
  * [WuicResource](https://github.com/gdrouet/wuic/wiki/WuicResource)
