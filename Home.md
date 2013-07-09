@@ -14,6 +14,8 @@ Don't forget to take a look at the [website](http://gdrouet.github.io/wuic/), yo
  * [List of supported servers](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers)
  * [License](https://github.com/gdrouet/wuic/wiki/License)
  * [FAQ](https://github.com/gdrouet/wuic/wiki/FAQ)
+ * [Resource access protocol](https://github.com/gdrouet/wuic/wiki/Resource-access-protocol)
+ * [Error codes](https://github.com/gdrouet/wuic/wiki/Error-codes)
 
 ## Design
  * [Group](https://github.com/gdrouet/wuic/wiki/Group)
