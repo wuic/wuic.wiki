@@ -2,7 +2,7 @@
 
 There is several ways to access resources which : FTP, HTTP, SSH, etc
 
-WUIC access provide support for each protocol. You choose to use a protocol when you refer a NutDaoBuilder in your heap previously declared. In you wuic.xml, you will declare it like this :
+WUIC access provide support for each protocol. A protocol is wrapped by a NutDao implementation which is built thanks to a NutDaoBuilder implementation. You can choose to use a protocol when you refer a NutDaoBuilder in your heap. In you wuic.xml, you will declare it like this :
 
 ```xml
     <nut-dao-builder id="sourceRootProvider" class="ClasspathNutDaoBuilder" />
