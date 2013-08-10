@@ -17,14 +17,14 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   </tr>
   <tr>
     <td>|____</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#resource-factory-builders">resource-factory-builders</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#nut-dao-builders">nut-dao-builders</a></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>|</td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#resource-factory-builder">resource-factory-builder</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#nut-dao-builder">nut-dao-builder</a></td>
     <td></td>
   </tr>
   <tr>
@@ -35,14 +35,14 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   </tr>
   <tr>
     <td>|____</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#groups">groups</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#heaps">heaps</a></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>|</td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#group">group</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#heap">heap</a></td>
     <td></td>
   </tr>
   <tr>
@@ -111,19 +111,19 @@ This is simply the root tag, [nothing else matter](http://www.youtube.com/watch?
 </wuic>
 ```
 
-### resource-factory-builders
+### nut-dao-builders
 
-The WuicResourceFactory builders usable in the context. Each builder will be usable from the [group](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#group) or [resource](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#resource) tag.
+The WuicResourceFactory builders usable in the context. Each builder will be usable from the [heap](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#heap) or [resource](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#resource) tag.
 
 ```xml
 <wuic>
-    <resource-factory-builders>
+    <nut-dao-builders>
         ...
-    </resource-factory-builders>
+    </nut-dao-builders>
 </wuic>
 ```
 
-### resource-factory-builder
+### nut-dao-builder
 
 Each builder creates a WuicResourceFactory thanks to a set of properties. When a factory is created, it is used to build WuicResource thanks to a String represention of its path. Defines an unique ID to be referenced somewhere else. Also declares the class name as a 'class' attribute.
 
@@ -131,11 +131,11 @@ Finally, an optional regex attribute could be specified (default value is false)
 
 ```xml
 <wuic>
-    <resource-factory-builders>
-        <resource-factory-builder id="http-resource-builder" class="com.github.wuic.resource.impl.HttpWuicResourceBuilder" regex="true">
+    <nut-dao-builders>
+        <nut-dao-builder id="http-resource-builder" class="com.github.wuic.resource.impl.HttpWuicResourceBuilder" regex="true">
             ...
-        <resource-factory-builder>
-    </resource-factory-builders>
+        <nut-dao-builder>
+    </nut-dao-builders>
 </wuic>
 ```
 
@@ -145,84 +145,84 @@ A property used to initialize the builder. Defines a 'key' attribute and a 'valu
 
 ```xml
 <wuic>
-    <resource-factory-builders>
-        <resource-factory-builder id="http-resource-builder" class="com.github.wuic.resource.impl.HttpWuicResourcebuilder">
+    <nut-dao-builders>
+        <nut-dao-builder id="http-resource-builder" class="com.github.wuic.resource.impl.HttpWuicResourcebuilder">
             <property key="c.g.wuic.httpServerDomain">gdrouet.github.io</property>
             <property key="c.g.wuic.httpBasePath">wuic</property>
-        <resource-factory-builder>
-    </resource-factory-builders>
+        <nut-dao-builder>
+    </nut-dao-builders>
 </wuic>
 ```
 
-#### groups
+#### heaps
 
-Defines the different groups of resources you can load in your application.
+Defines the different heaps of resources you can load in your application.
 
 ```xml
 <wuic>
-    <groups>
+    <heaps>
         ...
-    </groups>
+    </heaps>
 </wuic>
 ```
 
-#### group
+#### heap
 
-A group is identified by an unique ID and must defines a builder to use by default (default-builder attribute). The builder is referenced thanks to its ID.
+A heap is identified by an unique ID and must defines a builder to use by default (default-builder attribute). The builder is referenced thanks to its ID.
 
 ```xml
 <wuic>
-    <groups>
-        <group id="common-js" default-builder="classPathBuilder">
+    <heaps>
+        <heap id="common-js" default-builder="classPathBuilder">
             ... 
-        </group>
-    </groups>
+        </heap>
+    </heaps>
 </wuic>
 ```
 
 #### resources
 
-The resources are the compositions of the group.
+The resources are the compositions of the heap.
 
 ```xml
 <wuic>
-    <groups>
-        <group id="common-js" default-builder="classPathBuilder">
+    <heaps>
+        <heap id="common-js" default-builder="classPathBuilder">
             <resources>
                 ...
             </resources>
-        <group>
-    </groups>
+        <heap>
+    </heaps>
 </wuic>
 ```
 
 #### resource
 
-The resource defines eventually a specific builder attribute. Also hold the path which allow to access it has child node. A group could also be considered as a resource in order to compose your group with other groups. Finally, you ca, represent a set of resources with the regex attribute (false by default).
+The resource defines eventually a specific builder attribute. Also hold the path which allow to access it has child node. A heap could also be considered as a resource in order to compose your heap with other heaps. Finally, you ca, represent a set of resources with the regex attribute (false by default).
 
 ```xml
 <wuic>
-    <groups>
-        <group id="common-js" default-builder="classPathBuilder">
+    <heaps>
+        <heap id="common-js" default-builder="classPathBuilder">
             <resources>
                 <resource>/js/common.js</resource>
                 <resource regex="true">/js/misc/*.js</resource>
             </resources>
-        </group>
-        <group id="homepage-js" default-builder="http-resource-builder">
+        </heap>
+        <heap id="homepage-js" default-builder="http-resource-builder">
             <resources>
-                <group ref-id="common-js" />    
+                <heap ref-id="common-js" />    
                 <resource builder="classPathBuilder">/js/foo.hs</resource>
                 <resource>http://media.myapp.com/js/bar.js</resource>
             </resources>
-        <group>
-    </groups>
+        <heap>
+    </heaps>
 </wuic>
 ```
 
 #### configurations
 
-Defines all the configurations you want to apply when parsing a group of resources.
+Defines all the configurations you want to apply when parsing a heap of resources.
 
 ```xml
 <wuic>
@@ -288,7 +288,7 @@ defines the class to be instanciated.
 
 #### request-factory-builders
 
-Defines all the RequestFactory builders to usable when performing a invokation of a set of engines to parse a group of resources.
+Defines all the RequestFactory builders to usable when performing a invokation of a set of engines to parse a heap of resources.
 
 ```xml
 <wuic>
