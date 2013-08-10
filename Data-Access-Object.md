@@ -1,0 +1,177 @@
+####<font color="red">This page is the target description of how the wuic.xml will be deisgned in the v0.4.0 of the project !
+
+There is several ways to access resources which : FTP, HTTP, SSH, etc
+
+WUIC access provide support for each protocol. You choose to use a protocol when you refer a NutDaoBuilder in your heap previously declared. In you wuic.xml, you will declare it like this :
+
+```xml
+    <nut-dao-builder id="sourceRootProvider" class="ClasspathNutDaoBuilder" />
+```
+
+Here are the possible classes for each protocol :
+* Classpath : ClasspathNutDaoBuilder
+* HTTP : HttpNutDaoBuilder
+* SSH : SshNutDaoBuilder
+* FTP : FtpNutDaoBuilder
+* Webapp : WebappNutDaoBuilder
+* Disk : DiskNutDaoBuilder
+* Amazon S3 : S3NutDaoBuilder
+* Google Storage : GStorageNutDaoBuilder
+
+Each time you specify a class, you can override its default properties. For instance, you will override the FTP domain server like this :
+
+```xml
+    <nut-dao-builder id="sourceRootProvider" class="FtpNutDaoBuilder">
+        <property key="c.g.wuic.serverDomain">mycompany.com</property>
+    </nut-dao-builder>
+```
+
+Not all properties are supported by each builder. Here is a table which describe them and their support by builder. A description of each key can be found in the [javadoc](http://gdrouet.github.io/wuic/apidocs/com/github/wuic/ApplicationConfig.html). 
+
+<table>
+  <tr>
+    <td>Property key</td>
+    <td>Default value</td>
+    <td>Disk</td>
+    <td>Classpath</td>
+    <td>Webapp</td>
+    <td>FTP</td>
+    <td>SSH</td>
+    <td>GStorage</td>
+    <td>S3</td>
+    <td>HTTP</td>
+  </tr>
+
+  <tr>
+    <td>c.g.wuic.basePath</td>
+    <td>N/A (*)</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+
+  <tr>
+    <td>c.g.wuic.basePathAsSystemProperty</td>
+    <td>false</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+
+  <tr>
+    <td>c.g.wuic.proxyUris</td>
+    <td>null</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+
+  <tr>
+    <td>c.g.wuic.pollingInterleave</td>
+    <td>-1</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+
+  <tr>
+    <td>c.g.wuic.regex</td>
+    <td>false</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>c.g.wuic.login</td>
+    <td>null</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>c.g.wuic.password</td>
+    <td>null</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>c.g.wuic.serverDomain</td>
+    <td>localhost</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+
+  <tr>
+    <td>c.g.wuic.serverPort</td>
+    <td>null</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+
+  <tr>
+    <td>c.g.wuic.cloudBucket</td>
+    <td>null</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td>X</td>
+    <td></td>
+  </tr>
+
+</table>
+
+(*) The default party for the basePath is actually the root path of the underlying protocol. It could C:\ for a disk DAO running on windows or the absolute path of the deployment directory for the webapp DAO.
