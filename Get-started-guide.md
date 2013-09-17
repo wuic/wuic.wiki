@@ -163,7 +163,7 @@ With two files in your classpath : /scripts/css/foo.css and /scripts/js/foo.js !
 
 ### Specifying your engines
 
-WUIC is fully modular and use engines provided out of the box. However, caching or compressing are some tasks you may want to delegate to external APIs like YUICompressor or EhCache. We will introduce how to do this with WUIC for thos two APIs.
+WUIC is fully modular and use engines provided out of the box. However, caching or compressing are some tasks you may want to delegate to external APIs like YUICompressor or EhCache. We will introduce how to do this with WUIC for those two APIs.
 
 First of all, you have to put the right dependencies in your project.
 
@@ -211,4 +211,34 @@ At this stage, you could think that the possible imports are based on the existi
 
 Note that there is not script compressor by default.
 
-So if we want to specify specific engines in a workflow, we have to declare both of them.
+So if we want to specify specific engines in a workflow, we have to declare it :
+
+```xml
+    <workflows>
+        <workflow id-prefix="my-" heap-id-pattern=".*">
+            <engine-chain>
+                <engine-builder-id>wuicDefaultEhCacheEngineBuilder<engine-builder-id>
+                <engine-builder-id>wuicDefaultYuiCompressorJavascriptEngineBuilder<engine-builder-id>
+                <engine-builder-id>wuicDefaultYuiCompressorCssEngineBuilder<engine-builder-id>
+            </engine-chain>
+        </workflow>
+    </workflows>
+```
+
+* As it is done for DAOs, WUIC creates default engine builders so you can refer there ID.
+* 'id-prefix' is a string that prefix the workflow ID which will be followed by the heap ID.
+* 'heap-id-pattern' is a regular expression which defines the heaps to be processed by the engines specified in this workflow.
+* By default, compression is enabled on YUI Compressor engines
+* By default, cache is enabled in EhCache engine which looks for a cache named 'wuicCache' in a 'ehcache.xml' file at the root of the classpath. If the cache is not found, it creates a default one.
+
+With this configuration, WUIC will pick up appropriate engines for the nuts to be processed. For instance, YUI Compressor CSS won't be applied on a heap composed of Javascript nuts. Moreover, they will be chained according to their type. For instance, caching engine is already executed first in the chain of responsibility.
+
+* Note that if a heap is referenced in a custom workflow, then its default one won't be created.
+* Also note that default engine will be injected if they are not in conflict with a specified one. In this case, cache based on memory map won't be injected because we already specify EhCache support.
+
+Finally, you will import your heap through your custom workflow like that :
+
+```
+<wuic:html-import pageName="css" />
+<wuic:html-import pageName="js" />
+```
