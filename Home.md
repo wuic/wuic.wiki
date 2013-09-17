@@ -10,6 +10,11 @@ Don't forget to take a look at the [website](http://gdrouet.github.io/wuic/), yo
 ## Tutorials
  * [Get started guide](https://github.com/gdrouet/wuic/wiki/Get-started-guide)
 
+We are working on 0.4.0 release which will completely break 0.3.x configuration. Refer to the following guide for 0.3.5 usage:
+
+ * [Get started guide (0.3.5)](https://github.com/gdrouet/wuic/wiki/Get-started-guide-%280.3.5%29)
+ * [Migrating from 0.3.5 to 0.4.0](https://github.com/gdrouet/wuic/wiki/Migrating-to-0.4.x)
+
 ## References
  * [List of supported servers](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers)
  * [License](https://github.com/gdrouet/wuic/wiki/License)
