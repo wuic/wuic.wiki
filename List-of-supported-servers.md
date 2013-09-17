@@ -14,7 +14,7 @@ If the version appears explicitly, it means that WUIC has been tested under it. 
     <td></td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>5.1</td>
     <td></td>
   </tr>
   <tr>
