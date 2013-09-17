@@ -49,7 +49,19 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|</td>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#resource">resource</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#nut-path">nut-path</a></td>
+  </tr>
+  <tr>
+    <td>|</td>
+    <td></td>
+    <td>|_________</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#heap">heap</a></td>
+  </tr>
+  <tr>
+    <td>|</td>
+    <td></td>
+    <td>|_________</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#heap">heap-id</a></td>
   </tr>
   <tr>
     <td>|____</td>
@@ -113,7 +125,7 @@ This is simply the root tag, [nothing else matter](http://www.youtube.com/watch?
 
 ### nut-dao-builders
 
-The WuicResourceFactory builders usable in the context. Each builder will be usable from the [heap](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#heap) or [resource](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#resource) tag.
+The NutDao builders usable in the context. Each builder will be usable from the [heap](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#heap).
 
 ```xml
 <wuic>
@@ -125,14 +137,14 @@ The WuicResourceFactory builders usable in the context. Each builder will be usa
 
 ### nut-dao-builder
 
-Each builder creates a WuicResourceFactory thanks to a set of properties. When a factory is created, it is used to build WuicResource thanks to a String represention of its path. Defines an unique ID to be referenced somewhere else. Also declares the class name as a 'class' attribute.
+Each builder creates a NutDao thanks to a set of properties. When a factory is created, it is used to build NutDao thanks to a String represention of its path. Defines an unique ID to be referenced somewhere else. Also declares the class name as a 'class' attribute.
 
-Finally, an optional regex attribute could be specified (default value is false). If true, the resource names must be a compilable [pattern](http://docs.oracle.com/javase/1.4.2/docs/api/java/util/regex/Pattern.html). 
+Finally, an optional regex attribute could be specified (default value is false). If true, the nut names must be a compilable [pattern](http://docs.oracle.com/javase/1.4.2/docs/api/java/util/regex/Pattern.html). 
 
 ```xml
 <wuic>
     <nut-dao-builders>
-        <nut-dao-builder id="http-resource-builder" class="com.github.wuic.resource.impl.HttpWuicResourceBuilder" regex="true">
+        <nut-dao-builder id="http-resource-builder" type="HttpNutDaoBuilder">
             ...
         <nut-dao-builder>
     </nut-dao-builders>
@@ -146,7 +158,7 @@ A property used to initialize the builder. Defines a 'key' attribute and a 'valu
 ```xml
 <wuic>
     <nut-dao-builders>
-        <nut-dao-builder id="http-resource-builder" class="com.github.wuic.resource.impl.HttpWuicResourcebuilder">
+        <nut-dao-builder id="http-resource-builder" type="HttpNutDaoBuilder">
             <property key="c.g.wuic.httpServerDomain">gdrouet.github.io</property>
             <property key="c.g.wuic.httpBasePath">wuic</property>
         <nut-dao-builder>
@@ -156,7 +168,7 @@ A property used to initialize the builder. Defines a 'key' attribute and a 'valu
 
 #### heaps
 
-Defines the different heaps of resources you can load in your application.
+Defines the different heaps of nuts you can load in your application.
 
 ```xml
 <wuic>
@@ -180,109 +192,50 @@ A heap is identified by an unique ID and must defines a builder to use by defaul
 </wuic>
 ```
 
-#### resources
+#### nut-path
 
-The resources are the compositions of the heap.
-
-```xml
-<wuic>
-    <heaps>
-        <heap id="common-js" default-builder="classPathBuilder">
-            <resources>
-                ...
-            </resources>
-        <heap>
-    </heaps>
-</wuic>
-```
-
-#### resource
-
-The resource defines eventually a specific builder attribute. Also hold the path which allow to access it has child node. A heap could also be considered as a resource in order to compose your heap with other heaps. Finally, you ca, represent a set of resources with the regex attribute (false by default).
+The nut-path defines the path which allow to access a nut has child node. Finally, you can represent a set of nuts if you associated DAO considers paths as regex.
 
 ```xml
 <wuic>
     <heaps>
-        <heap id="common-js" default-builder="classPathBuilder">
-            <resources>
-                <resource>/js/common.js</resource>
-                <resource regex="true">/js/misc/*.js</resource>
-            </resources>
+        <heap id="common-js" default-builder="classPathBuilder"
+            <resource>/js/common.js</resource>
+            <resource regex="true">/js/misc/*.js</resource>
         </heap>
-        <heap id="homepage-js" default-builder="http-resource-builder">
-            <resources>
-                <heap ref-id="common-js" />    
-                <resource builder="classPathBuilder">/js/foo.hs</resource>
-                <resource>http://media.myapp.com/js/bar.js</resource>
-            </resources>
+        <heap id="homepage-js" dao-builder-id="classPathBuilder">
+           <heap-id>common-js</heap-id>
+           <heap id="homepage-js" dao-builder-id="http-resource-builder">
+               <nut-path>http://com.myapp/js/foo.js</nut-path>
+           </heap>
+           <nut-path>js/bar.js</nut-path>
         <heap>
     </heaps>
 </wuic>
 ```
 
-#### configurations
+#### engine-builders
 
-Defines all the configurations you want to apply when parsing a heap of resources.
+Defines the engine builders usable in any workflow.
 
 ```xml
 <wuic>
-   <configurations>
+   <engine-builders>
        ...
-   </configurations>
+   </engine-builders>
 </wuic>
 ```
 
-#### configuration
+#### engine-builder
 
-A configuration is always identified by an ID to be referenced at runtime.
-
-```xml
-<wuic>
-   <configurations>
-       <configuration id="production-js">
-           ...
-       </configuration>
-   </configurations>
-</wuic>
-```
-
-#### param
-
-The configuration indicates through a set of parameters the expected behaviour of each engine.
-
-```xml
-<wuic>
-   <configurations>
-       <configuration id="production-js">
-           <param key="c.g.wuic.engine.cache">true</param>
-           <param key="c.g.wuic.engine.charset">UTF-8</param>
-       </configuration>
-   </configurations>
-</wuic>
-```
-
-#### engine-factory-builders
-
-Defines the WuicEngineFactory builders usable in any request.
-
-```xml
-<wuic>
-   <engine-factory-builders>
-       ...
-   </engine-factory-builders>
-</wuic>
-```
-
-#### engine-factory-builder
-
-A WuicEngineFactoryBuilder is always identified by an unique ID to be referenced somewhere else. Also
+An EngineBuilder is always identified by an unique ID to be referenced somewhere else. Also
 defines the class to be instanciated.
 
 ```xml
 <wuic>
-   <engine-factory-builders>
-       <engine-factory-builders id="yuicomspressor-js" class="com.github.wuic.engine.impl.yuicompressor.YuiCompressorEngineFactoryBuilder" />
-   </engine-factory-builders>
+   <engine-builders>
+       <engine-builders id="yuicomspressor-js" type="YuiCompressorJavascriptEngineBuilder" />
+   </engine-builders>
 </wuic>
 ```
 
