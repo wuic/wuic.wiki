@@ -133,6 +133,9 @@ This guide focuses on the migration of existing features and not on new features
 
     <workflows>
         <workflow id-prefix="" heap-id-pattern=".*">
+            <without>
+                <engine-builder-id>wuicDefaultMemoryMapCacheEngineBuilder</engine-builder-id>
+            </without>
             <engine-chain>
                 <engine-builder-id>wuicDefaultEhCacheEngineBuilder</engine-builder-id>
                 <engine-builder-id>wuicDefaultYuiCompressorJavascriptEngineBuilder</engine-builder-id>
@@ -142,6 +145,7 @@ This guide focuses on the migration of existing features and not on new features
     <workflows>
 ```
 
+* By default, some engines are injected by default. Here a memory cache injected by default is excluded thanks to the 'without' tag 
 * Configurations don't exist anymore and have been merged directly with engines builders
 * We don't import a heap with its ID (group) anymore but with a workflow referencing it
 * The workflow will have the same ID as the heap if 'id-prefix' is empty
