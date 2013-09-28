@@ -216,6 +216,9 @@ So if we want to specify specific engines in a workflow, we have to declare it :
 ```xml
     <workflows>
         <workflow id-prefix="my-" heap-id-pattern=".*">
+            <without>
+                <engine-builder-id>wuicDefaultMemoryMapCacheEngineBuilder</engine-builder-id>
+            </without>
             <engine-chain>
                 <engine-builder-id>wuicDefaultEhCacheEngineBuilder<engine-builder-id>
                 <engine-builder-id>wuicDefaultYuiCompressorJavascriptEngineBuilder<engine-builder-id>
@@ -225,6 +228,7 @@ So if we want to specify specific engines in a workflow, we have to declare it :
     </workflows>
 ```
 
+* Note that we have excluded the cache based on a memory map because we only want to use EhCache to cache nuts
 * As it is done for DAOs, WUIC creates default engine builders so you can refer there ID.
 * 'id-prefix' is a string that prefix the workflow ID which will be followed by the heap ID.
 * 'heap-id-pattern' is a regular expression which defines the heaps to be processed by the engines specified in this workflow.
