@@ -12,7 +12,7 @@ WUIC is designed to integrate many architectures. However, a basic one could be 
 * <b>Step 2</b>: the servlet extracts from the request URI a <b>workflow</b> ID. For now, just remember that in WUIC, a workflow describes the way you want to process a set of statics. 
 * <b>Step 3</b>: when a workflow needs to be executed, WUIC looks at first for the statics to be processed. They are provided by an associated <b>heap</b>. A heap is also identified by an ID and just contains a set of paths representing the statics to be loaded.
 * <b>Step 4</b>: the heap just has the paths representing the statics, but it can't open the stream to them itself. It consequently uses an associated <b>DAO</b> which, thanks to a given path, can provide access to the stream. Remember: the DAO will produce a <b>nut</b>. Nut is the term that will be used everywhere in WUIC to represent your static (or you also called a resource).
-* <b>Step 5</b>: once the nuts have been returned bu the heap, then a <b>chain of responsibility</b> composed of <b>engines</b> is called to process the nuts. Each engine has a particular purpose. There is an engine for caching, compressing or aggreagting nuts.
+* <b>Step 5</b>: once the nuts have been returned by the heap, then a <b>chain of responsibility</b> composed of <b>engines</b> is called to process the nuts. Each engine has a particular purpose. There is an engine for caching, compressing or aggreagting nuts.
 * <b>Step 6</b>: once nuts have been processed by engines, they are returned to the servlet. 
 * <b>Step 7</b>: the servlet just opens the stream provided by each nut and write it to the HTTP response.
 
