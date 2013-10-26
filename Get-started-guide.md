@@ -1,11 +1,11 @@
-This guide will show you how to integrate the WUIC library inside your project and how you can configure it.
+This guide will shows you how to integrate WUIC inside your project and how you can configure it.
 
 ### Prerequities
 
-You need to install first :
+You need to install first:
 * JDK 1.6
 * Maven 3
-* Servlet container (we advise to use Jetty 8 or Tomcat 7 which have been already tested)
+* Servlet container (we advise to use an [already tested server](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers))
 
 ### Define your WUIC version
 
@@ -15,20 +15,14 @@ Define in your pom.xml a property 'wuic.version' with the latest release availab
 
 We use SLF4J and WUIC comes with the API as dependency. Please refer to the [documentation](http://www.slf4j.org/manual.html) to import the logger you want.
 
-If you use JSP, add this dependency to your pom.xml :
-```xml
-     <dependency>
-         <groupId>com.github.wuic</groupId>
-         <artifactId>wuic-tag</artifactId>
-         <version>${wuic.version}</version>
-      </dependency>
-```
 
-To integrate the WUIC library into your application, you have the choice between two maven dependencies. It depends of the use of JSPs to build the pages in your applicatoin.
+Maven comes with various integration solution. We will cover here a basic configuration where :
+- processed statics are served by our static container
+- we use the useful XML configuration mechanism
+- we build our views with pure HTML, JSP or Thymeleaf (each solutions has its specific maven dependencies)
 
-In this case, you will be able to use the JSP tag !
+First of all, if we serve the web statics from our own servlet container, then we have to include this dependency. 
 
-If you don't use JSP, you can't use the tag so just add this dependency :
 ```xml
      <dependency>
          <groupId>com.github.wuic</groupId>
@@ -37,26 +31,39 @@ If you don't use JSP, you can't use the tag so just add this dependency :
       </dependency>
 ```
 
-If you need some extensions to support FTP or SSH, you can refer to the [dependency management](https://github.com/gdrouet/wuic/wiki/Dependency-management) section to see how it works !
+If you develop with pure HTML, that's it! But if you want to beneficiate of all WUIC capabilities, then you may be interested by Thymeleaf dialect or JSP tag. In this last case, include this for JSP:
+```xml
+     <dependency>
+         <groupId>com.github.wuic</groupId>
+         <artifactId>wuic-tag</artifactId>
+         <version>${wuic.version}</version>
+      </dependency>
+```
+
+or this if your are using thymeleaf:
+```xml
+     <dependency>
+         <groupId>com.github.wuic</groupId>
+         <artifactId>wuic-thymeleaf</artifactId>
+         <version>${wuic.version}</version>
+      </dependency>
+```
+
+If you need some extensions to support extra protocol like FTP or SSH, you can refer to the [dependency management](https://github.com/gdrouet/wuic/wiki/Dependency-management) section to see how it works !
 
 ### Configure your web.xml
 
-You need to declare the WUIC servlet which will treat all the requests from the client side inside your web.xml.
-
+To serve processed nuts in our servlet cointainer, then you need to declare the WUIC servlet which treats all the requests from the browser inside your web.xml file.
 ```xml
     <servlet>
         <description>WUIC servlet</description>
         <servlet-name>wuic</servlet-name>
         <servlet-class>com.github.wuic.servlet.WuicServlet</servlet-class>
-        <init-param>
-            <param-name>c.g.w.wuicContextPath</param-name>
-            <param-value>/wuic/</param-value>
-        </init-param>
         <load-on-startup>1</load-on-startup>
     </servlet>
 ```
 
-Note that you need to specify the context path which handles the WUIC's requests as an init-param only if you use the JSP tag. In that case, the path must be the same as chosen in the servlet mapping :
+Choose your servlet mapping for WUIC, for instance:
 
 ```xml
     <servlet-mapping>
@@ -65,7 +72,22 @@ Note that you need to specify the context path which handles the WUIC's requests
     </servlet-mapping>
 ```
 
-### Configure your wuic.xml
+Add also an "init-param" specifying this servlet mapping in a configuration point reachable by WUIC:
+```xml
+    <init-param>
+        <param-name>c.g.w.wuicContextPath</param-name>
+        <param-value>/wuic/</param-value>
+    </init-param>
+```
+
+And finally the listener that will lauch WUIC by reading this "init-param":
+```xml
+    <listener>
+        <listener-class>com.github.wuic.jee.WuicServletContextListener</listener-class>
+    </listener>
+```
+
+### Configure your wuic.xml file
 
 The easiest and fastest way to configure WUIC is to put in the root of your classpath a file named 'wuic.xml'.
 
@@ -95,7 +117,7 @@ Then you can declare heaps for your Javascript and CSS nuts.
 ```
 
 * 'id' is an unique identifier for you heap.
-* 'dao-builder-id' is the identifier of a NutDao which can loads the nuts represented by the specified 'nut-path'. WUIC injects in the context default DAOs with an ID starting with 'wuicDefault' followed by the simple class name of the DAO. Those DAOs have a default configuration, here we use a 'ClasspathNutDaoBuilder' injected by default which looks for nuts at the root of the classpath. Consequently, your project must contain in your classpath /js/foo.js and /css/foo.css files.
+* 'dao-builder-id' is the identifier of a NutDao which can loads the nuts represented by the specified 'nut-path'. WUIC injects in the context default DAOs with an ID starting with 'wuicDefault' followed by the simple class name of the DAO. For instance, if a DAO called 'FooDao' exists, then an instance with default configuration identified by 'wuicDefaultFooBuilder' will be created. Here we use a 'ClasspathNutDaoBuilder' injected by default which looks for nuts at the root of the classpath. Consequently, your project must contain in your classpath /js/foo.js and /css/foo.css files.
 
 ### Import your nuts
 
@@ -114,15 +136,26 @@ If you use the JSP tag, you can simply declare the tag inside your JSP...
 <wuic:html-import pageName="js" />
 ```
 
-If you don't use JSP, just write the imports directly in HTML :
+If you use the Thymeleaf dialect, include a heap like this :
+```
+<html>
+    <head wuic:import="css|js">
+        ...
+    </head>
+    <body>
+        ...
+    </body>
+</html>
+```
 
+If you don't use JSP or Thymeleaf, just write the imports directly in HTML :
 ```
 <link rel="stylesheet" type="text/css" href="/wuic/css/aggregate.css">
 <script src="/wuic/js/aggregate.js" type="text/javascript">
 ```
-And that's the end ! Now consider how it will be easy to update/delete/create files on your page and keep them processed.
+And that's the end! Now consider how it will be easy to update/delete/create files on your page and keep them processed with WUIC.
 
-### Specifying custom DAOs
+### Go deeper: specifying custom DAOs
 
 If default DAOs are not configured as you want, then you can declare a new configuration like this :
 
@@ -159,7 +192,7 @@ Here we declare a DAO for classpath accesses which will retrieve any nut in /scr
 </wuic>
 ```
 
-With two files in your classpath : /scripts/css/foo.css and /scripts/js/foo.js !
+With two files in your classpath: /scripts/css/foo.css and /scripts/js/foo.js !
 
 ### Specifying your engines
 
