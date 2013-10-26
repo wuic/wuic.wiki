@@ -15,7 +15,6 @@ Define in your pom.xml a property 'wuic.version' with the latest release availab
 
 We use SLF4J and WUIC comes with the API as dependency. Please refer to the [documentation](http://www.slf4j.org/manual.html) to import the logger you want.
 
-
 Maven comes with various integration solution. We will cover here a basic configuration where :
 - processed statics are served by our static container
 - we use the useful XML configuration mechanism
@@ -72,12 +71,12 @@ Choose your servlet mapping for WUIC, for instance:
     </servlet-mapping>
 ```
 
-Add also an "init-param" specifying this servlet mapping in a configuration point reachable by WUIC:
+Add also an "context-param" specifying this servlet mapping in a configuration point reachable by WUIC:
 ```xml
-    <init-param>
+    <context-param>
         <param-name>c.g.w.wuicContextPath</param-name>
-        <param-value>/wuic/</param-value>
-    </init-param>
+        <param-value>/wuic</param-value>
+    </context-param> 
 ```
 
 And finally the listener that will lauch WUIC by reading this "init-param":
