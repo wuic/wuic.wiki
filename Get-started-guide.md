@@ -115,8 +115,12 @@ Then you can declare heaps for your Javascript and CSS nuts.
 </wuic>
 ```
 
-* 'id' is an unique identifier for you heap.
-* 'dao-builder-id' is the identifier of a NutDao which can loads the nuts represented by the specified 'nut-path'. WUIC injects in the context default DAOs with an ID starting with 'wuicDefault' followed by the simple class name of the DAO. For instance, if a DAO called 'FooDao' exists, then an instance with default configuration identified by 'wuicDefaultFooBuilder' will be created. Here we use a 'ClasspathNutDaoBuilder' injected by default which looks for nuts at the root of the classpath. Consequently, your project must contain in your classpath /js/foo.js and /css/foo.css files.
+* <b>'id'</b> is an unique identifier for you heap.
+* <b>'dao-builder-id'</b> is the identifier of a NutDao which can loads the nuts represented by the specified 'nut-path'. WUIC injects in the context default DAOs with an ID starting with 'wuicDefault' followed by the simple class name of the DAO. For instance, if a DAO called 'FooDao' exists, then an instance with default configuration identified by 'wuicDefaultFooBuilder' will be created. Here we use a 'ClasspathNutDaoBuilder' injected by default which looks for nuts at the root of the classpath. Consequently, your project must contain in your classpath /js/foo.js and /css/foo.css files.
+
+<b style="color:red;">Known issue</b>
+
+An [issue](https://github.com/gdrouet/wuic/issues/65) has to be noticed here. WUIC is not able for now to  understand that the "../" string means "parent path". Consequently, you should not use it. This rule is the same for you URLs inside you CSS for @import or background rules. 
 
 ### Import your nuts
 
@@ -193,6 +197,25 @@ Here we declare a DAO for classpath accesses which will retrieve any nut in /scr
 
 With two files in your classpath: /scripts/css/foo.css and /scripts/js/foo.js !
 
+<b style="color:red;">Important</b>
+
+Any nuts referenced by the declared nut should be accessible from its associated DAO. Common mistake is to for instance import an image in 'background' rule inside a CSS with a path not relative to the DAO's base path associated to the CSS nut.
+
+For instance, this confgiration won't work :
+* DAO with base path '/css'
+* Heap with path 'foo.css'
+* An image referenced in 'foo.css' with url('image/foo.png')
+* A structure like this :<br/>
+|_ css/foo.css<br/>
+|_ image/foo.png
+ 
+Because the base path of the DAO associated to 'foo.js' is '/css', the image referenced in 'foo.css' will be expected to be found at '/css/image/foo.png'.
+
+Finally, it is better to define for instance a base path called '/statics' and to have a structure like this :<br/>
+|_ statics/css/foo.css<br/>
+|_ statics/image/foo.png
+
+
 ### Specifying your engines
 
 WUIC is fully modular and use engines provided out of the box. However, caching or compressing are some tasks you may want to delegate to external APIs like YUICompressor or EhCache. We will introduce how to do this with WUIC for those two APIs.
@@ -262,8 +285,8 @@ So if we want to specify specific engines in a workflow, we have to declare it :
 
 * Note that we have excluded the cache based on a memory map because we only want to use EhCache to cache nuts
 * As it is done for DAOs, WUIC creates default engine builders so you can refer there ID.
-* 'id-prefix' is a string that prefix the workflow ID which will be followed by the heap ID.
-* 'heap-id-pattern' is a regular expression which defines the heaps to be processed by the engines specified in this workflow.
+* <b>'id-prefix'</b> is a string that prefix the workflow ID which will be followed by the heap ID.
+* <b>'heap-id-pattern'</b> is a regular expression which defines the heaps to be processed by the engines specified in this workflow.
 * By default, compression is enabled on YUI Compressor engines
 * By default, cache is enabled in EhCache engine which looks for a cache named 'wuicCache' in a 'ehcache.xml' file at the root of the classpath. If the cache is not found, it creates a default one.
 
