@@ -30,7 +30,7 @@ If the version appears explicitly, it means that WUIC has been tested under it. 
     <td></td>
     <td>7</td>
     <td></td>
-    <td></td>
+    <td>7</td>
     <td></td>
   </tr>
 </table>
