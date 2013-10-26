@@ -1,7 +1,7 @@
 # Home
-## Introduction
+## Design introduction
 
-Fisrt of all don't forget to take a look at the [website](http://gdrouet.github.io/wuic/) ;)
+Fisrt of all don't forget to take a look at the [website](http://gdrouet.github.io/wuic/) for a general introduction ;)
 
 ### Standard approach
 
@@ -22,6 +22,16 @@ To be confortable with WUIC, you simply need to remember the key words used here
 * <b>Heap</b>: this is a set of nuts that you use to organize them
 * <b>Engine</b>: the engine is a class which can process your nuts with a particular role (caching, aggregating, compressing, etc)
 * <b>Workflow</b>: Associates a heap to a <b>chain of responsibility</b> composed of engines. This way, the workflow describes how you want to process your nuts.
+
+### URL computation mechanism
+
+Regarding the previous diagram, you may have a few questions. Maybe one of them is "How do I know the URL pointing to my <del>static</del> nut ?".
+
+Well, you can compute them easily if you write your application in pure HTML but if you are using JSP or Thymeleaf, WUIC provides a support to inject import statement directly into your HTML. Let's modify a little the previous diagram:
+<img src="http://gdrouet.github.io/wuic/wiki-images/process-overview2.png" alt="standard"/>
+
+1°) The page is rendered on server side when the browser retrieves the page
+2°) JSP tag/Thymeleaf dialect runs the workflow and dynamically generates HTML import with appropriate URLs.
 
 ## Caution
 
