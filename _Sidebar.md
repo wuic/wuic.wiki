@@ -1,7 +1,8 @@
 ## Tutorials
- * [Get started guide (0.4.0+)](https://github.com/gdrouet/wuic/wiki/Get-started-guide)
+ * [Get started guide (0.4.1)](https://github.com/gdrouet/wuic/wiki/Get-started-guide)
  * [Get started guide (0.3.5)](https://github.com/gdrouet/wuic/wiki/Get-started-guide-%280.3.5%29)
  * [Migrating from 0.3.5 to 0.4.0](https://github.com/gdrouet/wuic/wiki/Migrating-to-0.4.x)
+ * [Migrating from 0.4.0 to 0.4.1](https://github.com/gdrouet/wuic/wiki/Migrating-from-0.4.0-to-0.4.1)
 
 ## References
  * [List of supported servers](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers)
