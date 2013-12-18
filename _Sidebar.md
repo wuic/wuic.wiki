@@ -8,7 +8,7 @@
  * [List of supported servers](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers)
  * [License](https://github.com/gdrouet/wuic/wiki/License)
  * [FAQ](https://github.com/gdrouet/wuic/wiki/FAQ)
- * [Resource access protocol](https://github.com/gdrouet/wuic/wiki/Resource-access-protocol)
+ * [Access protocol: NutDao](https://github.com/gdrouet/wuic/wiki/Access-protocol:-the-NutDao-interface)
  * [DAO](https://github.com/gdrouet/wuic/wiki/Data-Access-Object)
  * [Error codes](https://github.com/gdrouet/wuic/wiki/Error-codes)
 
