@@ -7,6 +7,7 @@
 
 #### Advanced ####
 * [I turn on the regex option in my wuic.xml and no nuts match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#i-turn-on-the-regex-option-in-my-wuicxml-and-no-nuts-match-my-regular-expression)
+* [Polling feature not always works when nuts are embedded in the webapp](https://github.com/gdrouet/wuic/wiki/FAQ#polling-feature-not-always-works-when-nuts-are-embedded-in-the-webapp)
 * [Got NoClassDefFoundError or NoClassDefFoundException when I use WUIC](https://github.com/gdrouet/wuic/wiki/FAQ#got-noclassdeffounderror-or-noclassdeffoundexception-when-i-use-wuic)
 * [Can nuts processed by WUIC have the same name ?](https://github.com/gdrouet/wuic/wiki/FAQ#can-nuts-processed-by-wuic-have-the-same-name-)
 * [My nuts referenced in CSS with @import or background-url are not processed by WUIC](https://github.com/gdrouet/wuic/wiki/FAQ#my-nuts-referenced-in-css-with-import-or-background-url-are-not-processed-by-wuic)
@@ -46,6 +47,14 @@ However, the JAVA API won't be always used to check if a nut matches or not. In 
 * HTTP : not supported. Applying a research based on a regular expression is tricky and maybe not possible.
 * Others : the [Matcher](http://docs.oracle.com/javase/6/docs/api/java/util/regex/Matcher.html) in Java API will be used. Just keep in mind that test excludes the base path you configured for the [resource factory builder](http://gdrouet.github.io/wuic/apidocs/com/github/wuic/resource/WuicResourceFactoryBuilder.html). For example, if your base path is /foo/bar, two files /foo/image.png and /foo/bar/wuic/image.png exist and your pattern is .*wuic*.png, then only /foo/bar/wuic.png will match because /foo/image.png is outside the base path.
 
+### Polling feature not always works when nuts are embedded in the webapp
+
+Two different supports of webapp accesses are provided by WUIC : one for exploded war deployment and one for packaged deployment.
+
+WUIC detects transparently when the war file is exploded by the server. In this case, it uses a mechanism which supports polling so update could be detected easily. However, if you deploy a packaged war without exploding it, the ServletContext does not provide real path on the file system so WUIC is not able to find it and to check the last modification date.
+
+Take care of how you deploy your application. We encourage to use polling feature for webapp resources only for cache invalidation during development. In this context, you can use exploded mode on your local server. However, when your to production, you may deploy the packaged war without exploding it to prevent manual modifications and to guarantee the running version. This consideration does not suit the polling philosophy which considers hot redeployment. In that case, you may prefer to perform polling operations on files outside the webapp.
+
 ### How can I show the logs of WUIC ?
 
 WUIC uses SLF4J as logging facade. You can refer to the SLF4J documentation to see how configure logs. Usually, if your log level filter strategy is based on package, keep in mind that all classes of WUIC are under the com.github.wuic package.
@@ -68,7 +77,9 @@ The problem is certainly related to your dependency management. You can take a l
 
 ### Can nuts processed by WUIC have the same name ?
 
-Technically, two nuts could have the same name if they are not referenced by the same heap. However, we strongly recommand to name all you nuts differently to keep a configuration easy to understand. Moreover, we don't guarantee that in a future release, declaring to nuts with the same name will be allowed, even if they are referenced by different heaps.
+Often, two nuts could have the same name if they are not referenced by the same heap. However, we strongly recommand to name all you nuts differently to keep a configuration easy to understand.
+
+Moreover, we don't guarantee that in a future release, declaring to nuts with the same name will be allowed, even if they are referenced by different heaps. Actually, there's already a case where names could be in conflict. This conflict happens when you have a nut named 'foo.js' and another nut 'foo.js' referenced with the '../' notation (so you have something like '../../foo.js').
 
 ### My nuts referenced in CSS with @import or background-url are not processed by WUIC
 
