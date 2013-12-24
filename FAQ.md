@@ -90,3 +90,9 @@ Imagine you have a CSS 'foo/bar.css' declared in a heap associated to a NutDao c
 If the computed path does not exists, then WUIC will just log the warning and won't build the nut.
 
 ### How my CSS classes names are generated when sprites are computed ?
+
+Naming convention is the same for both CSS and Javascript sprite usage.
+
+In CSS, a class is created while in Javascript, a new property is added to the global constant "WUIC_SPRITE". Both names corresponds to the concatenation of the heap ID (and not workflow ID), an underscore and the nut name. For the nut name, the extension and the parent path are previously removed.  Because the allowed name are very constrained for CSS class names and javascript properties, WUIC allways replaces any non letter character by an underscore. 
+
+For instance, nut 'foo/bar/baz/My Image.png' in heap "My Sprite" will result in a CSS class/javascript property named 'My_Sprite_My_Image'.
