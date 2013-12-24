@@ -77,9 +77,11 @@ The problem is certainly related to your dependency management. You can take a l
 
 ### Can nuts processed by WUIC have the same name ?
 
-Often, two nuts could have the same name if they are not referenced by the same heap. However, we strongly recommand to name all you nuts differently to keep a configuration easy to understand.
+Often, two nuts could have the same name if they are not referenced by the same heap. However, we strongly recommand to name all you nuts differently to keep a configuration easy to understand and which will works in all cases.
 
-Moreover, we don't guarantee that in a future release, declaring to nuts with the same name will be allowed, even if they are referenced by different heaps. Actually, there's already a case where names could be in conflict. This conflict happens when you have a nut named 'foo.js' and another nut 'foo.js' referenced with the '../' notation (so you have something like '../../foo.js').
+In fact, we don't guarantee that in a future release, declaring two nuts with the same name will be allowed, even if they are referenced by different heaps. Actually, there's already some cases where names could be in conflict :
+* happens when you have a nut named 'foo.js' and another nut 'foo.js' referenced with the '../' notation (so you have something like '../../foo.js').
+* happens when you use sprites because CSS class or Javascript property are formatted and simplified ('/bar/foo1.js' and '/foo/foo2.js' gives 'foo_').
 
 ### My nuts referenced in CSS with @import or background-url are not processed by WUIC
 
