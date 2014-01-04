@@ -70,7 +70,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|</td>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#heap">heap</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#heap-id">heap</a></td>
     <td></td>
   </tr>
   <tr>
