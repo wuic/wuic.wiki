@@ -275,6 +275,7 @@ The nut-path defines the path which allow to access a nut has child node. Finall
 
 Your heap could be a composition of another heaps. Inside a heap, you can refer an existing one with "heap-id" or declare a new heap on the fly.
 
+```xml
 <wuic>
     <heaps>
         <heap id="homepage-js" dao-builder-id="classPathBuilder">
@@ -287,6 +288,3 @@ Your heap could be a composition of another heaps. Inside a heap, you can refer 
     </heaps>
 </wuic>
 ```
-
-
-
