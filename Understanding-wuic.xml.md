@@ -258,15 +258,25 @@ A heap is identified by an unique ID and must defines a builder to use by defaul
 
 #### nut-path
 
-The nut-path defines the path which allow to access a nut has child node. Finally, you can represent a set of nuts if you associated DAO considers paths as regex.
+The nut-path defines the path which allow to access a nut has child node. Finally, you can represent a set of nuts if your associated DAO considers paths as regex.
 
 ```xml
 <wuic>
     <heaps>
         <heap id="common-js" default-builder="classPathBuilder"
-            <resource>/js/common.js</resource>
-            <resource regex="true">/js/misc/*.js</resource>
+            <nut-path>/js/common.js</nut-path>
+            <nut-path>/js/misc/*.js</nut-path>
         </heap>
+    </heaps>
+</wuic>
+```
+
+#### heap-id
+
+Your heap could be a composition of another heaps. Inside a heap, you can refer an existing one with "heap-id" or declare a new heap on the fly.
+
+<wuic>
+    <heaps>
         <heap id="homepage-js" dao-builder-id="classPathBuilder">
            <heap-id>common-js</heap-id>
            <heap id="homepage-js" dao-builder-id="http-resource-builder">
