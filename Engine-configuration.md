@@ -133,3 +133,20 @@ He is the list of all possible properties for each engine builder. Notes :
     <td>X</td>
   </tr>
 </table>
+
+<table>
+  <tr>
+    <td colspan="3" align="center"><b>Inspector</b></td>
+  </tr>
+  <tr>
+    <td>Property key</td>
+    <td>Default value</td>
+    <td>CssInspector*</td>
+  </tr>
+
+  <tr>
+    <td>*inspect</td>
+    <td>true</td>
+    <td>X</td>
+  </tr>
+</table>
