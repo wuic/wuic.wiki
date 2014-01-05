@@ -12,7 +12,9 @@ Engines could be configured with specific properties used to define an engine bu
 
 The possible properties for an engine are tightly coupled to the underlying project and its purpose.
 
-He is the list of all possible properties for each engine builder. In headers, note that the '*' at the end of the name should be replaced by 'EngineBuilder'. 
+He is the list of all possible properties for each engine builder. Notes :
+* In headers, '*' at the end of the name should be replaced by 'EngineBuilder'. 
+* In property name, '*' at the beginning of the name should be replaced by 'c.g.wuic.engine.'
 
 <table>
   <tr>
@@ -27,7 +29,7 @@ He is the list of all possible properties for each engine builder. In headers, n
   </tr>
 
   <tr>
-    <td>c.g.wuic.engine.compress</td>
+    <td>*compress</td>
     <td>true</td>
     <td>Activate script processing or not</td>
     <td>X</td>
@@ -35,7 +37,7 @@ He is the list of all possible properties for each engine builder. In headers, n
   </tr>
 
   <tr>
-    <td>c.g.wuic.engine.lineBreakPos</td>
+    <td>*lineBreakPos</td>
     <td>-1</td>
     <td>Column number where a \n is inserted</td>
     <td>X</td>
@@ -43,7 +45,7 @@ He is the list of all possible properties for each engine builder. In headers, n
   </tr>
 
   <tr>
-    <td>c.g.wuic.engine.obfuscate</td>
+    <td>*obfuscate</td>
     <td>true</td>
     <td>Obfuscate the code or not</td>
     <td>X</td>
@@ -51,7 +53,7 @@ He is the list of all possible properties for each engine builder. In headers, n
   </tr>
 
   <tr>
-    <td>c.g.wuic.charset</td>
+    <td>*charset</td>
     <td>UTF-8</td>
     <td>Charset used when reading text stream</td>
     <td>X</td>
@@ -59,7 +61,7 @@ He is the list of all possible properties for each engine builder. In headers, n
   </tr>
 
   <tr>
-    <td>c.g.wuic.engine.verbose</td>
+    <td>*verbose</td>
     <td>false</td>
     <td>Being verbose or not when processing</td>
     <td>X</td>
