@@ -15,6 +15,7 @@ The possible properties for an engine are tightly coupled to the underlying proj
 He is the list of all possible properties for each engine builder. Notes :
 * In headers, '*' at the end of the name should be replaced by 'EngineBuilder'. 
 * In property name, '*' at the beginning of the name should be replaced by 'c.g.wuic.engine.'
+* Find description of each property [here](http://gdrouet.github.io/wuic/apidocs/constant-values.html#com.github.wuic.ApplicationConfig) 
 
 <table>
   <tr>
