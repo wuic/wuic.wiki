@@ -69,3 +69,41 @@ He is the list of all possible properties for each engine builder. Notes :
   </tr>
 
 </table>
+
+<table>
+  <tr>
+    <td colspan="5" align="center"><b>Cache</b></td>
+  </tr>
+  <tr>
+    <td>Property key</td>
+    <td>Default value</td>
+    <td>Description</td>
+    <td>EhCache*</td>
+    <td>MemoryMap*</td>
+  </tr>
+
+  <tr>
+    <td>*cache</td>
+    <td>true</td>
+    <td>Activate cache or not</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+
+  <tr>
+    <td>*timeToLive</td>
+    <td>-1</td>
+    <td>Maximal duration of an entry in the cache (-1 means eternal)</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+
+  <tr>
+    <td>*cacheProviderClass</td>
+    <td>com.github.wuic.engine.impl.ehcache.DefaultEhCacheProvider</td>
+    <td>Implementation of com.github.wuic.engine.CacheProvider that creates the cache</td>
+    <td>X</td>
+    <td></td>
+  </tr>
+
+</table>
