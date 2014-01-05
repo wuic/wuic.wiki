@@ -28,6 +28,9 @@ Each time you specify a class, you can override its default properties. For inst
 
 Not all properties are supported by each builder. Here is a table which describe them and their support by builder. A description of each key can be found in the [javadoc](http://gdrouet.github.io/wuic/apidocs/com/github/wuic/ApplicationConfig.html). 
 
+Note :
+* In property name, '*' at the beginning of the name should be replaced by 'c.g.wuic.dao.'
+
 <table>
   <tr>
     <td>Property key</td>
@@ -43,7 +46,7 @@ Not all properties are supported by each builder. Here is a table which describe
   </tr>
 
   <tr>
-    <td>c.g.wuic.basePath</td>
+    <td>*basePath</td>
     <td>N/A (*)</td>
     <td>X</td>
     <td>X</td>
@@ -56,7 +59,7 @@ Not all properties are supported by each builder. Here is a table which describe
   </tr>
 
   <tr>
-    <td>c.g.wuic.basePathAsSystemProperty</td>
+    <td>*basePathAsSystemProperty</td>
     <td>false</td>
     <td>X</td>
     <td>X</td>
@@ -69,7 +72,7 @@ Not all properties are supported by each builder. Here is a table which describe
   </tr>
 
   <tr>
-    <td>c.g.wuic.proxyUris</td>
+    <td>*proxyUris</td>
     <td>null</td>
     <td>X</td>
     <td>X</td>
@@ -82,7 +85,7 @@ Not all properties are supported by each builder. Here is a table which describe
   </tr>
 
   <tr>
-    <td>c.g.wuic.pollingInterleave</td>
+    <td>*pollingInterleave</td>
     <td>-1</td>
     <td>X</td>
     <td>X</td>
@@ -95,7 +98,7 @@ Not all properties are supported by each builder. Here is a table which describe
   </tr>
 
   <tr>
-    <td>c.g.wuic.regex</td>
+    <td>*regex</td>
     <td>false</td>
     <td>X</td>
     <td>X</td>
@@ -108,7 +111,7 @@ Not all properties are supported by each builder. Here is a table which describe
   </tr>
 
   <tr>
-    <td>c.g.wuic.login</td>
+    <td>*login</td>
     <td>null</td>
     <td></td>
     <td></td>
@@ -121,7 +124,7 @@ Not all properties are supported by each builder. Here is a table which describe
   </tr>
 
   <tr>
-    <td>c.g.wuic.password</td>
+    <td>*password</td>
     <td>null</td>
     <td></td>
     <td></td>
@@ -134,7 +137,7 @@ Not all properties are supported by each builder. Here is a table which describe
   </tr>
 
   <tr>
-    <td>c.g.wuic.serverDomain</td>
+    <td>*serverDomain</td>
     <td>localhost</td>
     <td></td>
     <td></td>
@@ -147,7 +150,7 @@ Not all properties are supported by each builder. Here is a table which describe
   </tr>
 
   <tr>
-    <td>c.g.wuic.serverPort</td>
+    <td>*serverPort</td>
     <td>null</td>
     <td></td>
     <td></td>
@@ -160,7 +163,7 @@ Not all properties are supported by each builder. Here is a table which describe
   </tr>
 
   <tr>
-    <td>c.g.wuic.cloudBucket</td>
+    <td>*cloudBucket</td>
     <td>null</td>
     <td></td>
     <td></td>
