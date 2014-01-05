@@ -1,5 +1,3 @@
-####<font color="red">This page is the target description of how the wuic.xml will be deisgned in the v0.4.0 of the project !
-
 There is several ways to access resources which : FTP, HTTP, SSH, etc
 
 WUIC access provide support for each protocol. A protocol is wrapped by a NutDao implementation which is built thanks to a NutDaoBuilder implementation. You can choose to use a protocol when you refer a NutDaoBuilder in your heap. In you wuic.xml, you will declare it like this :
@@ -26,10 +24,11 @@ Each time you specify a class, you can override its default properties. For inst
     </nut-dao-builder>
 ```
 
-Not all properties are supported by each builder. Here is a table which describe them and their support by builder. A description of each key can be found in the [javadoc](http://gdrouet.github.io/wuic/apidocs/com/github/wuic/ApplicationConfig.html). 
+Not all properties are supported by each builder. Here is a table which describe them and their support by builder.
 
 Note :
 * In property name, '*' at the beginning of the name should be replaced by 'c.g.wuic.dao.'
+* Find description of each property [here](http://gdrouet.github.io/wuic/apidocs/constant-values.html#com.github.wuic.ApplicationConfig) 
 
 <table>
   <tr>
