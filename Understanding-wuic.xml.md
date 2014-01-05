@@ -244,12 +244,12 @@ Defines the different heaps of nuts you can load in your application.
 
 #### heap
 
-A heap is identified by an unique ID and must defines a builder to use by default (default-builder attribute). The builder is referenced thanks to its ID.
+A heap is identified by an unique ID and must defines a builder to use (dao-builder-id attribute). The builder is referenced thanks to its ID.
 
 ```xml
 <wuic>
     <heaps>
-        <heap id="common-js" default-builder="classPathBuilder">
+        <heap id="common-js" dao-builder-id="classPathBuilder">
             ... 
         </heap>
     </heaps>
@@ -286,5 +286,65 @@ Your heap could be a composition of another heaps. Inside a heap, you can refer 
            <nut-path>js/bar.js</nut-path>
         <heap>
     </heaps>
+</wuic>
+```
+
+#### workflows
+
+The workflows describe the way the heap could be processed. They are the bridge between the heaps and the engines.
+
+```xml
+<wuic>
+    <workflows>
+           ...
+    </workflows>
+</wuic>
+```
+
+#### workflow
+
+The workflow is declared to be applied on a set of heaps described with the "heap-id-pattern" property interpreted has a regex. Each heap's name matching the regex will be associated to a workflow identified by the heap name and eventually a prefix specified in "id-prefix" property.
+
+Below, the example shows that a workflow will be created for each heap with a name containing "image" word. Those workflows will be named with a string starting with "sprite-".
+
+```xml
+<wuic>
+    <workflows>
+        <workflow id-prefix="sprite-" heap-id-pattern=".*image">
+            ...
+        </workflow>
+    </workflows>
+</wuic>
+```
+
+### engine-chain
+
+The engines chain will refers all the engines to use when processing the workflow. They could be specified in any order, WUIC will order them by kind, especially to guarantee that cache engine will be at the head of the chain.
+
+```xml
+<wuic>
+    <workflows>
+        <workflow id-prefix="js-image" heap-id-pattern="sprite-">
+            <engine-chain>
+                ...
+            </engine-chain>
+        </workflow>
+    </workflows>
+</wuic>
+```
+
+#### engine-builder-id
+
+The engine-builder-id contains has child text node the ID of an existing engine builder to be added in the chain of responsibility executed by the workflow.
+
+```xml
+<wuic>
+    <workflows>
+        <workflow id-prefix="js-image" heap-id-pattern="sprite-">
+            <engine-chain>
+                <engine-builder-id>jsSprite</engine-builder-id>
+            </engine-chain>
+        </workflow>
+    </workflows>
 </wuic>
 ```
