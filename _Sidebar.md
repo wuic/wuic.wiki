@@ -9,6 +9,7 @@
  * [License](https://github.com/gdrouet/wuic/wiki/License)
  * [FAQ](https://github.com/gdrouet/wuic/wiki/FAQ)
  * [Access protocol: NutDao](https://github.com/gdrouet/wuic/wiki/Data-Access-Object)
+ * [Engine configuration](https://github.com/gdrouet/wuic/wiki/Engine-configuration)
  * [Error codes](https://github.com/gdrouet/wuic/wiki/Error-codes)
 
 ## Design
