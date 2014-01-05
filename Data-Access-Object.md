@@ -174,4 +174,4 @@ Not all properties are supported by each builder. Here is a table which describe
 
 </table>
 
-(*) The default party for the basePath is actually the root path of the underlying protocol. It could C:\ for a disk DAO running on windows or the absolute path of the deployment directory for the webapp DAO.
+(*) The default part for the basePath is actually the root path of the underlying protocol. It could C:\ for a disk DAO running on windows or the absolute path of the deployment directory for the webapp DAO.
