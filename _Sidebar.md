@@ -5,8 +5,6 @@
  * [List of supported servers](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers)
  * [License](https://github.com/gdrouet/wuic/wiki/License)
  * [FAQ](https://github.com/gdrouet/wuic/wiki/FAQ)
- * [Access protocol: NutDao](https://github.com/gdrouet/wuic/wiki/Data-Access-Object)
- * [Engine configuration](https://github.com/gdrouet/wuic/wiki/Engine-configuration)
  * [Error codes](https://github.com/gdrouet/wuic/wiki/Error-codes)
 
 ## Design
@@ -17,5 +15,7 @@
 
 ## API
 * [Understanding wuic.xml](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml)
-* [Core API](https://github.com/gdrouet/wuic/wiki/Core-API)
-* [Javadoc](http://gdrouet.github.io/wuic/apidocs/)
+
+ * [Access protocol: NutDao](https://github.com/gdrouet/wuic/wiki/Data-Access-Object)
+ * [Engine configuration](https://github.com/gdrouet/wuic/wiki/Engine-configuration)
+ * [Javadoc](http://gdrouet.github.io/wuic/apidocs/)
