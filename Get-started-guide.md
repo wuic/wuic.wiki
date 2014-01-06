@@ -297,7 +297,13 @@ With this configuration, WUIC will pick up appropriate engines for the nuts to b
 
 Finally, you will import your heap through your custom workflow like that :
 
-```
+```xml
 <wuic:html-import pageName="my-css" />
 <wuic:html-import pageName="my-js" />
+```
+
+or 
+
+```xml
+<wuic:html-import pageName="my-css|my-js" />
 ```
