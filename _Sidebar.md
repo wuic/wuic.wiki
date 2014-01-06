@@ -15,7 +15,6 @@
 
 ## API
 * [Understanding wuic.xml](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml)
-
- * [Access protocol: NutDao](https://github.com/gdrouet/wuic/wiki/Data-Access-Object)
- * [Engine configuration](https://github.com/gdrouet/wuic/wiki/Engine-configuration)
- * [Javadoc](http://gdrouet.github.io/wuic/apidocs/)
+* [Access protocol: NutDao](https://github.com/gdrouet/wuic/wiki/Data-Access-Object)
+* [Engine configuration](https://github.com/gdrouet/wuic/wiki/Engine-configuration)
+* [Javadoc](http://gdrouet.github.io/wuic/apidocs/)
