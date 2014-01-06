@@ -203,7 +203,7 @@ Any nuts referenced by the declared nut should be accessible from its associated
 
 For instance, this confgiration won't work :
 * DAO with base path '/css'
-* Heap with path 'foo.css'
+* Nut with path 'foo.css'
 * An image referenced in 'foo.css' with url('image/foo.png')
 * A structure like this :<br/>
 |_ css/foo.css<br/>
