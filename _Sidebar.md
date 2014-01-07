@@ -14,7 +14,8 @@
  * [Dependency management](https://github.com/gdrouet/wuic/wiki/Dependency-management)
 
 ## API
-* [Understanding wuic.xml](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml)
-* [Access protocol: NutDao](https://github.com/gdrouet/wuic/wiki/Data-Access-Object)
+* [Configuring wuic.xml](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml)
+* [Configuring web.xml](https://github.com/gdrouet/wuic/wiki/Configuring-wuic.xml)
+* [Understanding NutDao](https://github.com/gdrouet/wuic/wiki/Data-Access-Object)
 * [Engine configuration](https://github.com/gdrouet/wuic/wiki/Engine-configuration)
 * [Javadoc](http://gdrouet.github.io/wuic/apidocs/)
