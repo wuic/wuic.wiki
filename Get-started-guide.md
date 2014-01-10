@@ -215,6 +215,9 @@ Finally, it is better to define for instance a base path called '/statics' and t
 |_ statics/css/foo.css<br/>
 |_ statics/image/foo.png
 
+<b style="color:red;">Another important</b>
+
+Another reason to specify a particular base path is to make the file research faster. If you let the default base path, a large set of unecessary files could be scanned.
 
 ### Specifying your engines
 
