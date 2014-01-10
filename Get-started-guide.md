@@ -197,7 +197,7 @@ Here we declare a DAO for classpath accesses which will retrieve any nut in /scr
 
 With two files in your classpath: /scripts/css/foo.css and /scripts/js/foo.js !
 
-<b style="color:red;">Important</b>
+<b style="color:red;">Important note</b>
 
 Any nuts referenced by the declared nut should be accessible from its associated DAO. Common mistake is to for instance import an image in 'background' rule inside a CSS with a path not relative to the DAO's base path associated to the CSS nut.
 
@@ -215,7 +215,7 @@ Finally, it is better to define for instance a base path called '/statics' and t
 |_ statics/css/foo.css<br/>
 |_ statics/image/foo.png
 
-<b style="color:red;">Another important</b>
+<b style="color:red;">Another important not</b>
 
 Another reason to specify a particular base path is to make the file research faster. If you let the default base path, a large set of unecessary files could be scanned.
 
