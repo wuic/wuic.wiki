@@ -1,5 +1,8 @@
-## Tutorials
- * [Get started guide (latest)](https://github.com/gdrouet/wuic/wiki/Get-started-guide)
+## 5 minutes tutorials
+ * 1°) [JS/CSS processing]
+   * 2.a°) [Using JSP]
+   * 2.b°) [Using Thymeleaf]
+ 
 
 ## References
  * [List of supported servers](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers)
