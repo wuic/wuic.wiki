@@ -1,7 +1,7 @@
 ## 5 minutes tutorials
- * 1°) [Basic JS/CSS processing](https://github.com/gdrouet/wuic/wiki/basic-js-css-processing)
-   * 2.a°) [Using JSP](https://github.com/gdrouet/wuic/wiki/using-jsp)
-   * 2.b°) [Using Thymeleaf](https://github.com/gdrouet/wuic/wiki/using-thymeleaf)
+ * [1°) Basic JS/CSS processing](https://github.com/gdrouet/wuic/wiki/basic-js-css-processing)
+   * [2.a°) Using JSP](https://github.com/gdrouet/wuic/wiki/using-jsp)
+   * [2.b°) Using Thymeleaf](https://github.com/gdrouet/wuic/wiki/using-thymeleaf)
  
 
 ## References
