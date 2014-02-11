@@ -2,7 +2,7 @@
  * [1°) Basic JS/CSS processing](https://github.com/gdrouet/wuic/wiki/basic-js-css-processing)
    * [a°) Using JSP](https://github.com/gdrouet/wuic/wiki/using-jsp)
    * [b°) Using Thymeleaf](https://github.com/gdrouet/wuic/wiki/using-thymeleaf)
- 
+ * [2°) Customize locations](https://github.com/gdrouet/wuic/wiki/custom-locations)
 
 ## References
  * [List of supported servers](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers)
