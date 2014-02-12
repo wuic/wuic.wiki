@@ -69,7 +69,7 @@ So if we want to specify specific engines in a workflow, we have to declare it :
     </workflow-templates>
 
     <workflows>
-        <workflow id-prefix="my-" workflow-template-id heap-id-pattern=".*" />
+        <workflow id-prefix="my-" workflow-template-id="tpl" heap-id-pattern=".*" />
     </workflows>
 ```
 
