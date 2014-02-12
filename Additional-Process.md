@@ -43,7 +43,9 @@ Then, we have to specify to WUIC that some heaps should be processed with the gi
 <wuic:html-import workflowId="js" />
 ```
 
-At this stage, you could think that the possible imports are based on the existing heaps. That's wrong ! Actually, when you import a set of nuts, this is done through a workflow. A workflow processes some heaps with particular engines. Why we did'nt declare them before ? Because WUIC creates a workflow for each heap by default. Its ID is the heap ID so that's why you could import some nuts with the ID of your heap. In a workflow, WUIC also injects some default engines :
+At this stage, you could think that the possible imports are based on the existing heaps. That's wrong! Actually, when you import a set of nuts, this is done through a workflow. A workflow processes some heaps with particular engines. Why we did not declare them before? Because WUIC creates a workflow for each heap by default. Its ID is the heap ID so that's why you could import some nuts with the ID of your heap.
+
+Actually, to create a workflow, you need to refer to a workflow template which describes all the engines to be used. When a workflow is created automatically for a heap, WUIC use a default template with some default engines :
 * A cache based on a memory map for all type of nuts
 * A text aggregator for scripts
 * An image aggregator and an image compressor for images
@@ -53,8 +55,8 @@ Note that there is not script compressor by default.
 So if we want to specify specific engines in a workflow, we have to declare it :
 
 ```xml
-    <workflows>
-        <workflow id-prefix="my-" heap-id-pattern=".*">
+    <workflow-templates>
+        <workflow-template id="tpl">
             <without>
                 <engine-builder-id>wuicDefaultMemoryMapCacheEngineBuilder</engine-builder-id>
             </without>
@@ -63,7 +65,11 @@ So if we want to specify specific engines in a workflow, we have to declare it :
                 <engine-builder-id>wuicDefaultYuiCompressorJavascriptEngineBuilder<engine-builder-id>
                 <engine-builder-id>wuicDefaultYuiCompressorCssEngineBuilder<engine-builder-id>
             </engine-chain>
-        </workflow>
+        </workflow-template>
+    </workflow-templates>
+
+    <workflows>
+        <workflow id-prefix="my-" workflow-template-id heap-id-pattern=".*" />
     </workflows>
 ```
 
