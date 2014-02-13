@@ -40,4 +40,4 @@ You can enable polling on a particular DAO like this:
 </nut-dao-builder>
 ```
 
-Each our, all nuts creates with the DAO will be polled. If any change is detected, then both browser and server caches are evicted to reload them.
+Each hour, all nuts creates with the DAO will be polled. If any change is detected, then both browser and server caches are evicted to reload them.
