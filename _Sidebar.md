@@ -5,6 +5,7 @@
  * [2°) Custom locations](https://github.com/gdrouet/wuic/wiki/custom-locations)
  * [3°) Additional process](https://github.com/gdrouet/wuic/wiki/additional-process)
  * [4°) Sprite computation](https://github.com/gdrouet/wuic/wiki/sprite-computation)
+ * [5°) Monitor changes](https://github.com/gdrouet/wuic/wiki/polling)
 
 ## References
  * [List of supported servers](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers)
