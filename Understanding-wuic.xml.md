@@ -1,5 +1,3 @@
-####<font color="red">This page is the target description of how the wuic.xml will be deisgned in the v0.4.0 of the project !
-
 The table bellow describes each tag and their hierarchy in the wuic.xml file :
 
 <table>
@@ -110,7 +108,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   </tr>
   <tr>
     <td>|____</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#workflows">workflows</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#workflow-templates">workflow-templates</a></td>
     <td></td>
     <td></td>
     <td></td>
@@ -118,7 +116,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#workflow">workflow</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#workflow-template">workflow-template</a></td>
     <td></td>
     <td></td>
   </tr>
@@ -135,6 +133,20 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td></td>
     <td>|_________</td>
     <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#engine-builder-id">engine-builder-id</a></td>
+  </tr>
+  <tr>
+    <td>|____</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#workflows">workflows</a></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>|_________</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#workflow">workflow</a></td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
@@ -258,7 +270,7 @@ A heap is identified by an unique ID and must defines a builder to use (dao-buil
 
 #### nut-path
 
-The nut-path defines the path which allow to access a nut has child node. Finally, you can represent a set of nuts if your associated DAO considers paths as regex.
+The nut-path defines the path that allows to access a nut has child node. Finally, you can represent a set of nuts if your associated DAO considers paths as regex.
 
 ```xml
 <wuic>
@@ -289,9 +301,69 @@ Your heap could be a composition of another heaps. Inside a heap, you can refer 
 </wuic>
 ```
 
-#### workflows
+#### workflow-templates
 
-The workflows describe the way the heap could be processed. They are the bridge between the heaps and the engines.
+The workflow templates describe the way the nut could be processed.
+
+```xml
+<wuic>
+    <workflow-templates>
+           ...
+    </workflow-templates>
+</wuic>
+```
+
+#### workflow-template
+
+The workflow template is declared to contain a list of engines. It is identified with an unique ID.
+
+Below, the example shows that a workflow template will be created and identified with 'tpl' ID.
+
+```xml
+<wuic>
+    <workflow-templates>
+        <workflow-template id="tpl">
+            ...
+        </workflow-template>
+    </workflow-templates>
+</wuic>
+```
+
+### engine-chain
+
+The engines chain will refers all the engines to use when processing the workflow. They could be specified in any order, WUIC will order them by kind, especially to guarantee that cache engine will be at the head of the chain.
+
+```xml
+<wuic>
+    <workflow-templates>
+        <workflow-template id-prefix="js-image" heap-id-pattern="sprite-">
+            <engine-chain>
+                ...
+            </engine-chain>
+        </workflow-template>
+    </workflow-templates>
+</wuic>
+```
+
+#### engine-builder-id
+
+The engine-builder-id contains has child text node the ID of an existing engine builder to be added in the chain of responsibility executed by the workflow.
+
+```xml
+<wuic>
+    <workflow-templates>
+        <workflow-template id-prefix="js-image" heap-id-pattern="sprite-">
+            <engine-chain>
+                <engine-builder-id>jsSprite</engine-builder-id>
+            </engine-chain>
+        </workflow-template>
+    </workflow-templates>
+</wuic>
+```
+
+#### workflow
+
+The workflows are the bridge between the heaps and the workflow template that list the engines to use.
 
 ```xml
 <wuic>
@@ -303,48 +375,26 @@ The workflows describe the way the heap could be processed. They are the bridge 
 
 #### workflow
 
-The workflow is declared to be applied on a set of heaps described with the "heap-id-pattern" property interpreted has a regex. Each heap's name matching the regex will be associated to a workflow identified by the heap name and eventually a prefix specified in "id-prefix" property.
+The workflow is declared to be applied on a set of heaps described with the "heap-id-pattern" property interpreted as a regex. Each heap's name matching the regex will be associated to a workflow identified by the heap name and eventually a prefix specified in "id-prefix" property.
+
+The workflow is always built on top of a template referenced with "workflow-template-id" property.
 
 Below, the example shows that a workflow will be created for each heap with a name containing "image" word. Those workflows will be named with a string starting with "sprite-".
 
 ```xml
 <wuic>
     <workflows>
-        <workflow id-prefix="sprite-" heap-id-pattern=".*image">
-            ...
-        </workflow>
+        <workflow id-prefix="sprite-" workflow-template-id="tpl" heap-id-pattern=".*image" />
     </workflows>
 </wuic>
 ```
 
-### engine-chain
-
-The engines chain will refers all the engines to use when processing the workflow. They could be specified in any order, WUIC will order them by kind, especially to guarantee that cache engine will be at the head of the chain.
+Another possibility is to replace "id-prefix" attribute by an "id" attribute. In this case, only one workflow is created identified by the value in the "id" attribute. This workflow is associated to a heap which is a composition of all heaps with an ID matching the "heap-id-pattern" attribute regex value.
 
 ```xml
 <wuic>
     <workflows>
-        <workflow id-prefix="js-image" heap-id-pattern="sprite-">
-            <engine-chain>
-                ...
-            </engine-chain>
-        </workflow>
-    </workflows>
-</wuic>
-```
-
-#### engine-builder-id
-
-The engine-builder-id contains has child text node the ID of an existing engine builder to be added in the chain of responsibility executed by the workflow.
-
-```xml
-<wuic>
-    <workflows>
-        <workflow id-prefix="js-image" heap-id-pattern="sprite-">
-            <engine-chain>
-                <engine-builder-id>jsSprite</engine-builder-id>
-            </engine-chain>
-        </workflow>
+        <workflow id="workflow" workflow-template-id="tpl" heap-id-pattern=".*image" />
     </workflows>
 </wuic>
 ```
