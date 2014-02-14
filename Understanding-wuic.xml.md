@@ -17,7 +17,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   </tr>
   <tr>
     <td>|____</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#nut-dao-builders">nut-dao-builders</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-nut-dao-builders">nut-dao-builders</a></td>
     <td></td>
     <td></td>
     <td></td>
@@ -25,7 +25,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td>|</td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#nut-dao-builder">nut-dao-builder</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-nut-dao-builder">nut-dao-builder</a></td>
     <td></td>
     <td></td>
   </tr>
@@ -33,7 +33,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|</td>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#properties">properties</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-properties">properties</a></td>
     <td></td>
   </tr>
   <tr>
@@ -41,11 +41,11 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td></td>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#property">property</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-property">property</a></td>
   </tr>
   <tr>
     <td>|____</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#heaps">heaps</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-heaps">heaps</a></td>
     <td></td>
     <td></td>
     <td></td>
@@ -53,7 +53,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td>|</td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#heap">heap</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-heap">heap</a></td>
     <td></td>
     <td></td>
   </tr>
@@ -61,26 +61,26 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|</td>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#nut-path">nut-path</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-nut-path">nut-path</a></td>
     <td></td>
   </tr>
   <tr>
     <td>|</td>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#heap-id">heap</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-heap-id">heap</a></td>
     <td></td>
   </tr>
   <tr>
     <td>|</td>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#heap">heap-id</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-heap">heap-id</a></td>
     <td></td>
   </tr>
   <tr>
     <td>|____</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#engine-builders">engine-builders</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-engine-builders">engine-builders</a></td>
     <td></td>
     <td></td>
     <td></td>
@@ -88,7 +88,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td>|</td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#engine-builder">engine-builder</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-engine-builder">engine-builder</a></td>
     <td></td>
     <td></td>
   </tr>
@@ -96,7 +96,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|</td>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#properties">properties</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-properties">properties</a></td>
     <td></td>
   </tr>
   <tr>
@@ -104,11 +104,11 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td></td>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#property">property</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-property">property</a></td>
   </tr>
   <tr>
     <td>|____</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#workflow-templates">workflow-templates</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-workflow-templates">workflow-templates</a></td>
     <td></td>
     <td></td>
     <td></td>
@@ -116,7 +116,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#workflow-template">workflow-template</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-workflow-template">workflow-template</a></td>
     <td></td>
     <td></td>
   </tr>
@@ -124,7 +124,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td></td>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#engine-chain">engine-chain</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-engine-chain">engine-chain</a></td>
     <td></td>
   </tr>
   <tr>
@@ -132,11 +132,11 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td></td>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#engine-builder-id">engine-builder-id</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-engine-builder-id">engine-builder-id</a></td>
   </tr>
   <tr>
     <td>|____</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#workflows">workflows</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-workflows">workflows</a></td>
     <td></td>
     <td></td>
     <td></td>
@@ -144,7 +144,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
   <tr>
     <td></td>
     <td>|_________</td>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#workflow">workflow</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-workflow">workflow</a></td>
     <td></td>
     <td></td>
   </tr>
