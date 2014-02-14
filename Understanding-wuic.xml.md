@@ -361,7 +361,7 @@ The engine-builder-id contains has child text node the ID of an existing engine 
 </wuic>
 ```
 
-#### workflow
+#### workflows
 
 The workflows are the bridge between the heaps and the workflow template that list the engines to use.
 
