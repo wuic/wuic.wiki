@@ -9,7 +9,7 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>Level 3</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wuic">wuic</a></td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-wuic">wuic</a></td>
     <td></td>
     <td></td>
     <td></td>
