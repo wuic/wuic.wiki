@@ -213,6 +213,36 @@ defines the class to be instanciated.
 </wuic>
 ```
 
+#### properties
+
+The properties define a list of settings for both 'nut-dao-builder' and 'engine-builder' elements.
+
+```xml
+<wuic>
+    <nut-dao-builders>
+        <nut-dao-builder id="http-resource-builder" type="HttpNutDaoBuilder">
+            <properties>
+                ...
+            <properties>
+        <nut-dao-builder>
+    </nut-dao-builders>
+</wuic>
+```
+
+or
+
+```xml
+<wuic>
+    <engine-builders>
+        <engine-builder id="jsSprite" type="ImageAggregatorEngineBuilder">
+            <properties>
+                ...
+            </properties>
+        </engine-builder>
+    </engine-builders>
+</wuic>
+```
+
 #### property
 
 A property used to initialize the builder. Defines a 'key' attribute and a 'value' as a child node.
@@ -221,8 +251,10 @@ A property used to initialize the builder. Defines a 'key' attribute and a 'valu
 <wuic>
     <nut-dao-builders>
         <nut-dao-builder id="http-resource-builder" type="HttpNutDaoBuilder">
-            <property key="c.g.wuic.httpServerDomain">gdrouet.github.io</property>
-            <property key="c.g.wuic.httpBasePath">wuic</property>
+            <properties>
+                <property key="c.g.wuic.httpServerDomain">gdrouet.github.io</property>
+                <property key="c.g.wuic.httpBasePath">wuic</property>
+            <properties>
         <nut-dao-builder>
     </nut-dao-builders>
 </wuic>
