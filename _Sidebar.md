@@ -14,9 +14,7 @@
  * [Error codes](https://github.com/gdrouet/wuic/wiki/Error-codes)
 
 ## Design
- * [Group](https://github.com/gdrouet/wuic/wiki/Group)
- * [WuicResource](https://github.com/gdrouet/wuic/wiki/WuicResource)
- * [Engine](https://github.com/gdrouet/wuic/wiki/Engine)
+ * [Caching mechanism](https://github.com/gdrouet/wuic/wiki/caching-mechanism)
  * [Dependency management](https://github.com/gdrouet/wuic/wiki/Dependency-management)
 
 ## API
