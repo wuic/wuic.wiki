@@ -102,9 +102,14 @@ For instance, nut 'foo/bar/baz/My Image.png' in heap "My Sprite" will result in 
 
 ### WUIC is great, how to follow the project ?
 
+You can [follow us on twitter](https://twitter.com/wuic_project).
+
+We also have [a forum](http://wuic-team.19876.n7.nabble.com).
 
 ### How can I contribute by using WUIC ?
 
+Please check our last [release](http://gdrouet.github.io/wuic/project.html#release). Any feedback is welcome. You can use the [forum](http://wuic-team.19876.n7.nabble.com) or the issue tracker on github.
 
 ### How can I contribute by coding ?
 
+We use the nice pull request feature from github. Please contribute by creating PR on the most recent snapshot-x.x.x branch of our repositories.
