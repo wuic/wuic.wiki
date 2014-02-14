@@ -14,9 +14,9 @@
 * [How my CSS classes names are generated when sprites are computed ?](https://github.com/gdrouet/wuic/wiki/FAQ#how-my-css-classes-names-are-generated-when-sprites-are-computed-)
 
 #### Contribute ####
-* WUIC is pretty, how to follow the project ?
-* How can I help by using WUIC ?
-* How can I help by coding ?
+* [WUIC is great, how to follow the project ?](https://github.com/gdrouet/wuic/wiki/FAQ#wuic-is-great--how-to-follow-the-project-)
+* [How can I contribute by using WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#how-can-i-contribute-by-using-wuic-)
+* [How can I contribute by coding ?](https://github.com/gdrouet/wuic/wiki/FAQ#how-can-i-contribute-by-coding-)
 
 ### What is the version of the JDK to use ?
 
@@ -99,3 +99,12 @@ Naming convention is the same for both CSS and Javascript sprite usage.
 In CSS, a class is created while in Javascript, a new property is added to the global constant "WUIC_SPRITE". Both names corresponds to the concatenation of the heap ID (and not workflow ID), an underscore and the nut name. For the nut name, the extension and the parent path are previously removed.  Because the allowed name are very constrained for CSS class names and javascript properties, WUIC allways replaces any non letter character by an underscore. 
 
 For instance, nut 'foo/bar/baz/My Image.png' in heap "My Sprite" will result in a CSS class/javascript property named 'My_Sprite_My_Image'.
+
+### WUIC is great, how to follow the project ?
+
+
+### How can I contribute by using WUIC ?
+
+
+### How can I contribute by coding ?
+
