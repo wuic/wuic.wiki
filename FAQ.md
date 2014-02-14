@@ -1,22 +1,22 @@
 #### Common ####
-* [What is the version of the JDK to use ?](https://github.com/gdrouet/wuic/wiki/FAQ#what-is-the-version-of-the-jdk-to-use-)
-* [What about performances ?](https://github.com/gdrouet/wuic/wiki/FAQ#what-about-performances-)
-* [What J2EE server can I use ?](https://github.com/gdrouet/wuic/wiki/FAQ#what-j2ee-server-can-i-use-)
-* [How can I show the logs of WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#how-can-i-show-the-logs-of-wuic-)
-* [Why so many logs are generated from JavascriptYuiCompressorErrorReporter ?](https://github.com/gdrouet/wuic/wiki/FAQ#why-so-many-logs-are-generated-from-javascriptyuicompressorerrorreporter-)
+* [What is the version of the JDK to use ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-what-is-the-version-of-the-jdk-to-use-)
+* [What about performances ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-what-about-performances-)
+* [What J2EE server can I use ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-what-j2ee-server-can-i-use-)
+* [How can I show the logs of WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-can-i-show-the-logs-of-wuic-)
+* [Why so many logs are generated from JavascriptYuiCompressorErrorReporter ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-why-so-many-logs-are-generated-from-javascriptyuicompressorerrorreporter-)
 
 #### Advanced ####
-* [I turn on the regex option in my wuic.xml and no nuts match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#i-turn-on-the-regex-option-in-my-wuicxml-and-no-nuts-match-my-regular-expression)
+* [I turn on the regex option in my wuic.xml and no nuts match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-i-turn-on-the-regex-option-in-my-wuicxml-and-no-nuts-match-my-regular-expression)
 * [Polling feature not always works when nuts are embedded in the webapp](https://github.com/gdrouet/wuic/wiki/FAQ#polling-feature-not-always-works-when-nuts-are-embedded-in-the-webapp)
-* [Got NoClassDefFoundError or NoClassDefFoundException when I use WUIC](https://github.com/gdrouet/wuic/wiki/FAQ#got-noclassdeffounderror-or-noclassdeffoundexception-when-i-use-wuic)
-* [Can nuts processed by WUIC have the same name ?](https://github.com/gdrouet/wuic/wiki/FAQ#can-nuts-processed-by-wuic-have-the-same-name-)
-* [My nuts referenced in CSS with @import or background-url are not processed by WUIC](https://github.com/gdrouet/wuic/wiki/FAQ#my-nuts-referenced-in-css-with-import-or-background-url-are-not-processed-by-wuic)
-* [How my CSS classes names are generated when sprites are computed ?](https://github.com/gdrouet/wuic/wiki/FAQ#how-my-css-classes-names-are-generated-when-sprites-are-computed-)
+* [Got NoClassDefFoundError or NoClassDefFoundException when I use WUIC](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-got-noclassdeffounderror-or-noclassdeffoundexception-when-i-use-wuic)
+* [Can nuts processed by WUIC have the same name ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-can-nuts-processed-by-wuic-have-the-same-name-)
+* [My nuts referenced in CSS with @import or background-url are not processed by WUIC](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-my-nuts-referenced-in-css-with-import-or-background-url-are-not-processed-by-wuic)
+* [How my CSS classes names are generated when sprites are computed ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-my-css-classes-names-are-generated-when-sprites-are-computed-)
 
 #### Contribute ####
-* [WUIC is great, how to follow the project ?](https://github.com/gdrouet/wuic/wiki/FAQ#wuic-is-great--how-to-follow-the-project-)
-* [How can I contribute by using WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#how-can-i-contribute-by-using-wuic-)
-* [How can I contribute by coding ?](https://github.com/gdrouet/wuic/wiki/FAQ#how-can-i-contribute-by-coding-)
+* [WUIC is great, how to follow the project ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-wuic-is-great-how-to-follow-the-project-)
+* [How can I contribute by using WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-can-i-contribute-by-using-wuic-)
+* [How can I contribute by coding ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-can-i-contribute-by-coding-)
 
 ### What is the version of the JDK to use ?
 
