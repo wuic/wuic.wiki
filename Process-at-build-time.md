@@ -1,9 +1,9 @@
 ### 1°) Purpose
 
 Processing at build time could be a great solution for different use cases:
-- Statics are not served by your application server
-- Application server can't reach the server that serves statics to upload it
-- You don't use any Java application server but you use maven to package your application
+- Statics are not served from your application server.
+- Application server can't reach the server that serves statics to upload it.
+- You don't use any Java application server but you use maven to package your application.
 - You don't need to reload some configuration/statics at runtime and you want to reduce as much as possible the resources consumed at runtime by WUIC on your application server.
 
 There are one benefit and one concern of build time solution: 
@@ -38,7 +38,7 @@ You can use the static-helper-maven-plugin that is commonly configured like that
 
 Here we define the following configuration options:
 * xml: the wuic.xml file location (which is configured as usual)
-* relocateTransformedXml: when set to true, after statics have been processed, the plugin will move a transformed wuic.xml file to your target directory to allow the servlet to serve the result of the process from the application server.
+* relocateTransformedXml: when set to true, after statics have been processed, the plugin will move a transformed wuic.xml file to your target directory to allow the servlet to serve the process result from the application server
 * output: base path where results are written by the plugin
 
 ### 3°) Complete sample
