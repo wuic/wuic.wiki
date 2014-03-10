@@ -1,4 +1,4 @@
-### 1°) Purpose
+### Purpose
 
 Processing at build time could be a great solution for different use cases:
 - Statics are not served from your application server.
@@ -10,7 +10,7 @@ There are one benefit and one concern of build time solution:
 * Benefit: build time processing will turn to 0 the overhead induced by WUIC at runtime
 * Concern: no polling to reload both configuration and nuts at runtime
 
-### 2°) Configure your pom.xml
+### Configure your pom.xml
 
 You can use the static-helper-maven-plugin that is commonly configured like that in the build section of your pom.xml:
 
@@ -41,7 +41,7 @@ Here we define the following configuration options:
 * relocateTransformedXml: when set to true, after statics have been processed, the plugin will move a transformed wuic.xml file to your target directory to allow the servlet to serve the process result from the application server
 * output: base path where results are written by the plugin
 
-### 3°) Complete sample
+### Complete sample
 
 You have the sample [here](https://github.com/gdrouet/wuic/blob/master/samples/build-time-sample/pom.xml). 
 
