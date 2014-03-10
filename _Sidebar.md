@@ -6,6 +6,8 @@
  * [3°) Additional process](https://github.com/gdrouet/wuic/wiki/additional-process)
  * [4°) Sprite computation](https://github.com/gdrouet/wuic/wiki/sprite-computation)
  * [5°) Monitor changes](https://github.com/gdrouet/wuic/wiki/monitor-changes)
+ * [5°) Process at build time](https://github.com/gdrouet/wuic/wiki/build-time)
+ * [6°) Filter HTML](https://github.com/gdrouet/wuic/wiki/filter-html)
 
 ## References
  * [List of supported servers](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers)
