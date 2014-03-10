@@ -2,7 +2,14 @@
 
 When your frameworks stack does not provide a template engine or tag support, you can't take control over the HTML generation to serve nuts provided by WUIC. In that case, WUIC provides the capability to parse HTML, extract script, process their content and replace location in the code.
 
-Parsing the HTML takes time so WUIC works in best effort mode: if the HTML has been parsed before and the result still exists in the cache, it applies replacements. However, it just return the unparsed HTML to deliver as fast as possible the response and process scripts asynchronously.
+Parsing the HTML takes time. You should enable the best effort mode: if the HTML has been parsed before and the result still exists in the cache, it applies replacements. However, it just return the unparsed HTML to deliver as fast as possible the response and process scripts asynchronously. It's turned on like this in your wuic.xml file:
+```xml
+<engine-builder id="wuicDefaultMemoryMapCacheEngineBuilder" type="MemoryMapCacheEngineBuilder">
+    <properties>
+        <property key="c.g.wuic.engine.bestEffort">true</property>
+    </properties>
+</engine-builder>
+```
 
 ### The ServletFilter
 
