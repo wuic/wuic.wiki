@@ -18,7 +18,7 @@ final WuicFacade facade = WuicFacade.newInstance("/statics", true);
 
 First parameter indicates where the processed nuts will be served on your HTTP server. Here all the URLs will be rewritten using this prefix during process (like background-url inside CSS). This means that the result of any process must be reached from this root path (http://localhost/statics for instance).
 
-Second parameter is a boolean indicated if the facade should injects DAOs and engines with default settings to make your configuration faster.
+Second parameter is a boolean indicating if the facade should injects DAOs and engines with default settings to make your configuration faster.
 
 To see default instances (identified by 'wuicDefault[BuilderType]', for instance wuicDefaultTextAggregatorEngineBuilder for the default instance of TextAggregatorEngine) :
 * See [this attribute](https://github.com/gdrouet/wuic/blob/master/modules/core/src/main/java/com/github/wuic/nut/NutDaoBuilderFactory.java#L67) for DAOs
