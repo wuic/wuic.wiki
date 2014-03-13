@@ -23,6 +23,7 @@
 ## API
 * [Configuring wuic.xml](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml)
 * [Configuring web.xml](https://github.com/gdrouet/wuic/wiki/Configuring-web.xml)
+* [Configuring with Java Config](https://github.com/gdrouet/wuic/wiki/Configuring-with-Java-Config.xml)
 * [Understanding NutDao](https://github.com/gdrouet/wuic/wiki/Data-Access-Object)
 * [Engine configuration](https://github.com/gdrouet/wuic/wiki/Engine-configuration)
 * [Javadoc](http://gdrouet.github.io/wuic/apidocs/)
