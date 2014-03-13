@@ -70,16 +70,26 @@ When you want to manipulate the ContextBuilder, you can do something like this:
 try {
     final Context ctx = contextBuilder.tag("custom")                                     // tag the configuration, always release the tag in a finally block to not face deadlock issue
                        .contextNutDaoBuilder("daoId", "FtpNutDaoBuilder")                // create a ContextNutDaoBuilder which produces DAO of type FtpNutDaoBuilder idenfified with "daoId"
-                       .property("c.g.wuic.dao.basePath", "/statics)"                    // Override default property of the DAO by telling that any path specified to this DAO is relative to /static                   
+                       .property("c.g.wuic.dao.basePath", "/statics)"                    // override default property of the DAO by telling that any path specified to this DAO is relative to /static                   
                        .toContext()                                                      // back to ContextBuilder
                        .heap("heap", "daoId", "dark.js", "vador.js")                     // create a heap using "daoId" with two nuts "darth.js" and "vader.js"
                        .contextEngineBuilder("engineId", "TextAggregatorEngineBuilder")  // create a ContextEngineBuilder which produces engine of type TextAggregatorEngine idenfified with "engineId"
                        .toContext()                                                      // back to ContextBuilder
-                       .template("tpl", new String[]{"engineId"})                       // Creates a template "tpl" that describes a process that call the "engineId"
-                       .workflow("starwarsWorkflow", true, "heap", "tpl")               // Creates a workflow "starwarsWorkflow" for the heap "heap" that follows the process described by "tpl"
-                       .releaseTag()                                                    // Release the tag before build
+                       .template("tpl", new String[]{"engineId"})                        // creates a template "tpl" that describes a process that call the "engineId"
+                       .workflow("starwarsWorkflow", true, "heap", "tpl")                // creates a workflow "starwarsWorkflow" for the heap "heap" that follows the process described by "tpl"
+                       .releaseTag()                                                     // release the tag before build
                        .build();
 } finally {
     contextBuilder.releaseTag();
 }
+```
+
+If WUIC has injected default DAOs and engines, you can refer any of them:
+
+```java
+contextBuilder
+    .tag(getTag())
+    .template("tpl", new String[]{"wuicDefaultTextAggregatorEngineBuilder"})
+    .heap("heap", "wuicDefaultWebappNutDaoEngineBuilder", "foo.js)
+    .releaseTag();
 ```
