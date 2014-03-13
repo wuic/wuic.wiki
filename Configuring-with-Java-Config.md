@@ -90,7 +90,7 @@ If WUIC has injected default DAOs and engines, you can refer any of them:
 contextBuilder
     .tag(getTag())
     .template("tpl", new String[]{"wuicDefaultTextAggregatorEngineBuilder"})
-    .heap("heap", "wuicDefaultWebappNutDaoEngineBuilder", "foo.js)
+    .heap("heap", "wuicDefaultWebappNutDaoEngineBuilder", "foo.js")
     .releaseTag();
 ```
 
@@ -103,7 +103,7 @@ Finally, when your facade has been configured, you can then run any created work
 final List<Nut> nut = facade.runWorkflow("starwarsWorkflow");
 
 nut.get(0).getName(); // aggregate.js
-nut.openStream();
+nut.get(0).openStream(); // InputStream
 ```
 
 Note that the facade is thread safe so you can use it with concurrency.
