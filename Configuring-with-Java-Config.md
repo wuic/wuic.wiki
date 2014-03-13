@@ -1,10 +1,10 @@
 ### Purpose
 
-WUIC could be integrated without necessarily use the XML configuration API. All configuration points in for XML are directly provided by a Java API which could be preferred in several use cases, especially for frameworks that want integrate WUIC.
+WUIC could be integrated without necessarily use the XML configuration API. All XML configuration points are directly provided by a Java API which could be preferred in several use cases, especially for frameworks that want integrate WUIC.
 
 ### Create the facade
 
-WUIC provides its [facade](http://gdrouet.github.io/wuic/apidocs/index.html) which helps to invoke workflow and configure mainly:
+WUIC provides its [facade](http://gdrouet.github.io/wuic/apidocs/com/github/wuic/WuicFacade.html) which helps to invoke workflow and configure mainly:
 - DAOs (the way you access nuts)
 - Heaps (the sets of nuts)
 - Engines (the different transformations applied on nuts)
