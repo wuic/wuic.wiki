@@ -93,3 +93,17 @@ contextBuilder
     .heap("heap", "wuicDefaultWebappNutDaoEngineBuilder", "foo.js)
     .releaseTag();
 ```
+
+### Run a workflow
+
+Finally, when your facade has been configured, you can then run any created workflow like this:
+
+```java
+// Contains one nut
+final List<Nut> nut = facade.runWorkflow("starwarsWorkflow");
+
+nut.get(0).getName(); // aggregate.js
+nut.openStream();
+```
+
+Note that the facade is thread safe so you can use it with concurrency.
