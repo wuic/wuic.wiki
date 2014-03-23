@@ -12,7 +12,7 @@
 * [Can nuts processed by WUIC have the same name ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-can-nuts-processed-by-wuic-have-the-same-name-)
 * [My nuts referenced in CSS with @import or background-url are not processed by WUIC](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-my-nuts-referenced-in-css-with-import-or-background-url-are-not-processed-by-wuic)
 * [How my CSS classes names are generated when sprites are computed ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-my-css-classes-names-are-generated-when-sprites-are-computed-)
-* [My browser cache is evicted when I redeploy event if I don't modify my sources](https://github.com/gdrouet/wuic/wiki/FAQ#my-browser-cache-is-evicted-when-I-redeploy-even-if-I-don-t-modify-my-sources)
+* [My browser cache is evicted when I redeploy event if I don't modify my sources](https://github.com/gdrouet/wuic/wiki/FAQ#my-browser-cache-is-evicted-when-i-redeploy-event-if-i-dont-modify-my-sources)
 
 #### Contribute ####
 * [WUIC is great, how to follow the project ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-wuic-is-great-how-to-follow-the-project-)
@@ -103,13 +103,15 @@ For instance, nut 'foo/bar/baz/My Image.png' in heap "My Sprite" will result in 
 
 ### My browser cache is evicted when I redeploy event if I don't modify my sources
 
-Several build tool like maven copy the sources to package you webapp and, according to your environment, the last modification timestamp is updated. Since WUIC uses this timestamp to compute an MD5 signature added the URL of any nut, your client cache will be evicted when you deploy a new version of your application. You can configure your DAO to compute the MD5 by digesting file content. This way, the URL won't change when you redeploy your application when you don't have modified your content. Of course, the drawback is that this operation is slower because the whole content will be read, which increases startup time.
+Several build tools like maven copy the sources to package you webapp and, according to your environment, the last modification timestamp is updated. Since WUIC uses this timestamp to compute an MD5 signature and adds it to the URL of any nut, client cache will be evicted when you deploy a new version of your application. You can configure your DAO to compute the MD5 by digesting file content. This way, the URL won't change when you redeploy your application if the content didn't changed. 
 
 ```xml
    <nut-dao-builder id="myDao" class="FtpNutDaoBuilder">
         <property key="c.g.wuic.dao.contentBasedVersionNumber">true</property>
     </nut-dao-builder>
 ```
+
+Of course, the drawback is that this operation is slower because the whole content will be read, which increases startup time.
 
 ### WUIC is great, how to follow the project ?
 
