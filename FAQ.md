@@ -12,6 +12,7 @@
 * [Can nuts processed by WUIC have the same name ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-can-nuts-processed-by-wuic-have-the-same-name-)
 * [My nuts referenced in CSS with @import or background-url are not processed by WUIC](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-my-nuts-referenced-in-css-with-import-or-background-url-are-not-processed-by-wuic)
 * [How my CSS classes names are generated when sprites are computed ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-my-css-classes-names-are-generated-when-sprites-are-computed-)
+* [My browser cache is evicted when I redeploy event if I don't modify my sources](https://github.com/gdrouet/wuic/wiki/FAQ#my-browser-cache-is-evicted-when-I-redeploy-even-if-I-don-t-modify-my-sources)
 
 #### Contribute ####
 * [WUIC is great, how to follow the project ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-wuic-is-great-how-to-follow-the-project-)
@@ -99,6 +100,16 @@ Naming convention is the same for both CSS and Javascript sprite usage.
 In CSS, a class is created while in Javascript, a new property is added to the global constant "WUIC_SPRITE". Both names corresponds to the concatenation of the heap ID (and not workflow ID), an underscore and the nut name. For the nut name, the extension and the parent path are previously removed.  Because the allowed name are very constrained for CSS class names and javascript properties, WUIC allways replaces any non letter character by an underscore. 
 
 For instance, nut 'foo/bar/baz/My Image.png' in heap "My Sprite" will result in a CSS class/javascript property named 'My_Sprite_My_Image'.
+
+### My browser cache is evicted when I redeploy event if I don't modify my sources
+
+Several build tool like maven copy the sources to package you webapp and, according to your environment, the last modification timestamp is updated. Since WUIC uses this timestamp to compute an MD5 signature added the URL of any nut, your client cache will be evicted when you deploy a new version of your application. You can configure your DAO to compute the MD5 by digesting file content. This way, the URL won't change when you redeploy your application when you don't have modified your content. Of course, the drawback is that this operation is slower because the whole content will be read, which increases startup time.
+
+```xml
+   <nut-dao-builder id="myDao" class="FtpNutDaoBuilder">
+        <property key="c.g.wuic.dao.contentBasedVersionNumber">true</property>
+    </nut-dao-builder>
+```
 
 ### WUIC is great, how to follow the project ?
 
