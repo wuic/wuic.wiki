@@ -71,6 +71,19 @@ Note :
   </tr>
 
   <tr>
+    <td>*contentBasedVersionNumber</td>
+    <td>false</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+
+  <tr>
     <td>*proxyUris</td>
     <td>null</td>
     <td>X</td>
