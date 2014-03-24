@@ -33,7 +33,7 @@ What is important is the cache strategy you want to choose to not redo the same 
 
 Finally, in addition to the cache enabled on server side, WUIC provides a nice [browser cache mechanism](caching-mechanism#caching-on-client-side) that will improve your response time.
 
-### What JEE server can/must I use ?
+### What JEE server cant I use ?
 
 WUIC is designed to be used on any kind of servlet container. However, not all of them have been tested. You can follow the state of the tests [here](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers).
 
