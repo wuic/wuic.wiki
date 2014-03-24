@@ -18,6 +18,7 @@
 ## Design
  * [Organizing your statics](https://github.com/gdrouet/wuic/wiki/organizing-your-statics)
  * [Caching mechanism](https://github.com/gdrouet/wuic/wiki/caching-mechanism)
+ * [Best effort](https://github.com/gdrouet/wuic/wiki/Best-effort)
  * [Dependency management](https://github.com/gdrouet/wuic/wiki/Dependency-management)
 
 ## API
