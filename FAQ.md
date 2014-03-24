@@ -1,7 +1,7 @@
 #### Common ####
 * [What is the version of the JDK to use ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-what-is-the-version-of-the-jdk-to-use-)
 * [What about performances ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-what-about-performances-)
-* [What J2EE server can I use ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-what-j2ee-server-can-i-use-)
+* [What JEE server can I use ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-what-jee-server-can-i-use-)
 * [How can I show the logs of WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-can-i-show-the-logs-of-wuic-)
 * [Why so many logs are generated from JavascriptYuiCompressorErrorReporter ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-why-so-many-logs-are-generated-from-javascriptyuicompressorerrorreporter-)
 
@@ -33,7 +33,7 @@ What is important is the cache strategy you want to choose to not redo the same 
 
 Finally, in addition to the cache enabled on server side, WUIC provides a nice [browser cache mechanism](caching-mechanism#caching-on-client-side) that will improve your response time.
 
-### What J2EE server can/must I use ?
+### What JEE server can/must I use ?
 
 WUIC is designed to be used on any kind of servlet container. However, not all of them have been tested. You can follow the state of the tests [here](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers).
 
