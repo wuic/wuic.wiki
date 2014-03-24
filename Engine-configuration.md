@@ -81,6 +81,13 @@ He is the list of all possible properties for each engine builder. Notes :
   </tr>
 
   <tr>
+    <td>*bestEffort</td>
+    <td>false</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+
+  <tr>
     <td>*cache</td>
     <td>true</td>
     <td>X</td>
