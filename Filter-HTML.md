@@ -63,3 +63,11 @@ Just a heap that resolves the HTML pages:
 ```
 
 Then, according to the output location, you will find the transformed HTML files. The extracted scripts are also copied. All files are stored under a directory named with the version number. This way you can deploy the directories in your application server to serve new paths not in the browser cache when content files change.
+
+If you want WUIC skips files referenced by the HTML file, you can use the "data-wuic-skip" attribute in the tag:
+
+```html
+<script data-wuic-skip src="script-to-skip.js"></script>
+```
+
+This is useful when WUIC does not already supports some features, like fonts usage in CSS.
