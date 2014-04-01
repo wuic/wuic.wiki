@@ -61,9 +61,9 @@ So if we want to specify specific engines in a workflow, we have to declare it :
                 <engine-builder-id>wuicDefaultMemoryMapCacheEngineBuilder</engine-builder-id>
             </without>
             <engine-chain>
-                <engine-builder-id>wuicDefaultEhCacheEngineBuilder<engine-builder-id>
-                <engine-builder-id>wuicDefaultYuiCompressorJavascriptEngineBuilder<engine-builder-id>
-                <engine-builder-id>wuicDefaultYuiCompressorCssEngineBuilder<engine-builder-id>
+                <engine-builder-id>wuicDefaultEhCacheEngineBuilder</engine-builder-id>
+                <engine-builder-id>wuicDefaultYuiCompressorJavascriptEngineBuilder</engine-builder-id>
+                <engine-builder-id>wuicDefaultYuiCompressorCssEngineBuilder</engine-builder-id>
             </engine-chain>
         </workflow-template>
     </workflow-templates>
