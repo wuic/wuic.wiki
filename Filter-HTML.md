@@ -27,7 +27,7 @@ If your pages are served from your application server, you can filter them with 
 </filter-mapping>
 ```
 
-The is zero-config approach which uses behing the scene a DAO built like this:
+The zero-config approach uses behind the scene a DAO built like this:
 ```java
     /**
      * <p>
