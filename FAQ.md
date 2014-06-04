@@ -108,7 +108,7 @@ Better:
 
 ### Content sent from WUIC servlet and/or filter is not well encoded
 
-WUIC uses the 'file.encoding' JVM property value when setting charset. Just specify the character encoding you want WUIC use to tje JVM parameters. For instance, if you use UTF8, you may add this:
+WUIC uses the 'file.encoding' JVM property value when setting charset. Just specify the character encoding you want WUIC use to the JVM parameters. For instance, if you use UTF8, you may add this:
 
 `-Dfile.encoding=UTF-8`
 
