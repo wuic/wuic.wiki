@@ -4,6 +4,7 @@
 * [What JEE server can I use ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-what-jee-server-can-i-use-)
 * [How can I show the logs of WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-can-i-show-the-logs-of-wuic-)
 * [Why so many logs are generated from JavascriptYuiCompressorErrorReporter ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-why-so-many-logs-are-generated-from-javascriptyuicompressorerrorreporter-)
+* [WUIC fails when I use JRebel](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-wuic-fails-when-i-use-jrebel)
 
 #### Advanced ####
 * [I turn on the regex option in my wuic.xml and no nuts match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-i-turn-on-the-regex-option-in-my-wuicxml-and-no-nuts-match-my-regular-expression)
@@ -62,12 +63,46 @@ WUIC uses SLF4J as logging facade. You can refer to the SLF4J documentation to s
 
 ### Why so many logs are generated from JavascriptYuiCompressorErrorReporter ?
 
-This class is an implemetation of an ErrorReporter from YUICompressor to see every issues detected by YUICompressor when it processes Javascript files. It often detects a lot of warnings and, if you are ok with that, you may want to disable those logs. For instance, in LOG4J :
+This class is an implemetation of an ErrorReporter from YUICompressor to see every issues detected by YUICompressor when it processes Javascript files. It often detects a lot of warnings and, if you are ok with that, you may want to disable those logs. For instance, in LOG4J:
 
 ```xml
 <logger name="JavascriptYuiCompressorErrorReporter">
     <level value="OFF" />
 </logger>
+```
+
+### WUIC fails when I use JRebel
+
+On startup, WUIC checks the base path for its DAO. By default, disk based DAO will look for the root of your webapp. If you define a target in your rebel.xml that points to the root context path, the servlet context will return a bad location.
+
+Common mistake in rebel.xml:
+
+```xml
+<application>
+	<web>
+		<link target="/">
+			<dir name="/my-project/web/src/main/webapp"></dir>
+		</link>
+		<link target="/">
+			<dir name="/my-project/web/overlays/other"></dir>
+		</link>
+	</web>
+</application>
+```
+
+Better:
+
+```xml
+<application>
+	<web>
+		<link target="/">
+			<dir name="/my-project/web/src/main/webapp"></dir>
+		</link>
+		<link target="/other">
+			<dir name="/my-project/web/overlays/other"></dir>
+		</link>
+	</web>
+</application>
 ```
 
 ### Got NoClassDefFoundError or NoClassDefFoundException when I use WUIC
