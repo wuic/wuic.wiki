@@ -5,7 +5,7 @@
 * [How can I show the logs of WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-can-i-show-the-logs-of-wuic-)
 * [Why so many logs are generated from JavascriptYuiCompressorErrorReporter ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-why-so-many-logs-are-generated-from-javascriptyuicompressorerrorreporter-)
 * [WUIC fails when I use JRebel](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-wuic-fails-when-i-use-jrebel)
-* [Content sent from WUIC servlet and/or filter is not well encoded](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-content-sent-from-wuic-servlet-and-or-filter-is-not-well-encoded)
+* [Content sent from WUIC servlet and/or filter is not well encoded](https://github.com/gdrouet/wuic/wiki/FAQ#content-sent-from-wuic-servlet-andor-filter-is-not-well-encoded)
 
 #### Advanced ####
 * [I turn on the regex option in my wuic.xml and no nuts match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-i-turn-on-the-regex-option-in-my-wuicxml-and-no-nuts-match-my-regular-expression)
