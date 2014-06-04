@@ -5,6 +5,7 @@
 * [How can I show the logs of WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-can-i-show-the-logs-of-wuic-)
 * [Why so many logs are generated from JavascriptYuiCompressorErrorReporter ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-why-so-many-logs-are-generated-from-javascriptyuicompressorerrorreporter-)
 * [WUIC fails when I use JRebel](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-wuic-fails-when-i-use-jrebel)
+* [Content sent from WUIC servlet and/or filter is not well encoded](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-content-sent-from-wuic-servlet-and-or-filter-is-not-well-encoded)
 
 #### Advanced ####
 * [I turn on the regex option in my wuic.xml and no nuts match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-i-turn-on-the-regex-option-in-my-wuicxml-and-no-nuts-match-my-regular-expression)
@@ -104,6 +105,12 @@ Better:
 	</web>
 </application>
 ```
+
+### Content sent from WUIC servlet and/or filter is not well encoded
+
+WUIC uses the 'file.encoding' JVM property value when setting charset. Just specify the character encoding you want WUIC use to tje JVM parameters. For instance, if you use UTF8, you may add this:
+
+`-Dfile.encoding=UTF-8`
 
 ### Got NoClassDefFoundError or NoClassDefFoundException when I use WUIC
 
