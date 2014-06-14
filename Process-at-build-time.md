@@ -41,6 +41,26 @@ Here we define the following configuration options:
 * relocateTransformedXml: when set to true, after statics have been processed, the plugin will move a transformed wuic.xml file to your target directory to allow the servlet to serve the process result from the application server
 * output: base path where results are written by the plugin
 
+### Configure your wuic.xml
+
+Just a heap that resolves the HTML pages:
+
+```xml
+<heap id="html" dao-builder-id="htmlClasspathNutDaoBuilder">
+    <nut-path>.*.html</nut-path>
+</heap>
+```
+
+Then, according to the output location, you will find the transformed HTML files. The extracted scripts are also copied. All files are stored under a directory named with the version number. This way you can deploy the directories in your application server to serve new paths not in the browser cache when content files change.
+
+If you want WUIC skips files referenced by the HTML file, you can use the "data-wuic-skip" attribute in the tag:
+
+```html
+<script data-wuic-skip src="script-to-skip.js"></script>
+```
+
+This is useful when WUIC does not already supports some features or you find a bug :) (don't forget to file an issue in that case).
+
 ### Complete sample
 
 You have the sample [here](https://github.com/gdrouet/wuic/blob/master/samples/build-time-sample/pom.xml). 
