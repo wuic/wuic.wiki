@@ -50,7 +50,11 @@ You can change the DAO to be used inside the filter:
 - Override the createDao() method
 - Use your custom ServletFilter in web.xml
 
+### Complete sample
+
+You have the sample [here](https://github.com/gdrouet/wuic/tree/wuic-0.4.0-snapshot/samples/js-css-sample).
+
 ### At build time
 
-Don't forget the static-helper-maven-plugin can also parse your HTML page at build time. [see](https://github.com/gdrouet/wuic/wiki/Process-at-build-time).
+Filtering the HTML at build time is also possible with the static-helper-maven-plugin. [See](https://github.com/gdrouet/wuic/wiki/Process-at-build-time).
 
