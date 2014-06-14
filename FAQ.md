@@ -15,6 +15,7 @@
 * [My nuts referenced in CSS with @import or background-url are not processed by WUIC](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-my-nuts-referenced-in-css-with-import-or-background-url-are-not-processed-by-wuic)
 * [How my CSS classes names are generated when sprites are computed ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-my-css-classes-names-are-generated-when-sprites-are-computed-)
 * [My browser cache is evicted when I redeploy event if I don't modify my sources](https://github.com/gdrouet/wuic/wiki/FAQ#my-browser-cache-is-evicted-when-i-redeploy-event-if-i-dont-modify-my-sources)
+* [At build time, how to keep the filtered index.html inside the root directory ?](https://github.com/gdrouet/wuic/wiki/FAQ#at-build-time-how-to-keep-the-filtered-index-html-inside-the-root-directory-)
 * [At build time how the maven plugin can read filtered sources ?](https://github.com/gdrouet/wuic/wiki/FAQ#at-build-time-how-the-maven-plugin-can-read-filtered-sources-)
 
 #### Contribute ####
@@ -150,11 +151,53 @@ Several build tools like maven copy the sources to package you webapp and, accor
 
 ```xml
    <nut-dao-builder id="myDao" class="FtpNutDaoBuilder">
-        <property key="c.g.wuic.dao.contentBasedVersionNumber">true</property>
-    </nut-dao-builder>
+       <property key="c.g.wuic.dao.contentBasedVersionNumber">true</property>
+   </nut-dao-builder>
 ```
 
 Of course, the drawback is that this operation is slower because the whole content will be read, which increases startup time.
+
+### At build time, how to keep the filtered index.html inside the root directory ?
+
+The maven plugin always generate the files in a subdirectory named with its corresponding hash to evict browser cache when you deploy your statics. However, the filtered index.html is still served at the root of your server so by default you need to copy it manually, which could be done automatically with maven:
+
+```xml
+<plugin>
+	<groupId>org.codehaus.gmaven</groupId>
+	<artifactId>gmaven-plugin</artifactId>
+	<dependencies>
+		<dependency>
+			<groupId>org.codehaus.groovy</groupId>
+			<artifactId>groovy-all</artifactId>
+			<version>1.8.9</version>
+		</dependency>
+		<dependency>
+			<groupId>org.apache.ant</groupId>
+			<artifactId>ant</artifactId>
+			<version>1.9.4</version>
+		</dependency>
+	</dependencies>
+	<executions>
+		<execution>
+			<id>copy-index</id>
+			<phase>package</phase>
+			<goals>
+				<goal>execute</goal>
+			</goals>
+			<configuration>
+				<source>
+					import groovy.io.FileType;
+					new File(pom.basedir, 'target/').eachFileRecurse(FileType.FILES) {
+						if (it.name.equals('index.html')) {
+							new File(pom.basedir, 'target/index.html').text = it.text;
+						}
+					}
+				</source>
+			</configuration>
+		</execution>
+	</executions>
+</plugin>
+```
 
 ### At build time how the maven plugin can read filtered sources ?
 
@@ -174,60 +217,60 @@ In your wuic.xml file, consider the base directory where files are generated:
 Then, just copy the resources to the target directory and tell the plugin to generated result into target/install directory.
 
 ```xml
-            <build>
-                <plugins>
-                    <plugin>
-                        <artifactId>maven-resources-plugin</artifactId>
-                        <version>2.6</version>
-                        <executions>
-                            <execution>
-                                <id>copy-resources</id>
-                                <phase>package</phase>
-                                <goals>
-                                    <goal>copy-resources</goal>
-                                </goals>
-                                <configuration>
-                                    <outputDirectory>${basedir}/target/${project.build.finalName}/install</outputDirectory>
-                                    <resources>
-                                        <resource>
-                                            <directory>${basedir}/src/main</directory>
-                                            <excludes>
-                                                <exclude>path-of-filtered-sources</exclude>
-                                            </excludes>
-                                            <filtering>false</filtering>
-                                        </resource>
-                                        <resource>
-                                            <directory>${basedir}/src/main</directory>
-                                            <includes>
-                                                <include>path-of-filtered-sources</include>
-                                            </includes>
-                                            <filtering>true</filtering>
-                                        </resource>
-                                    </resources>
-                                </configuration>
-                            </execution>
-                        </executions>
-                    </plugin>
-                    <plugin>
-                        <groupId>com.github.wuic.plugins</groupId>
-                        <artifactId>static-helper-maven-plugin</artifactId>
-                        <version>${wuic-version}</version>
-                        <executions>
-                            <execution>
-                                <phase>package</phase>
-                                <goals>
-                                    <goal>process</goal>
-                                </goals>
-                            </execution>
-                        </executions>
-                        <configuration>
-                            <xml>src/main/resources/wuic.xml</xml>
-                            <output>target/install</output>
-                            <contextPath>webapp-path</contextPath>
-                        </configuration>
-                    </plugin>
-                </plugins>
-            <build>
+<build>
+	<plugins>
+		<plugin>
+			<artifactId>maven-resources-plugin</artifactId>
+			<version>2.6</version>
+			<executions>
+				<execution>
+					<id>copy-resources</id>
+					<phase>package</phase>
+					<goals>
+						<goal>copy-resources</goal>
+					</goals>
+					<configuration>
+						<outputDirectory>${basedir}/target/${project.build.finalName}/install</outputDirectory>
+						<resources>
+							<resource>
+								<directory>${basedir}/src/main</directory>
+								<excludes>
+									<exclude>path-of-filtered-sources</exclude>
+								</excludes>
+								<filtering>false</filtering>
+							</resource>
+							<resource>
+								<directory>${basedir}/src/main</directory>
+								<includes>
+									<include>path-of-filtered-sources</include>
+								</includes>
+								<filtering>true</filtering>
+							</resource>
+						</resources>
+					</configuration>
+				</execution>
+			</executions>
+		</plugin>
+		<plugin>
+			<groupId>com.github.wuic.plugins</groupId>
+			<artifactId>static-helper-maven-plugin</artifactId>
+			<version>${wuic-version}</version>
+			<executions>
+				<execution>
+					<phase>package</phase>
+					<goals>
+						<goal>process</goal>
+					</goals>
+				</execution>
+			</executions>
+			<configuration>
+				<xml>src/main/resources/wuic.xml</xml>
+				<output>target/install</output>
+				<contextPath>webapp-path</contextPath>
+			</configuration>
+		</plugin>
+	</plugins>
+<build>
 ```
 
 ### WUIC is great, how to follow the project ?
