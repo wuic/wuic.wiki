@@ -2,7 +2,13 @@
 
 When your frameworks stack does not provide a template engine or tag support, you can't take control over the HTML generation to serve nuts provided by WUIC. In that case, WUIC provides the capability to parse HTML, extract script, process their content and replace location in the code.
 
-Parsing the HTML takes time. You should enable the best effort mode: if the HTML has been parsed before and the result still exists in the cache, it applies replacements. However, it just return the unparsed HTML to deliver as fast as possible the response and process scripts asynchronously. It's turned on like this in your wuic.xml file:
+### Caution
+
+Parsing the HTML takes time. You should enable the best effort mode: if the HTML has been parsed before and the result still exists in the cache, it applies replacements. However, it just return the unparsed HTML to deliver as fast as possible the response and process scripts asynchronously.
+
+#### Enable with XML
+
+It's turned on like this in your wuic.xml file:
 ```xml
 <engine-builder id="wuicDefaultMemoryMapCacheEngineBuilder" type="MemoryMapCacheEngineBuilder">
     <properties>
@@ -10,6 +16,25 @@ Parsing the HTML takes time. You should enable the best effort mode: if the HTML
     </properties>
 </engine-builder>
 ```
+
+#### Enable with JavaConfig
+
+You can extend the HtmlParserFilter and override [this method](http://gdrouet.github.io/wuic/apidocs/com/github/wuic/servlet/HtmlParserFilter.html#configureBuilder%28com.github.wuic.ContextBuilder,%20java.lang.String,%20java.lang.String,%20byte[]%29) to define set specific properties. 
+
+```java
+try {
+    final Context ctx = contextBuilder.tag("custom")                                     // tag the configuration, always release the tag in a finally block to not face deadlock issue
+                       .contextEngineDaoBuilder("wuicDefaultMemoryMapCacheEngineBuilder", "MemoryMapCacheEngineBuilder")                // create a ContextNutDaoBuilder which produces DAO of type MemoryMapCacheEngineBuilder idenfified with "wuicDefaultMemoryMapCacheEngineBuilder"
+                       .property("c.g.wuic.engine.bestEffort", true)                    // override default property of the engine by telling that best effort is enabled       
+                       .toContext()                                                      // back to ContextBuilder
+                       .releaseTag()                                                     // release the tag before build
+                       .build();
+} finally {
+    contextBuilder.releaseTag();
+}
+```
+
+We advise to call super method to enable basic stuff provided out of the box by the HtmlParserFilter. For more information on JavaConfig, see the [api](https://github.com/gdrouet/wuic/wiki/Configuring-with-Java-Config).
 
 ### The ServletFilter
 
