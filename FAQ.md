@@ -15,6 +15,7 @@
 * [My nuts referenced in CSS with @import or background-url are not processed by WUIC](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-my-nuts-referenced-in-css-with-import-or-background-url-are-not-processed-by-wuic)
 * [How my CSS classes names are generated when sprites are computed ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-my-css-classes-names-are-generated-when-sprites-are-computed-)
 * [My browser cache is evicted when I redeploy event if I don't modify my sources](https://github.com/gdrouet/wuic/wiki/FAQ#my-browser-cache-is-evicted-when-i-redeploy-event-if-i-dont-modify-my-sources)
+* [At build time how the maven plugin can read filtered sources ?](https://github.com/gdrouet/wuic/wiki/FAQ#at-build-time-how-the-maven-plugin-can-read-filtered-sources-)
 
 #### Contribute ####
 * [WUIC is great, how to follow the project ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-wuic-is-great-how-to-follow-the-project-)
@@ -154,6 +155,80 @@ Several build tools like maven copy the sources to package you webapp and, accor
 ```
 
 Of course, the drawback is that this operation is slower because the whole content will be read, which increases startup time.
+
+### At build time how the maven plugin can read filtered sources ?
+
+If you have some sources like javascript files filtered with maven, you need to configure your pom.xml properly to tell the WUIC plugin to read generated sources.
+
+In your wuic.xml file, consider the base directory where files are generated:
+```xml
+    <nut-dao-builders>
+        <nut-dao-builder id="defaultDiskNutDaoBuilder" type="DiskNutDaoBuilder">
+            <properties>
+                <property key="c.g.wuic.dao.basePath">target</property>
+            </properties>
+        </nut-dao-builder>
+    </nut-dao-builders>
+```
+
+Then, just copy the resources to the target directory and tell the plugin to generated result into target/install directory.
+
+```xml
+            <build>
+                <plugins>
+                    <plugin>
+                        <artifactId>maven-resources-plugin</artifactId>
+                        <version>2.6</version>
+                        <executions>
+                            <execution>
+                                <id>copy-resources</id>
+                                <phase>package</phase>
+                                <goals>
+                                    <goal>copy-resources</goal>
+                                </goals>
+                                <configuration>
+                                    <outputDirectory>${basedir}/target/${project.build.finalName}/install</outputDirectory>
+                                    <resources>
+                                        <resource>
+                                            <directory>${basedir}/src/main</directory>
+                                            <excludes>
+                                                <exclude>path-of-filtered-sources</exclude>
+                                            </excludes>
+                                            <filtering>false</filtering>
+                                        </resource>
+                                        <resource>
+                                            <directory>${basedir}/src/main</directory>
+                                            <includes>
+                                                <include>path-of-filtered-sources</include>
+                                            </includes>
+                                            <filtering>true</filtering>
+                                        </resource>
+                                    </resources>
+                                </configuration>
+                            </execution>
+                        </executions>
+                    </plugin>
+                    <plugin>
+                        <groupId>com.github.wuic.plugins</groupId>
+                        <artifactId>static-helper-maven-plugin</artifactId>
+                        <version>${wuic-version}</version>
+                        <executions>
+                            <execution>
+                                <phase>package</phase>
+                                <goals>
+                                    <goal>process</goal>
+                                </goals>
+                            </execution>
+                        </executions>
+                        <configuration>
+                            <xml>src/main/resources/wuic.xml</xml>
+                            <output>target/install</output>
+                            <contextPath>webapp-path</contextPath>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            <build>
+```
 
 ### WUIC is great, how to follow the project ?
 
