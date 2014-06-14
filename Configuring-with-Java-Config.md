@@ -70,7 +70,7 @@ When you want to manipulate the ContextBuilder, you can do something like this:
 try {
     final Context ctx = contextBuilder.tag("custom")                                     // tag the configuration, always release the tag in a finally block to not face deadlock issue
                        .contextNutDaoBuilder("daoId", "FtpNutDaoBuilder")                // create a ContextNutDaoBuilder which produces DAO of type FtpNutDaoBuilder idenfified with "daoId"
-                       .property("c.g.wuic.dao.basePath", "/statics)"                    // override default property of the DAO by telling that any path specified to this DAO is relative to /static                   
+                       .property("c.g.wuic.dao.basePath", "/statics")                    // override default property of the DAO by telling that any path specified to this DAO is relative to /static                   
                        .toContext()                                                      // back to ContextBuilder
                        .heap("heap", "daoId", "dark.js", "vador.js")                     // create a heap using "daoId" with two nuts "darth.js" and "vader.js"
                        .contextEngineBuilder("engineId", "TextAggregatorEngineBuilder")  // create a ContextEngineBuilder which produces engine of type TextAggregatorEngine idenfified with "engineId"
