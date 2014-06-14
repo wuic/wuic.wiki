@@ -19,16 +19,15 @@ It's turned on like this in your wuic.xml file:
 
 #### Enable with JavaConfig
 
-You can extend the HtmlParserFilter and override [this method](http://gdrouet.github.io/wuic/apidocs/com/github/wuic/servlet/HtmlParserFilter.html#configureBuilder%28com.github.wuic.ContextBuilder,%20java.lang.String,%20java.lang.String,%20byte[]%29) to define set specific properties. 
+You can extend the HtmlParserFilter and override [this method](http://gdrouet.github.io/wuic/apidocs/com/github/wuic/servlet/HtmlParserFilter.html#configureBuilder%28com.github.wuic.ContextBuilder,%20java.lang.String,%20java.lang.String,%20byte[]%29) to set specific properties. 
 
 ```java
 try {
-    final Context ctx = contextBuilder.tag("custom")                                     // tag the configuration, always release the tag in a finally block to not face deadlock issue
+    contextBuilder.tag("custom")                                     // tag the configuration, always release the tag in a finally block to not face deadlock issue
                        .contextEngineDaoBuilder("wuicDefaultMemoryMapCacheEngineBuilder", "MemoryMapCacheEngineBuilder")                // create a ContextNutDaoBuilder which produces DAO of type MemoryMapCacheEngineBuilder idenfified with "wuicDefaultMemoryMapCacheEngineBuilder"
                        .property("c.g.wuic.engine.bestEffort", true)                    // override default property of the engine by telling that best effort is enabled       
                        .toContext()                                                      // back to ContextBuilder
-                       .releaseTag()                                                     // release the tag before build
-                       .build();
+                       .releaseTag()                                                     // release the tag
 } finally {
     contextBuilder.releaseTag();
 }
