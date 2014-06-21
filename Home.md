@@ -28,7 +28,7 @@ To be confortable with WUIC, you simply need to remember the key words used here
 Regarding the previous diagram, you may have a few questions. Maybe one of them is <i>"How do I know the URL pointing to my <del>static</del> nut ?"</i>.
 
 Well, you can compute them easily if you write your application in pure HTML but if you are using JSP or Thymeleaf, WUIC provides a support to inject import statement directly into your HTML. Let's modify a little the previous diagram:
-<img src="http://gdrouet.github.io/wuic/wiki-images/process-overview2.png" alt="standard"/>
+<img src="http://wuic.github.io/wiki-images/process-overview2.png" alt="standard"/>
 
 * 1°) The page is generated on server side when the browser retrieves the page
 * 2°) JSP tag/Thymeleaf dialect runs the workflow and dynamically generates HTML import with appropriate URLs.
