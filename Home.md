@@ -6,7 +6,7 @@ Fisrt of all don't forget to take a look at the [website](http://gdrouet.github.
 ### Standard approach
 
 WUIC is designed to integrate many architectures. However, a basic one could be described by the following diagram:
-<img src="http://gdrouet.github.io/wuic/wiki-images/process-overview.PNG" alt="standard"/>
+<img src="http://wuic.github.io/wiki-images/process-overview.PNG" alt="standard"/>
 
 * <b>Step 1</b>: the browser, through an interpreted HTML page, sends an HTTP request to the server with an URL which actually matches a mapping to a WUIC servlet
 * <b>Step 2</b>: the servlet extracts from the request URI a <b>workflow</b> ID. For now, just remember that in WUIC, a workflow describes the way you want to process a set of statics. 
