@@ -43,6 +43,34 @@ The table bellow describes each tag and their hierarchy in the wuic.xml file :
     <td>|_________</td>
     <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-property">property</a></td>
   </tr>
+<tr>
+    <td>|____</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-nut-filter-builders">nut-filter-builders</a></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>|</td>
+    <td>|_________</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-nut-filter-builder">nut-filter-builder</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>|</td>
+    <td></td>
+    <td>|_________</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-properties">properties</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>|</td>
+    <td></td>
+    <td></td>
+    <td>|_________</td>
+    <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-property">property</a></td>
+  </tr>
   <tr>
     <td>|____</td>
     <td><a href="https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#wiki-heaps">heaps</a></td>
@@ -188,6 +216,31 @@ Finally, an optional regex attribute could be specified (default value is false)
 </wuic>
 ```
 
+### nut-filter-builders
+
+The NutFilter builders usable in the context. Each builder will be used inside the context
+
+```xml
+<wuic>
+    <nut-filter-builders>
+        ...
+    </nut-filter-builders>
+</wuic>
+```
+
+### nut-filter-builder
+
+Each builder creates a NutFiler thanks to a set of properties. Objects are built thanks to a String represention of its path. Defines an unique ID to be referenced somewhere else. Also declares the class name as a 'class' attribute. When any [heap](https://github.com/gdrouet/wuic/wiki/Understanding-wuic.xml#heap) is built from the context, its paths are previously filtered with all defined filters.
+
+```xml
+<wuic>
+    <nut-filter-builders>
+        <nut-filter-builder id="remove-regex-filter-builder" type="RegexRemoveNutFilterBuilder">
+            ...
+        <nut-filter-builder>
+    </nut-filter-builders>
+</wuic>
+```
 #### engine-builders
 
 Defines the engine builders usable in any workflow.
