@@ -8,6 +8,7 @@ If the version appears explicitly, it means that WUIC has been tested under it. 
     <td>Glassfish</td>
     <td>JBoss</td>
     <td>Weblogic</td>
+    <td>Undertow</td>
   </tr>
   <tr>
     <td><b>Version -2</b></td>
@@ -16,11 +17,13 @@ If the version appears explicitly, it means that WUIC has been tested under it. 
     <td></td>
     <td>5.1</td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td><b>Version -1</b></td>
     <td>8</td>
     <td>6</td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
@@ -32,6 +35,7 @@ If the version appears explicitly, it means that WUIC has been tested under it. 
     <td></td>
     <td>7</td>
     <td></td>
+    <td>1.1</td>
   </tr>
 </table>
 
