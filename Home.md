@@ -1,7 +1,7 @@
 # Home
 ## Design introduction
 
-Fisrt of all don't forget to take a look at the [website](http://gdrouet.github.io/wuic/) for a general introduction ;)
+Fisrt of all don't forget to take a look at the [website](http://wuic.github.io/) for a general introduction ;)
 
 ### Standard approach
 
