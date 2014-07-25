@@ -1,27 +1,27 @@
 #### Common ####
-* [What is the version of the JDK to use ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-what-is-the-version-of-the-jdk-to-use-)
-* [What about performances ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-what-about-performances-)
-* [What JEE server can I use ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-what-jee-server-can-i-use-)
-* [How can I show the logs of WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-can-i-show-the-logs-of-wuic-)
-* [Why so many logs are generated from JavascriptYuiCompressorErrorReporter ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-why-so-many-logs-are-generated-from-javascriptyuicompressorerrorreporter-)
-* [WUIC fails when I use JRebel](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-wuic-fails-when-i-use-jrebel)
-* [Content sent from WUIC servlet and/or filter is not well encoded](https://github.com/gdrouet/wuic/wiki/FAQ#content-sent-from-wuic-servlet-andor-filter-is-not-well-encoded)
+* [What is the version of the JDK to use ?](https://github.com/wuic/wuic/wiki/FAQ#wiki-what-is-the-version-of-the-jdk-to-use-)
+* [What about performances ?](https://github.com/wuic/wuic/wiki/FAQ#wiki-what-about-performances-)
+* [What JEE server can I use ?](https://github.com/wuic/wuic/wiki/FAQ#wiki-what-jee-server-can-i-use-)
+* [How can I show the logs of WUIC ?](https://github.com/wuic/wuic/wiki/FAQ#wiki-how-can-i-show-the-logs-of-wuic-)
+* [Why so many logs are generated from JavascriptYuiCompressorErrorReporter ?](https://github.com/wuic/wuic/wiki/FAQ#wiki-why-so-many-logs-are-generated-from-javascriptyuicompressorerrorreporter-)
+* [WUIC fails when I use JRebel](https://github.com/wuic/wuic/wiki/FAQ#wiki-wuic-fails-when-i-use-jrebel)
+* [Content sent from WUIC servlet and/or filter is not well encoded](https://github.com/wuic/wuic/wiki/FAQ#content-sent-from-wuic-servlet-andor-filter-is-not-well-encoded)
 
 #### Advanced ####
-* [I turn on the regex option in my wuic.xml and no nuts match my regular expression](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-i-turn-on-the-regex-option-in-my-wuicxml-and-no-nuts-match-my-regular-expression)
-* [Polling feature not always works when nuts are embedded in the webapp](https://github.com/gdrouet/wuic/wiki/FAQ#polling-feature-not-always-works-when-nuts-are-embedded-in-the-webapp)
-* [Got NoClassDefFoundError or NoClassDefFoundException when I use WUIC](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-got-noclassdeffounderror-or-noclassdeffoundexception-when-i-use-wuic)
-* [Can nuts processed by WUIC have the same name ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-can-nuts-processed-by-wuic-have-the-same-name-)
-* [My nuts referenced in CSS with @import or background-url are not processed by WUIC](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-my-nuts-referenced-in-css-with-import-or-background-url-are-not-processed-by-wuic)
-* [How my CSS classes names are generated when sprites are computed ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-my-css-classes-names-are-generated-when-sprites-are-computed-)
-* [My browser cache is evicted when I redeploy event if I don't modify my sources](https://github.com/gdrouet/wuic/wiki/FAQ#my-browser-cache-is-evicted-when-i-redeploy-event-if-i-dont-modify-my-sources)
-* [At build time, how to keep the filtered index.html inside the root directory ?](https://github.com/gdrouet/wuic/wiki/FAQ#at-build-time-how-to-keep-the-filtered-indexhtml-inside-the-root-directory-)
-* [At build time how the maven plugin can read filtered sources ?](https://github.com/gdrouet/wuic/wiki/FAQ#at-build-time-how-the-maven-plugin-can-read-filtered-sources-)
+* [I turn on the regex option in my wuic.xml and no nuts match my regular expression](https://github.com/wuic/wuic/wiki/FAQ#wiki-i-turn-on-the-regex-option-in-my-wuicxml-and-no-nuts-match-my-regular-expression)
+* [Polling feature not always works when nuts are embedded in the webapp](https://github.com/wuic/wuic/wiki/FAQ#polling-feature-not-always-works-when-nuts-are-embedded-in-the-webapp)
+* [Got NoClassDefFoundError or NoClassDefFoundException when I use WUIC](https://github.com/wuic/wuic/wiki/FAQ#wiki-got-noclassdeffounderror-or-noclassdeffoundexception-when-i-use-wuic)
+* [Can nuts processed by WUIC have the same name ?](https://github.com/wuic/wuic/wiki/FAQ#wiki-can-nuts-processed-by-wuic-have-the-same-name-)
+* [My nuts referenced in CSS with @import or background-url are not processed by WUIC](https://github.com/wuic/wuic/wiki/FAQ#wiki-my-nuts-referenced-in-css-with-import-or-background-url-are-not-processed-by-wuic)
+* [How my CSS classes names are generated when sprites are computed ?](https://github.com/wuic/wuic/wiki/FAQ#wiki-how-my-css-classes-names-are-generated-when-sprites-are-computed-)
+* [My browser cache is evicted when I redeploy event if I don't modify my sources](https://github.com/wuic/wuic/wiki/FAQ#my-browser-cache-is-evicted-when-i-redeploy-event-if-i-dont-modify-my-sources)
+* [At build time, how to keep the filtered index.html inside the root directory ?](https://github.com/wuic/wuic/wiki/FAQ#at-build-time-how-to-keep-the-filtered-indexhtml-inside-the-root-directory-)
+* [At build time how the maven plugin can read filtered sources ?](https://github.com/wuic/wuic/wiki/FAQ#at-build-time-how-the-maven-plugin-can-read-filtered-sources-)
 
 #### Contribute ####
-* [WUIC is great, how to follow the project ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-wuic-is-great-how-to-follow-the-project-)
-* [How can I contribute by using WUIC ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-can-i-contribute-by-using-wuic-)
-* [How can I contribute by coding ?](https://github.com/gdrouet/wuic/wiki/FAQ#wiki-how-can-i-contribute-by-coding-)
+* [WUIC is great, how to follow the project ?](https://github.com/wuic/wuic/wiki/FAQ#wiki-wuic-is-great-how-to-follow-the-project-)
+* [How can I contribute by using WUIC ?](https://github.com/wuic/wuic/wiki/FAQ#wiki-how-can-i-contribute-by-using-wuic-)
+* [How can I contribute by coding ?](https://github.com/wuic/wuic/wiki/FAQ#wiki-how-can-i-contribute-by-coding-)
 
 ### What is the version of the JDK to use ?
 
@@ -39,7 +39,7 @@ Finally, in addition to the cache enabled on server side, WUIC provides a nice [
 
 ### What JEE server can I use ?
 
-WUIC is designed to be used on any kind of servlet container. However, not all of them have been tested. You can follow the state of the tests [here](https://github.com/gdrouet/wuic/wiki/List-of-supported-servers).
+WUIC is designed to be used on any kind of servlet container. However, not all of them have been tested. You can follow the state of the tests [here](https://github.com/wuic/wuic/wiki/List-of-supported-servers).
 
 Moreover, you have to know that you can process your statics at build time and serve them on any HTTP server. This way, using a servlet container is optionnal if you don't want to use tag helpers (JSP, Thymeleaf, etc).
 
@@ -116,7 +116,7 @@ WUIC uses the 'file.encoding' JVM property value when setting charset. Just spec
 
 ### Got NoClassDefFoundError or NoClassDefFoundException when I use WUIC
 
-The problem is certainly related to your dependency management. You can take a look at [our design decisions](https://github.com/gdrouet/wuic/wiki/Dependency-management) about dependency management. Keep in mind that :
+The problem is certainly related to your dependency management. You can take a look at [our design decisions](https://github.com/wuic/wuic/wiki/Dependency-management) about dependency management. Keep in mind that :
 * You need to explicitly delcare the dependencies to EHCache and YUICompressor if you want to use the engines based on those projects.
 * Some protocol supports like FTP and SSH have a dedicated module in WUIC that you need to add to your pom.xml
 
