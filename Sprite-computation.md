@@ -30,25 +30,13 @@ Find a sample [here](https://github.com/gdrouet/wuic/tree/wuic-0.4.0-snapshot/sa
 For developers using a HTML5 framework like [cgSceneGraph](http://gwennaelbuchet.github.io/cgSceneGraph/), you can specify the generation of javascript sprites.
 
 ```xml
-<engine-builder id="jsSprite" type="ImageAggregatorEngineBuilder">
-    <properties>
-        <property key="c.g.wuic.engine.spriteProviderClassName">javascript</property>
-    </properties>
-</engine-builder>
-```
-
-and use the following workflow-template:
-
-```xml
-<workflow-template id="tpl">
-    <engine-chain>
-        <engine-builder-id>jsSprite</engine-builder-id>
-    </engine-chain>
-</workflow-template>
-
-<workflows>
-    <workflow id-prefix="" heap-id-pattern="jsSprite" workflow-template-id="tpl"/>
-</workflows>
+<engine-builders>
+    <engine-builder id="wuicDefaultImageAggregatorEngineBuilder" type="ImageAggregatorEngineBuilder">
+        <properties>
+            <property key="c.g.wuic.engine.spriteProviderClassName">javascript</property>
+        </properties>
+    </engine-builder>
+</engine-builders>
 ```
 
 Where you finally import your "img" workflow, you can use in Javascript WUIC_SPRITE['img_foo'] and WUIC_SPRITE['img_bar'] to get an object with following properties:
@@ -58,7 +46,7 @@ Where you finally import your "img" workflow, you can use in Javascript WUIC_SPR
 - y: the image height
 - url: the image URL
 
-For [cgSceneGraph](http://gwennaelbuchet.github.io/cgSceneGraph/) users, you can use this [factory](https://github.com/gdrouet/wuic/blob/wuic-0.4.0-snapshot/samples/js-sprite-sample/src/main/webapp/cgsg/ext/WUICCGSGNodeImageFactory.js) and generate a CGSGNodeImage like this:
+For [SceneGraph](http://gwennaelbuchet.github.io/SceneGraph.js) users, you can use this [factory](https://github.com/wuic/wuic-samples/blob/wuic-0.5.x-snapshot/js-sprite-sample/src/main/webapp/cgsg/ext/WUICCGSGNodeImageFactory.js) and generate a CGSGNodeImage like this:
 
 ```javascript
 var imageFactory = new WUICCGSGNodeImageFactory("img");
@@ -66,4 +54,4 @@ var node = imageFactory.create('img_foo');
 ...
 ```
 
-A sample can be found [here](https://github.com/gdrouet/wuic/tree/wuic-0.4.0-snapshot/samples/js-sprite-sample/).
+A sample can be found [here](https://github.com/wuic/wuic-samples/blob/wuic-0.5.x-snapshot/js-sprite-sample/).
