@@ -74,5 +74,5 @@ And finally the listener that will lauch WUIC by reading this "init-param":
 ### Finalize this guide
 
 Now follow the guide in one of the sub-sections of the menu to create your page.
-* For JSP users: https://github.com/gdrouet/wuic/wiki/using-jsp
-* For Thymeleaf users: https://github.com/gdrouet/wuic/wiki/using-thymeleaf
+* For JSP users: https://github.com/wuic/wuic/wiki/using-jsp
+* For Thymeleaf users: https://github.com/wuic/wuic/wiki/using-thymeleaf
