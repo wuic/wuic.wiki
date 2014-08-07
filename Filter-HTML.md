@@ -23,17 +23,17 @@ You can extend the HtmlParserFilter and override [this method](http://gdrouet.gi
 
 ```java
 try {
-    contextBuilder.tag("custom")                                     // tag the configuration, always release the tag in a finally block to not face deadlock issue
-                       .contextEngineDaoBuilder("wuicDefaultMemoryMapCacheEngineBuilder", "MemoryMapCacheEngineBuilder")                // create a ContextNutDaoBuilder which produces DAO of type MemoryMapCacheEngineBuilder idenfified with "wuicDefaultMemoryMapCacheEngineBuilder"
-                       .property("c.g.wuic.engine.bestEffort", true)                    // override default property of the engine by telling that best effort is enabled       
-                       .toContext()                                                      // back to ContextBuilder
-                       .releaseTag()                                                     // release the tag
+    contextBuilder.tag("custom") // tag the configuration, always release the tag in a finally block to not face deadlock issue
+                       .contextEngineDaoBuilder("wuicDefaultMemoryMapCacheEngineBuilder", "MemoryMapCacheEngineBuilder") // create a ContextNutDaoBuilder which produces DAO of type MemoryMapCacheEngineBuilder idenfified with "wuicDefaultMemoryMapCacheEngineBuilder"
+                       .property("c.g.wuic.engine.bestEffort", true) // override default property of the engine by telling that best effort is enabled       
+                       .toContext() // back to ContextBuilder
+                       .releaseTag() // release the tag
 } finally {
     contextBuilder.releaseTag();
 }
 ```
 
-We advise to call super method to enable basic stuff provided out of the box by the HtmlParserFilter. For more information on JavaConfig, see the [api](https://github.com/gdrouet/wuic/wiki/Configuring-with-Java-Config).
+We advise to call super method to enable basic stuff provided out of the box by the HtmlParserFilter. For more information on JavaConfig, see the [api](https://github.com/wuic/wuic/wiki/Configuring-with-Java-Config).
 
 ### The ServletFilter
 
@@ -62,7 +62,7 @@ The zero-config approach uses behind the scene a DAO built like this:
      * @throws BuilderPropertyNotSupportedException if {@link ApplicationConfig#CONTENT_BASED_VERSION_NUMBER} property not supported
      */
     protected NutDao createDao() throws BuilderPropertyNotSupportedException {
-        final WebappNutDaoBuilder b = new WebappNutDaoBuilder();
+        final ObjectBuilder<NutDao> b = WuicJeeContext.getWuicFacade().newNutDaoBuilder("WebappNutDaoBuilder");
         return NutDao.class.cast(b.property(ApplicationConfig.CONTENT_BASED_VERSION_NUMBER, Boolean.TRUE).build());
     }
 ```
@@ -76,9 +76,9 @@ You can change the DAO to be used inside the filter:
 
 ### Complete sample
 
-You have the sample [here](https://github.com/gdrouet/wuic/tree/wuic-0.4.0-snapshot/samples/js-css-sample).
+You have the sample [here](https://github.com/wuic/wuic-samples/tree/wuic-0.5.x-snapshot/js-css-sample).
 
 ### At build time
 
-Filtering the HTML at build time is also possible with the static-helper-maven-plugin. [See](https://github.com/gdrouet/wuic/wiki/Process-at-build-time).
+Filtering the HTML at build time is also possible with the static-helper-maven-plugin. [See](https://github.com/wuic/wuic/wiki/Process-at-build-time).
 
