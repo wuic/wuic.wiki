@@ -63,5 +63,5 @@ This is useful when WUIC does not already supports some features or you find a b
 
 ### Complete sample
 
-You have the sample [here](https://github.com/gdrouet/wuic/blob/master/samples/build-time-sample/pom.xml). 
+You have the sample [here](https://github.com/wuic/wuic-samples/tree/wuic-0.5.x-snapshot/build-time-sample/pom.xml). 
 
