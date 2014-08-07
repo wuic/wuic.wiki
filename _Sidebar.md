@@ -9,6 +9,9 @@
  * [5°) Process at build time](https://github.com/wuic/wuic/wiki/Process-at-build-time)
  * [6°) Filter HTML](https://github.com/wuic/wuic/wiki/filter-html)
 
+## Advanced
+ * [Define your own set of engines](https://github.com/wuic/wuic/wiki/Define-your-own-set-of-engines)
+
 ## References
  * [List of supported servers](https://github.com/wuic/wuic/wiki/List-of-supported-servers)
  * [License](https://github.com/wuic/wuic/wiki/License)
