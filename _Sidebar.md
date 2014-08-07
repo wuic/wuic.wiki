@@ -1,4 +1,4 @@
-## 5 minutes tutorials
+## Step by step 5 minutes tutorials
  * [1°) Basic JS/CSS processing](https://github.com/wuic/wuic/wiki/basic-js-css-processing)
    * [a°) Using JSP](https://github.com/wuic/wuic/wiki/using-jsp)
    * [b°) Using Thymeleaf](https://github.com/wuic/wuic/wiki/using-thymeleaf)
@@ -9,7 +9,7 @@
  * [5°) Process at build time](https://github.com/wuic/wuic/wiki/Process-at-build-time)
  * [6°) Filter HTML](https://github.com/wuic/wuic/wiki/filter-html)
 
-## Advanced
+## Advanced tutorials
  * [Define your own set of engines](https://github.com/wuic/wuic/wiki/Define-your-own-set-of-engines)
 
 ## References
