@@ -15,6 +15,7 @@
  * [Define your own set of engines](https://github.com/wuic/wuic/wiki/Define-your-own-set-of-engines)
 
 ## References
+ * [Features comparison](https://github.com/wuic/wuic/wiki/Features-comparison-matrix)
  * [List of supported servers](https://github.com/wuic/wuic/wiki/List-of-supported-servers)
  * [License](https://github.com/wuic/wuic/wiki/License)
  * [FAQ](https://github.com/wuic/wuic/wiki/FAQ)
