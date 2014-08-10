@@ -1,9 +1,28 @@
-# Home
-## Design introduction
+### How to read this wiki
 
-Fisrt of all don't forget to take a look at the [website](http://wuic.github.io/) for a general introduction ;)
+This wiki provides the information you need for several use cases:
+- You want to use WUIC in your application to optimize its performance
+- You want to extend WUIC
+- You want to use WUIC in your own framework
 
-### Standard approach
+Before indicating the specific pages to read regarding your profile, you may take a look at the [website](http://wuic.github.io/) for a general introduction ;)
+
+##### I want to use WUIC in my application to optimize its performance
+
+If you want to see WUIC directly in action and play with it, you can directly jump into our step-by-step 5 minuts tutorials in side bar on the right. You can also see several samples [here](https://github.com/wuic/wuic-samples).
+
+However, you may be confused by the terminology and note sure to understand what exactly happen if you want to go deeper. To be fully confortable with those tutorials, we advise first to read the "General architecture and terminilogy" section below.
+
+##### I want to extend WUIC
+
+todo
+
+##### I want to use WUIC in your own framework
+
+todo
+
+### Understand WUIC
+##### General architecture and terminology
 
 WUIC is designed to integrate many architectures. However, a basic one could be described by the following diagram:
 <img src="http://wuic.github.io/wiki-images/process-overview.PNG" alt="standard"/>
