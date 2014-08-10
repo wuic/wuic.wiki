@@ -1,0 +1,1 @@
+Next 5 minuts tutorial: https://github.com/wuic/wuic/wiki/custom-locations
