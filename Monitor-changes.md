@@ -7,7 +7,7 @@ WUIC offers to users the possibility to load external resources (configurations 
 In your wuic.xml file, add the following attribute to root element:
 
 ```xml
-<wuic polling-interleave-seconds="10">
+<wuic polling-interval-seconds="10">
     ...
 </wuic>
 ```
@@ -35,7 +35,7 @@ You can enable polling on a particular DAO like this:
 <nut-dao-builder id="external-dao-builder" type="DiskNutDaoBuilder">
     <properties>
         <property key="c.g.wuic.dao.basePath">file:/my_app/statics</property>
-        <property key="c.g.wuic.dao.pollingInterleave">3600</property>
+        <property key="c.g.wuic.dao.pollingInterval">3600</property>
     </properties>
 </nut-dao-builder>
 ```
