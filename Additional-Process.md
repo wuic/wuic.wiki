@@ -33,7 +33,7 @@ For each engine, WUIC creates an instance used by default when some nuts are pro
 
 ```xml
 <engine-builders>
-    <engine-builder engine-builder id="wuicDefaultEhCacheEngineBuilder" type="EhCacheEngineBuilder">
+    <engine-builder engine-builder-id="wuicDefaultEhCacheEngineBuilder" type="EhCacheEngineBuilder">
         <properties>
             <property key="c.g.wuic.engine.cache">false</property>
         </properties>
