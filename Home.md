@@ -28,7 +28,9 @@ todo
 
 #### I want to use WUIC in my own framework
 
-todo
+If you want to build a part of your framework on top of WUIC, you don't have to ask your users to use XML configuration file. You can totally hide this configuration point by using [Java Config](https://github.com/wuic/wuic/wiki/Configuring-with-Java-Config).
+
+Then you will find implementation details directly in the [javadoc](http://wuic.github.io/apidocs/index.html).
 
 #### General architecture and terminology
 
