@@ -7,7 +7,7 @@ Find the documentation for following purpose:
 - [You want to extend WUIC](https://github.com/wuic/wuic/wiki#i-want-to-extend-wuic)
 - [You want to use WUIC in your own framework](https://github.com/wuic/wuic/wiki#i-want-to-use-wuic-in-your-own-framework)
 
-##### I want to use WUIC in my application to optimize its performance
+#### I want to use WUIC in my application to optimize its performance
 
 If you want to see WUIC directly in action and play with it, you can directly jump into our step-by-step 5 minutes tutorials in side bar on the right. You can also see several samples [here](https://github.com/wuic/wuic-samples).
 
@@ -22,16 +22,15 @@ After this, you'll find in the side bar the detailed documentation regarding eac
 * [Complete web.xml configuration](https://github.com/wuic/wuic/wiki/Configuring-web.xml)
 * Available [engines](https://github.com/wuic/wuic/wiki/Engine-configuration) and [DAO](https://github.com/wuic/wuic/wiki/Data-Access-Object)
 
-##### I want to extend WUIC
+#### I want to extend WUIC
 
 todo
 
-##### I want to use WUIC in my own framework
+#### I want to use WUIC in my own framework
 
 todo
 
-### Understand WUIC
-##### General architecture and terminology
+#### General architecture and terminology
 
 WUIC is designed to integrate many architectures. However, a basic one could be described by the following diagram:
 <img src="http://wuic.github.io/wiki-images/process-overview.PNG" alt="standard"/>
