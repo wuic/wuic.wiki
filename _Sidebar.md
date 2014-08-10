@@ -7,7 +7,7 @@
  * [4°) Sprite computation](https://github.com/wuic/wuic/wiki/sprite-computation)
  * [5°) Monitor changes](https://github.com/wuic/wuic/wiki/monitor-changes)
 
-## Additional 5 minutes turoials
+## More 5 minutes turoials
  * [Process at build time](https://github.com/wuic/wuic/wiki/Process-at-build-time)
  * [Filter HTML](https://github.com/wuic/wuic/wiki/filter-html)
 
