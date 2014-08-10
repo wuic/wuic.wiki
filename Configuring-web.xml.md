@@ -45,7 +45,7 @@ Reminder :
         <td>true</td>
     </tr>
     <tr>
-         <td>c.g.w.wuicMultipleConfigInTagSupport</td>
+         <td># c.g.w.wuicMultipleConfigInTagSupport</td>
          <td>For tag support (Thymeleaf, JSP, etc) : tell to parse the configuration everytime the tag is run</td>
          <td>false</td>
     </tr>
