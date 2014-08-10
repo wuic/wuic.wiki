@@ -9,7 +9,7 @@ Before indicating the specific pages to read regarding your profile, you may tak
 
 ##### I want to use WUIC in my application to optimize its performance
 
-If you want to see WUIC directly in action and play with it, you can directly jump into our step-by-step 5 minuts tutorials in side bar on the right. You can also see several samples [here](https://github.com/wuic/wuic-samples).
+If you want to see WUIC directly in action and play with it, you can directly jump into our step-by-step 5 minutes tutorials in side bar on the right. You can also see several samples [here](https://github.com/wuic/wuic-samples).
 
 However, you may be confused by the terminology and not sure to understand what exactly happen if you want to go deeper. To be fully confortable with those tutorials, we advise first to read the "General architecture and terminilogy" section below.
 
