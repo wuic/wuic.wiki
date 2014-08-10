@@ -11,7 +11,7 @@ Find the documentation for following purpose:
 
 If you want to see WUIC directly in action and play with it, you can directly jump into our step-by-step 5 minutes tutorials in side bar on the right. You can also see several samples [here](https://github.com/wuic/wuic-samples).
 
-However, you may be confused by the terminology and not sure to understand what exactly happen if you want to go deeper. To be fully confortable with those tutorials, we advise first to read the [General architecture and terminilogy](https://github.com/wuic/wuic/wiki#understand-wuic) section below. The step-by-step tutorials illustrate the typical introduced architecture:
+However, you may be confused by the terminology and not sure to understand what exactly happen if you want to go deeper. To be fully confortable with those tutorials, we advise first to read the [General architecture and terminilogy](https://github.com/wuic/wuic/wiki#general-architecture-and-terminology) section below. The step-by-step tutorials illustrate the typical introduced architecture:
 * Manage your statics with XML configuration file
 * Deploy an application in a servlet container that serves your statics
 * Process your raw statics at runtime
