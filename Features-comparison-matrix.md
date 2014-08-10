@@ -47,7 +47,7 @@ This document shows those differencies to help you make the best choice.
         <td><b>Excellent</b></td>
     </tr>
     <tr>
-        <td colspan="4">Server-side page generation with more configurations added in each page. Perfect when having a lot of pages with dedicated statics: it's more easy to declare them in the single page using it instead of declaring them in a big wuic.xml file. Configuration is discovered when user loads the page. "No multiple configuration" setting can help to reduce response time.</td>
+        <td colspan="4">Server-side page generation with more configurations added in each page. Perfect when having a lot of pages with dedicated statics: it's more easy to declare them in the single page using it instead of declaring them in a big wuic.xml file. Configuration is discovered when user loads the page. "c.g.w.wuicMultipleConfigInTagSupport" setting set to false helps to reduce response time.</td>
     </tr>
     <tr>
         <td><b>Servlet-Filter</b></td>
