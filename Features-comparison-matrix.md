@@ -23,47 +23,46 @@ This document shows those differencies to help you make the best choice.
         <td><b>Scalable</b></td>
     </tr>
     <tr>
-        <td>No-Tag</td>
-        <td>Good</td>
-        <td>Limited</td>
-        <td>Limited</td>
+        <td><b>No-Tag</b></td>
+        <td><b>Good</b></td>
+        <td><b>Limited</b></td>
+        <td><b>Limited</b></td>
     </tr>
     <tr>
         <td colspan="4">Full front-end development with no server-side page generation. It becomes necessary to re-deploy your application each time a new version needs to be published. You need also to evict by yourself browser cache.</td>
     </tr>
     <tr>
-        <td>Preconfigured-Tag</td>
-        <td>Good</td>
-        <td>Good</td>
-        <td>Good</td>
+        <td><b>Preconfigured-Tag</td></td>
+        <td><b>Good</b></td>
+        <td><b>Good</b></td>
+        <td><b>Good</b></td>
     </tr>
     <tr>
         <td colspan="4">Server-side page generation with all configurations in one location (wuic.xml)</td>
     </tr>
     <tr>
-        <td>Per-Page-Configuration</td>
-        <td>Limited</td>
-        <td>Good</td>
-        <td>Excellent</td>
+        <td><b>Per-Page-Configuration</b></td>
+        <td><b>Limited</b></td>
+        <td><b>Good</b></td>
+        <td><b>Excellent</b></td>
     </tr>
     <tr>
         <td colspan="4">Server-side page generation with more configurations added in each page. Perfect when having a lot of pages with dedicated statics: it's more easy to declare them in the single page using it instead of declaring them in a big wuic.xml file. Configuration is discovered when user loads the page. "No multiple configuration" setting can help to reduce response time.</td>
     </tr>
     <tr>
-        <td>Servlet-Filter</td>
-        <td>Limited</td>
-        <td>Excellent</td>
-        <td>Limited</td>
-
+        <td><b>Servlet-Filter</b></td>
+        <td><b>Limited</b></td>
+        <td><b>Excellent</b></td>
+        <td><b>Limited</b></td>
     </tr>
     <tr>
         <td colspan="4">Legacy pages that takes too much time to migrate to use tags. Statics are discovered when the user loads the page. Best effort mode can help to reduce response time.</td>
     </tr>
     <tr>
-        <td>Build-Time</td>
-        <td>Excellent</td>
-        <td>Limited</td>
-        <td>Good</td>
+        <td><b>Build-Time</b></td>
+        <td><b>Excellent</b></td>
+        <td><b>Limited</b></td>
+        <td><b>Good</b></td>
     </tr>
     <tr>
         <td colspan="4">Not necessary to reload statics at runtime. It becomes necessary to re-deploy your application each time a new version needs to be published.</td>
