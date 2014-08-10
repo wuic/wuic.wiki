@@ -1,17 +1,26 @@
 ### How to read this wiki
 
-This wiki provides the information you need for several use cases:
-- You want to use WUIC in your application to optimize its performance
-- You want to extend WUIC
-- You want to use WUIC in your own framework
+This wiki provides the information you need for several use cases. Before indicating the specific pages to read regarding your profile, you may take a look at the [website](http://wuic.github.io/) for a general introduction ;)
 
-Before indicating the specific pages to read regarding your profile, you may take a look at the [website](http://wuic.github.io/) for a general introduction ;)
+Find the documentation for following purpose:
+- [You want to use WUIC in your application to optimize its performance](https://github.com/wuic/wuic/wiki#i-want-to-use-wuic-in-my-application-to-optimize-its-performance)
+- [You want to extend WUIC](https://github.com/wuic/wuic/wiki#i-want-to-extend-wuic)
+- [You want to use WUIC in your own framework](https://github.com/wuic/wuic/wiki#i-want-to-use-wuic-in-your-own-framework)
 
 ##### I want to use WUIC in my application to optimize its performance
 
 If you want to see WUIC directly in action and play with it, you can directly jump into our step-by-step 5 minutes tutorials in side bar on the right. You can also see several samples [here](https://github.com/wuic/wuic-samples).
 
-However, you may be confused by the terminology and not sure to understand what exactly happen if you want to go deeper. To be fully confortable with those tutorials, we advise first to read the "General architecture and terminilogy" section below.
+However, you may be confused by the terminology and not sure to understand what exactly happen if you want to go deeper. To be fully confortable with those tutorials, we advise first to read the [General architecture and terminilogy](https://github.com/wuic/wuic/wiki#understand-wuic) section below. The step-by-step tutorials illustrate the typical introduced architecture:
+* Manage your statics with XML configuration file
+* Deploy an application in a servlet container that serves your statics
+* Process your raw statics at runtime
+* Generate your scripts imports statements in your HTML page thanks to JSP or Thymeleaf support
+
+After this, you'll find in the side bar the detailed documentation regarding each followed steps in the tutorials:
+* [Complete XML configuration documentation](https://github.com/wuic/wuic/wiki/Understanding-wuic.xml)
+* [Complete web.xml configuration](https://github.com/wuic/wuic/wiki/Configuring-web.xml)
+* Available [engines](https://github.com/wuic/wuic/wiki/Engine-configuration) and [DAO](https://github.com/wuic/wuic/wiki/Data-Access-Object)
 
 ##### I want to extend WUIC
 
