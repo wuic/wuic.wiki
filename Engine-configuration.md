@@ -19,7 +19,7 @@ He is the list of all possible properties for each engine builder. Notes :
 
 <table>
   <tr>
-    <td colspan="5" align="center"><b>Processor</b></td>
+    <td colspan="6" align="center"><b>Processor</b></td>
   </tr>
   <tr>
     <td>Property key</td>
@@ -27,11 +27,13 @@ He is the list of all possible properties for each engine builder. Notes :
     <td>YuiCompressorJavascript*</td>
     <td>YuiCompressorCss*</td>
     <td>ImageCompressor</td>
+    <td>HtmlCompressor</td>
   </tr>
 
   <tr>
     <td>*compress</td>
     <td>true</td>
+    <td>X</td>
     <td>X</td>
     <td>X</td>
     <td>X</td>
@@ -42,12 +44,24 @@ He is the list of all possible properties for each engine builder. Notes :
     <td>-1</td>
     <td>X</td>
     <td>X</td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>*preserveLineBreak</td>
+    <td>false</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
   </tr>
 
   <tr>
     <td>*obfuscate</td>
     <td>true</td>
     <td>X</td>
+    <td></td>
     <td></td>
     <td></td>
   </tr>
@@ -58,12 +72,14 @@ He is the list of all possible properties for each engine builder. Notes :
     <td>X</td>
     <td>X</td>
     <td></td>
+    <td></td>
   </tr>
 
   <tr>
     <td>*verbose</td>
     <td>false</td>
     <td>X</td>
+    <td></td>
     <td></td>
     <td></td>
   </tr>
