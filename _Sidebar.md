@@ -6,8 +6,10 @@
  * [3°) Additional process](https://github.com/wuic/wuic/wiki/additional-process)
  * [4°) Sprite computation](https://github.com/wuic/wuic/wiki/sprite-computation)
  * [5°) Monitor changes](https://github.com/wuic/wuic/wiki/monitor-changes)
- * [5°) Process at build time](https://github.com/wuic/wuic/wiki/Process-at-build-time)
- * [6°) Filter HTML](https://github.com/wuic/wuic/wiki/filter-html)
+
+## Additional 5 minutes turoials
+ * [Process at build time](https://github.com/wuic/wuic/wiki/Process-at-build-time)
+ * [Filter HTML](https://github.com/wuic/wuic/wiki/filter-html)
 
 ## Advanced tutorials
  * [Define your own set of engines](https://github.com/wuic/wuic/wiki/Define-your-own-set-of-engines)
