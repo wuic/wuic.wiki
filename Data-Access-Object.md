@@ -7,14 +7,16 @@ WUIC access provide support for each protocol. A protocol is wrapped by a NutDao
 ```
 
 Here are the possible classes for each protocol :
-* Classpath : ClasspathNutDaoBuilder
-* HTTP : HttpNutDaoBuilder
-* SSH : SshNutDaoBuilder
-* FTP : FtpNutDaoBuilder
-* Webapp : WebappNutDaoBuilder
-* Disk : DiskNutDaoBuilder
-* Amazon S3 : S3NutDaoBuilder
-* Google Storage : GStorageNutDaoBuilder
+* Classpath: ClasspathNutDaoBuilder
+* HTTP: HttpNutDaoBuilder
+* SSH: SshNutDaoBuilder
+* FTP: FtpNutDaoBuilder
+* Webapp: WebappNutDaoBuilder
+* Disk: DiskNutDaoBuilder
+* Amazon S3: S3NutDaoBuilder
+* Google Storage: GStorageNutDaoBuilder
+
+<b>Note: if you're going to configure a DAO provided by an extension, make sure the dependency has been added to your pom.xml! Find available extensions [here](https://github.com/wuic/wuic-extensions)</b>
 
 Each time you specify a class, you can override its default properties. For instance, you will override the FTP domain server like this :
 
