@@ -32,4 +32,4 @@
 * [Configuring with Java Config](https://github.com/wuic/wuic/wiki/Configuring-with-Java-Config)
 * [Understanding NutDao](https://github.com/wuic/wuic/wiki/Data-Access-Object)
 * [Engine configuration](https://github.com/wuic/wuic/wiki/Engine-configuration)
-* [Javadoc](http://gdrouet.github.io/wuic/apidocs/)
+* [Javadoc](http://wuic.github.io/apidocs/index.html)
