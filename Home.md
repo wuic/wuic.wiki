@@ -17,7 +17,7 @@ However, you may be confused by the terminology and not sure to understand what 
 
 todo
 
-##### I want to use WUIC in your own framework
+##### I want to use WUIC in my own framework
 
 todo
 
