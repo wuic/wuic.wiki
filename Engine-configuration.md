@@ -12,7 +12,9 @@ Engines could be configured with specific properties used to define an engine bu
 
 The possible properties for an engine are tightly coupled to the underlying project and its purpose.
 
-He is the list of all possible properties for each engine builder. Notes :
+<b>Note: if you're going to configure an engine provided by an extension, make sure the dependency has been added to your pom.xml! Find available extensions [here](https://github.com/wuic/wuic-extensions)</b>
+
+He is the list of all possible properties for each engine builder. Notes:
 * In headers, '*' at the end of the name should be replaced by 'EngineBuilder'. 
 * In property name, '*' at the beginning of the name should be replaced by 'c.g.wuic.engine.'
 * Find description of each property [here](http://gdrouet.github.io/wuic/apidocs/constant-values.html#com.github.wuic.ApplicationConfig) 
