@@ -49,6 +49,11 @@ Reminder :
          <td>For tag support (Thymeleaf, JSP, etc) : tell to parse the configuration everytime the tag is run</td>
          <td>false</td>
     </tr>
+    <tr>
+         <td>c.g.w.wuicWarmupStrategy</td>
+         <td>When a context is built, a warmup strategy could be specified run all known workflows asynchronously (ASYNC), synchronously (SYNC) or not (NONE)</td>
+         <td>NONE</td>
+    </tr>
 </table>
 
 If you want to serve directly the statics from your webapp, you need to configure the servlet:
