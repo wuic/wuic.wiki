@@ -4,7 +4,6 @@ You may extend WUIC for several purposes:
 - Create a new way to access nuts, this is done with a [DAO](http://wuic.github.io/apidocs/com/github/wuic/nut/dao/NutDao.html)
 - Create a new nut processor, this is done with an [engine](http://wuic.github.io/apidocs/com/github/wuic/engine/Engine.html)
 - Create a support for a templating project to write HTML statements that load processed nuts
-- Integrate WUIC to a framework
 
 #### Resolve and process nuts differently
 
@@ -72,9 +71,5 @@ WUIC generates a builder identified by '[EngineName]Builder' and by default inje
 You will find several extensions already provided [here](https://github.com/wuic/wuic-extensions).
 
 #### Add support for templating project
-
-TODO
-
-### Integrate WUIC to another framework
 
 TODO
