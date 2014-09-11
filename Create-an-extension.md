@@ -72,4 +72,18 @@ You will find several extensions already provided [here](https://github.com/wuic
 
 #### Add support for templating project
 
-TODO
+WUIC already provides support for [JSP](https://github.com/wuic/wuic/wiki/using-jsp) and [Thymeleaf](https://github.com/wuic/wuic/wiki/using-thymeleaf) users.
+
+Both support address the same issues:
+- How to generate 1 HTTP request to load an aggregate result vs N HTTP requests when aggregation is disabled
+- How to manage configurations directly injected into the template and cache it to improve performances
+
+To generate script import, you need to loop over the list returned by the workflow process:
+
+```java
+final List<Nut> nuts = wuicFacade.runWorkflow(workflowId);
+
+for (final Nut nut : nuts) {
+    final String i = HtmlUtil.writeScriptImport(nut, IOUtils.mergePath(wuicFacade.getContextPath(), workflowId)));
+}
+```
