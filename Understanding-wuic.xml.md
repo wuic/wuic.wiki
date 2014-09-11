@@ -261,7 +261,7 @@ defines the class to be instanciated.
 ```xml
 <wuic>
    <engine-builders>
-       <engine-builders id="yuicomspressor-js" type="YuiCompressorJavascriptEngineBuilder" />
+       <engine-builder id="yuicomspressor-js" type="YuiCompressorJavascriptEngineBuilder" />
    </engine-builders>
 </wuic>
 ```
