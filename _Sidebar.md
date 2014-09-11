@@ -14,6 +14,7 @@
 
 ## Advanced tutorials
  * [Define your own set of engines](https://github.com/wuic/wuic/wiki/Define-your-own-set-of-engines)
+ * [Extend WUIC](https://github.com/wuic/wuic/wiki/Create-an-extension)
 
 ## References
  * [Features comparison](https://github.com/wuic/wuic/wiki/Features-comparison-matrix)
