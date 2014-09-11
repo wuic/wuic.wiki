@@ -24,7 +24,7 @@ After this, you'll find in the side bar the detailed documentation regarding eac
 
 #### I want to extend WUIC
 
-todo
+WUIC is designed to be extended easily. You will find a complete advanced tutorial [here](https://github.com/wuic/wuic/wiki/Create-an-extension).
 
 #### I want to use WUIC in my own framework
 
