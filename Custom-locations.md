@@ -1,6 +1,6 @@
 ### Custom DAOs
 
-You can configure precisely how WUIC should access nuts by defining properties in custom DAOs. This tutorial shows how to change the base path in a classpath. 
+You can configure precisely how WUIC should access nuts by defining properties in custom DAOs. This tutorial shows how to change the base path in a classpath. Contrary to the previous tutorials, we will use the wuic.xml file which needs to be placed at the root of your classpath (src/main/resources).
 
 ### Specifying custom DAOs
 
