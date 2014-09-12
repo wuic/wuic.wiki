@@ -15,7 +15,7 @@ We are going to setup the minimal configuration to process your statics on the f
       |--resources
          |--css
             `-- foo.css
-         |--css
+         |--js
             `--foo.js
 ```
 
