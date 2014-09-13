@@ -4,7 +4,7 @@ WUIC could be integrated without necessarily use the XML configuration API. All 
 
 ### Create the facade
 
-WUIC provides its [facade](http://gdrouet.github.io/wuic/apidocs/com/github/wuic/WuicFacade.html) which helps to invoke workflow and configure mainly:
+WUIC provides its [facade](http://wuic.github.io/apidocs/com/github/wuic/WuicFacade.html) which helps to invoke workflow and configure mainly:
 - DAOs (the way you access nuts)
 - Heaps (the sets of nuts)
 - Engines (the different transformations applied on nuts)
@@ -21,18 +21,18 @@ First parameter indicates where the processed nuts will be served on your HTTP s
 Second parameter is a boolean indicating if the facade should injects DAOs and engines with default settings to make your configuration faster.
 
 To see default instances (identified by 'wuicDefault[BuilderType]', for instance wuicDefaultTextAggregatorEngineBuilder for the default instance of TextAggregatorEngine) :
-* See [this attribute](https://github.com/gdrouet/wuic/blob/master/modules/core/src/main/java/com/github/wuic/nut/NutDaoBuilderFactory.java#L67) for DAOs
-* See [this attribute](https://github.com/gdrouet/wuic/blob/wuic-0.4.0-snapshot/modules/core/src/main/java/com/github/wuic/engine/EngineBuilderFactory.java#L63) for engines
+* See [this attribute](https://github.com/wuic/wuic/blob/master/modules/core/src/main/java/com/github/wuic/nut/NutDaoBuilderFactory.java#L67) for DAOs
+* See [this attribute](https://github.com/wuic/wuic/blob/wuic-0.4.0-snapshot/modules/core/src/main/java/com/github/wuic/engine/EngineBuilderFactory.java#L63) for engines
 
 For default properties:
-* See [this page](https://github.com/gdrouet/wuic/wiki/Data-Access-Object) for DAOs
-* See [this page](https://github.com/gdrouet/wuic/wiki/Engine-configuration) for engines
+* See [this page](https://github.com/wuic/wuic/wiki/Data-Access-Object) for DAOs
+* See [this page](https://github.com/wuic/wuic/wiki/Engine-configuration) for engines
 
 ### Configure the facade
 
-To configure the facade, you can extend [ContextBuilderConfigurator](http://gdrouet.github.io/wuic/apidocs/index.html?com/github/wuic/ContextBuilderConfigurator.html) and implement its two abstract methods:
-* [getTag()](http://gdrouet.github.io/wuic/apidocs/com/github/wuic/ContextBuilderConfigurator.html#getTag()): identifies all the settings you perform in your class. This helps WUIC to keep them when other configurators want to reset their previous operations.
-* [internalConfigure(ContextBuilder)](http://gdrouet.github.io/wuic/apidocs/com/github/wuic/ContextBuilderConfigurator.html#internalConfigure(com.github.wuic.ContextBuilder)): the [ContextBuilder](http://gdrouet.github.io/wuic/apidocs/index.html?com/github/wuic/ContextBuilder.html) used inside the facade where you can define everything you need.
+To configure the facade, you can extend [ContextBuilderConfigurator](http://wuic.github.io/apidocs/index.html?com/github/wuic/ContextBuilderConfigurator.html) and implement its two abstract methods:
+* [getTag()](http://wuic.github.io/apidocs/com/github/wuic/ContextBuilderConfigurator.html#getTag()): identifies all the settings you perform in your class. This helps WUIC to keep them when other configurators want to reset their previous operations.
+* [internalConfigure(ContextBuilder)](http://wuic.github.io/apidocs/com/github/wuic/ContextBuilderConfigurator.html#internalConfigure(com.github.wuic.ContextBuilder)): the [ContextBuilder](http://gdrouet.github.io/wuic/apidocs/index.html?com/github/wuic/ContextBuilder.html) used inside the facade where you can define everything you need.
 
 For instance:
 
