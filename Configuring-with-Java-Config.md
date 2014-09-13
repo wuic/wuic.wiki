@@ -13,20 +13,28 @@ WUIC provides its [facade](http://wuic.github.io/apidocs/com/github/wuic/WuicFac
 You can create a new facade like this:
 
 ```java
-final WuicFacade facade = WuicFacade.newInstance("/statics", true);
+final WuicFacade facade = new WuicFacadeBuilder().contextPath("/statics").build();
 ```
 
-First parameter indicates where the processed nuts will be served on your HTTP server. Here all the URLs will be rewritten using this prefix during process (like background-url inside CSS). This means that the result of any process must be reached from this root path (http://localhost/statics for instance).
+We indicate the processed nuts will be served on your HTTP server from "/statics". Here all the URLs will be rewritten using this prefix during process (like background-url inside CSS). This means that the result of any process must be reached from this root path (http://localhost/statics for instance).
 
-Second parameter is a boolean indicating if the facade should injects DAOs and engines with default settings to make your configuration faster.
+By default the facadeinjects DAOs and engines with default settings to make your configuration faster. This could be disabled with:
 
-To see default instances (identified by 'wuicDefault[BuilderType]', for instance wuicDefaultTextAggregatorEngineBuilder for the default instance of TextAggregatorEngine) :
-* See [this attribute](https://github.com/wuic/wuic/blob/master/modules/core/src/main/java/com/github/wuic/nut/NutDaoBuilderFactory.java#L67) for DAOs
-* See [this attribute](https://github.com/wuic/wuic/blob/wuic-0.4.0-snapshot/modules/core/src/main/java/com/github/wuic/engine/EngineBuilderFactory.java#L63) for engines
+```java
+final WuicFacade facade = new WuicFacadeBuilder().noDefaultContextBuilderConfigurator().build();
+```
+
+Check the javadoc to see other configurations points exposed by the [WuicFacadeBuilder](http://wuic.github.io/apidocs/com/github/wuic/WuicFacadeBuilder.html).
+
+Default instances are created for all DAOs / Engine discovered in the classpath by WUIC. They are identified by 'wuicDefault[SimpleClassName][Builder]', for instance wuicDefaultTextAggregatorEngineBuilder for the default instance of TextAggregatorEngine) :
+* See [this package](http://wuic.github.io/apidocs/com/github/wuic/nut/dao/core/package-summary.html) for DAOs
+* See [this package](http://wuic.github.io/apidocs/com/github/wuic/engine/core/package-summary.html) for engines
 
 For default properties:
 * See [this page](https://github.com/wuic/wuic/wiki/Data-Access-Object) for DAOs
 * See [this page](https://github.com/wuic/wuic/wiki/Engine-configuration) for engines
+
+Additional DAOs and Engine will be available regarding the extensions you add to your classpath.
 
 ### Configure the facade
 
