@@ -28,6 +28,7 @@
  * [Caching mechanism](https://github.com/wuic/wuic/wiki/caching-mechanism)
  * [Best effort](https://github.com/wuic/wuic/wiki/Best-effort)
  * [Dependency management](https://github.com/wuic/wuic/wiki/Dependency-management)
+ * [WUIC configuration design](https://github.com/wuic/wuic/wiki/Configuration-structure)
 
 ## API
 * [Configuring wuic.xml](https://github.com/wuic/wuic/wiki/Understanding-wuic.xml)
