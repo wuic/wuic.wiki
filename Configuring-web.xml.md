@@ -1,3 +1,5 @@
+<b>Note:</b> for deep understanding of settings purpose declared in web.xml, you should take a look at the [WUIC configuration design](https://github.com/wuic/wuic/wiki/Configuration-structure).
+
 Basic use case is to use WUIC inside a servlet container configured traditionally with a web.xml file.
 
 To bootstrap WUIC, just add the following listener to your web.xml:
