@@ -1,4 +1,4 @@
-#### Why ?
+#### Why extend?
 
 You may extend WUIC for several purposes:
 - Create a new way to access nuts, this is done with a [DAO](http://wuic.github.io/apidocs/com/github/wuic/nut/dao/NutDao.html)
@@ -78,6 +78,8 @@ Both support address the same issues:
 - How to generate 1 HTTP request to load an aggregate result vs N HTTP requests when aggregation is disabled
 - How to manage configurations directly injected into the template and cache it to improve performances
 
+#### Generate script import
+
 To generate script import, you need to loop over the list returned by the workflow process:
 
 ```java
@@ -87,3 +89,17 @@ for (final Nut nut : nuts) {
     final String i = HtmlUtil.writeScriptImport(nut, IOUtils.mergePath(wuicFacade.getContextPath(), workflowId)));
 }
 ```
+
+Regarding your configuration, the process for a particular workflow will return a different result. For instance, the list will contain only one element per script type if aggregation is enabled, many otherwise.
+
+#### Allow configuration from templating
+
+You can also use the facade to specify additional configurations through templating support. You can rely on [ContextBuilderConfigurator](http://wuic.github.io/apidocs/com/github/wuic/ContextBuilderConfigurator.html) to configure the facade. For instance, imagine a Reader points to the XML declared inside your template, then you can inject it like this:
+```java
+wuicFacade.configure(new ReaderXmlContextBuilderConfigurator(content.getReader(), toString(),
+                    wuicFacade.allowsMultipleConfigInTagSupport()));
+```
+
+Note: wuicFacade.allowsMultipleConfigInTagSupport() returns the [setting](http://wuic.github.io/apidocs/com/github/wuic/ApplicationConfig.html#WUIC_SERVLET_MULTIPLE_CONG_IN_TAG_SUPPORT) that allows to configure only once (production mode) or multiple times (development mode).
+
+You will find full samples in [JSP](https://github.com/wuic/wuic/tree/wuic-0.5.x-snapshot/wuic/tag) and [Thymeleaf](https://github.com/wuic/wuic-extensions/tree/wuic-0.5.x-snapshot/thymeleaf) support.
