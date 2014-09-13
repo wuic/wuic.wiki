@@ -16,3 +16,7 @@ The central component used inside WUIC is the [Context](http://wuic.github.io/ap
 It's built thanks to a [ContextBuilder](http://wuic.github.io/apidocs/com/github/wuic/ContextBuilder.html). This builder could be configured with several [ContextBuilderConfigurator](http://wuic.github.io/apidocs/com/github/wuic/ContextBuilderConfigurator.html). The 'wuic.xml' file is for instance read by a [ContextBuilderConfigurator](http://wuic.github.io/apidocs/com/github/wuic/ContextBuilderConfigurator.html).
 
 Building the context is automated and managed transparently by the [WuicFacade](http://wuic.github.io/apidocs/com/github/wuic/WuicFacade.html). Its state also contains additional information regarding how the process result is served to client. The facade could be built with a [WuicFacadeBuilder](http://wuic.github.io/apidocs/com/github/wuic/WuicFacadeBuilder.html). The 'web.xml' can declare several facade settings to let a [ContextListener](http://wuic.github.io/apidocs/com/github/wuic/jee/WuicServletContextListener.html) bootstrap WUIC.
+
+### Conclusion
+
+You can delegate facade instantiation to a servlet listener in your web.xml and configure the underlying WUIC context with a 'wuic.xml' file. You can also complete or replace configuration with Java Config. Take a look at the different API references to see details.
