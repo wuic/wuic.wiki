@@ -2,6 +2,8 @@
 
 WUIC could be integrated without necessarily use the XML configuration API. All XML configuration points are directly provided by a Java API which could be preferred in several use cases, especially for frameworks that want integrate WUIC.
 
+<b>Note:</b> for deep understanding of Java Config purpose, you should take a look at the [WUIC configuration design](https://github.com/wuic/wuic/wiki/Configuration-structure).
+
 ### Create the facade
 
 WUIC provides its [facade](http://wuic.github.io/apidocs/com/github/wuic/WuicFacade.html) which helps to invoke workflow and configure mainly:
