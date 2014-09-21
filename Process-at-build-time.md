@@ -41,9 +41,13 @@ Here we define the following configuration options:
 * relocateTransformedXml: when set to true, after statics have been processed, the plugin will move a transformed wuic.xml file to your target directory to allow the servlet to serve the process result from the application server
 * output: base path where results are written by the plugin
 
-### Configure your wuic.xml
+### Configure
 
-Just a heap that resolves the HTML pages:
+#### Configure for pure HTML pages
+
+If your application just contains .html files, then you can filter them with WUIC and then directly serve them.
+
+Configure your wuic.xml by addind just a heap that resolves the HTML pages:
 
 ```xml
 <heap id="html" dao-builder-id="htmlClasspathNutDaoBuilder">
@@ -61,7 +65,11 @@ If you want WUIC skips files referenced by the HTML file, you can use the "data-
 
 This is useful when WUIC does not already supports some features or you find a bug :) (don't forget to file an issue in that case).
 
-### Complete sample
+The [website](http://wuic.github.io/) serves statics generated with a simple "mvn clean install" and is a good example or the approach. Check the source [here](https://github.com/wuic/wuic.github.io).
+
+#### Configure for templating usage
+
+If you use templating project like JSP or thymeleaf, then you can build your application as usual and then use the maven plugin to create a file added to the classpath. At runtime, WUIC will read this file which refers statics generated at build time.
 
 You have the sample [here](https://github.com/wuic/wuic-samples/tree/wuic-0.5.x-snapshot/build-time-sample/pom.xml). 
 
