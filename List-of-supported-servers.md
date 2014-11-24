@@ -9,6 +9,7 @@ If the version appears explicitly, it means that WUIC has been tested under it. 
     <td>JBoss</td>
     <td>Weblogic</td>
     <td>Undertow</td>
+    <td>Wildfly</td>
   </tr>
   <tr>
     <td><b>Version -2</b></td>
@@ -16,6 +17,7 @@ If the version appears explicitly, it means that WUIC has been tested under it. 
     <td></td>
     <td></td>
     <td>5.1</td>
+    <td></td>
     <td></td>
     <td></td>
   </tr>
@@ -26,6 +28,7 @@ If the version appears explicitly, it means that WUIC has been tested under it. 
     <td></td>
     <td></td>
     <td></td>
+    <td>1.1(<a href="https://github.com/wuic/wuic/wiki/List-of-supported-servers#wiki-undertow">*</a>)</td>
     <td></td>
   </tr>
   <tr>
@@ -35,10 +38,10 @@ If the version appears explicitly, it means that WUIC has been tested under it. 
     <td></td>
     <td>7</td>
     <td></td>
-    <td>1.1</td>
+    <td>1.2</td>
+    <td>8.2</td>
   </tr>
 </table>
-
 
 <table>
   <tr>
@@ -57,3 +60,43 @@ If the version appears explicitly, it means that WUIC has been tested under it. 
     <td>6</td>
   </tr>
 </table>
+
+### Undertow
+
+Because of [UNDERTOW-268](https://issues.jboss.org/browse/UNDERTOW-268) issue, WUIC's servlet filter will fails if you deploy it on Undertow 1.0 (which is the default HTTP server in Wildfly 8.0 and 8.1).
+
+A workaround exist: create a filter that force the mime type on resources filtered by WUIC. For instance:
+
+```java
+/**
+ * Workaround for https://issues.jboss.org/browse/UNDERTOW-268 issue.
+ */
+public class MimeTypeFilter implements Filter {
+
+    /**
+     * {@inheritDoc}
+     */
+    @Override
+    public void init(final FilterConfig filterConfig) throws ServletException {
+    }
+
+    /**
+     * {@inheritDoc}
+     */
+    @Override
+    public void doFilter(final ServletRequest servletRequest,
+                         final ServletResponse servletResponse,
+                         final FilterChain filterChain)
+            throws IOException, ServletException {
+        filterChain.doFilter(servletRequest, servletResponse);
+        servletResponse.setContentType("text/html");
+    }
+
+    /**
+     * {@inheritDoc}
+     */
+    @Override
+    public void destroy() {
+    }
+}
+```
