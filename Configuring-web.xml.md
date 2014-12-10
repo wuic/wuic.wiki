@@ -12,7 +12,7 @@ To bootstrap WUIC, just add the following listener to your web.xml:
 
 You can configure the execution of the listener with the following context-param.
 
-Reminder :
+Reminder for default implementation:
 ```xml
     <context-param>
         <param-name>your param name</param-name>
@@ -20,6 +20,7 @@ Reminder :
     </context-param>
 ```
 
+<b>Note those who don't want use init-param:</b> you will see the particular 'c.g.wuic.initParameterClass' init-param in the table below. If you want to provide parameters in a different way, specify an implementation of 'com.github.wuic.util.BiFunction' (inspired from Java 8). It must be parameterized with String type only. The first parameter of apply() expects the key and the second parameter the default value. The method returns the value associated to the given key. If you set this 'init-param', no other init-param with a key mentionned bellow will be interpreted since your implementation will be used.
 <table>
     <tr>
         <td>Parameter name</td>
@@ -55,6 +56,11 @@ Reminder :
          <td>c.g.wuic.facade.wuicWarmupStrategy</td>
          <td>When a context is built, a warmup strategy could be specified run all known workflows asynchronously (ASYNC), synchronously (SYNC) or not (NONE)</td>
          <td>NONE</td>
+    </tr>
+    <tr>
+         <td>c.g.wuic.initParameterClass</td>
+         <td>Indicates the com.github.wuic.util.BiFunction implementation which retreives a value for a given parameter. Of course, default implementation relies on "init-param" in web.xml file.</td>
+         <td>Internal 'InitParamProperties' class</td>
     </tr>
 </table>
 
