@@ -55,19 +55,27 @@ The zero-config approach uses behind the scene a DAO built like this:
 ```java
     /**
      * <p>
-     * Creates a new {@link NutDao} from the {@link WebappNutDaoBuilder}.
+     * Creates a new {@link NutDao} from the {@link com.github.wuic.nut.dao.jee.WebappNutDao} builder.
      * </p>
      *
      * @return the nut DAO
-     * @throws BuilderPropertyNotSupportedException if {@link ApplicationConfig#CONTENT_BASED_VERSION_NUMBER} property not supported
+     * @throws BuilderPropertyNotSupportedException if {@link com.github.wuic.ApplicationConfig#CONTENT_BASED_VERSION_NUMBER} property not supported
      */
     protected NutDao createDao() throws BuilderPropertyNotSupportedException {
-        final ObjectBuilder<NutDao> b = WuicJeeContext.getWuicFacade().newNutDaoBuilder("WebappNutDaoBuilder");
-        return NutDao.class.cast(b.property(ApplicationConfig.CONTENT_BASED_VERSION_NUMBER, Boolean.TRUE).build());
+        final NutDao def = contextBuilder.nutDao("wuicDefault" + RequestDispatcherNutDao.class.getSimpleName() + "Builder");
+
+        if (def == null) {
+            final ObjectBuilder<NutDao> b = wuicFacade.newNutDaoBuilder(RequestDispatcherNutDao.class.getSimpleName() + "Builder");
+            return NutDao.class.cast(b.build());
+        } else {
+            return def;
+        }
     }
 ```
 
-Of course WUIC considers a WebappNutDao to access nuts from scripts location referenced in the HTML. It also hash the content to compute version number because this is the only possible technique for scripts declared inside HTML.
+Of course WUIC considers a RequestDispatcherNutDao to access nuts from scripts location referenced in the HTML. A RequestDispatcherNutDao always hash the content to compute version number, which is fine here because this is the only possible technique for scripts declared inside HTML.
+
+Note that by default the method checks if any DAO named "wuicDefaultRequestDispatcherNutDaoBuilder" exists so you can easily override its settings by declaring a DAO with the same ID in your wuic.xml file.
 
 You can change the DAO to be used inside the filter:
 - Subclass the HtmlParseFilter
