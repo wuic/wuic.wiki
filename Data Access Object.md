@@ -1,12 +1,15 @@
-There is several ways to access resources: FTP, HTTP, SSH, etc
+There are several ways to access resources:
+- inside your webapp (Classpath, WAR, RequestDispatcher)
+- or outside (FTP, HTTP, SSH, etc)
 
-WUIC access provides support for each protocol. A protocol is wrapped by a NutDao implementation which is built thanks to a NutDaoBuilder implementation. You can choose to use a protocol when you refer a NutDaoBuilder in your heap. In you wuic.xml, you will declare it like this :
+WUIC access provides support for each protocol. A protocol is wrapped by a NutDao implementation which is built thanks to a NutDaoBuilder implementation. You can choose to use a protocol when you refer a NutDaoBuilder in your heap. In your wuic.xml, you will declare it like this:
 
 ```xml
     <nut-dao-builder id="sourceRootProvider" class="ClasspathNutDaoBuilder" />
 ```
 
 Here are the possible classes for each protocol:
+* RequestDispatcher: RequestDispatcherNutDaoBuilder
 * Classpath: ClasspathNutDaoBuilder
 * HTTP: HttpNutDaoBuilder
 * SSH: SshNutDaoBuilder
@@ -29,7 +32,7 @@ Each time you specify a class, you can override its default properties. For inst
 Not all properties are supported by each builder. Here is a table which describe them and their support by builder.
 
 Note :
-* In property name, '*' at the beginning of the name should be replaced by 'c.g.wuic.dao.'
+* In property name, '*' at the beginning of the name should be replaced by 'c.g.wuic.'
 * Find description of each property [here](http://gdrouet.github.io/wuic/apidocs/constant-values.html#com.github.wuic.ApplicationConfig) 
 
 <table>
@@ -44,10 +47,11 @@ Note :
     <td>GStorage</td>
     <td>S3</td>
     <td>HTTP</td>
+    <td>RequestDispatcher</td>
   </tr>
 
   <tr>
-    <td>*basePath</td>
+    <td>*dao.basePath</td>
     <td>N/A (*)</td>
     <td>X</td>
     <td>X</td>
@@ -57,10 +61,11 @@ Note :
     <td>X</td>
     <td>X</td>
     <td>X</td>
+    <td>X</td>
   </tr>
 
   <tr>
-    <td>*basePathAsSystemProperty</td>
+    <td>*dao.basePathAsSystemProperty</td>
     <td>false</td>
     <td>X</td>
     <td>X</td>
@@ -70,10 +75,11 @@ Note :
     <td>X</td>
     <td>X</td>
     <td>X</td>
+    <td>X</td>
   </tr>
 
   <tr>
-    <td>*contentBasedVersionNumber</td>
+    <td>*dao.contentBasedVersionNumber</td>
     <td>false</td>
     <td>X</td>
     <td>X</td>
@@ -83,10 +89,11 @@ Note :
     <td>X</td>
     <td>X</td>
     <td>X</td>
+    <td></td>
   </tr>
 
   <tr>
-    <td>*proxyUris</td>
+    <td>*dao.proxyUris</td>
     <td>null</td>
     <td>X</td>
     <td>X</td>
@@ -96,10 +103,11 @@ Note :
     <td>X</td>
     <td>X</td>
     <td>X</td>
+    <td>X</td>
   </tr>
 
   <tr>
-    <td>*pollingInterleave</td>
+    <td>*dao.pollingInterleave</td>
     <td>-1</td>
     <td>X</td>
     <td>X</td>
@@ -109,10 +117,11 @@ Note :
     <td>X</td>
     <td>X</td>
     <td>X</td>
+    <td>X</td>
   </tr>
 
   <tr>
-    <td>*regex</td>
+    <td>*dao.regex</td>
     <td>false</td>
     <td>X</td>
     <td>X</td>
@@ -122,10 +131,11 @@ Note :
     <td>X</td>
     <td>X</td>
     <td></td>
+    <td></td>
   </tr>
 
   <tr>
-    <td>*login</td>
+    <td>*dao.login</td>
     <td>null</td>
     <td></td>
     <td></td>
@@ -135,10 +145,11 @@ Note :
     <td>X</td>
     <td>X</td>
     <td></td>
+    <td></td>
   </tr>
 
   <tr>
-    <td>*password</td>
+    <td>*dao.password</td>
     <td>null</td>
     <td></td>
     <td></td>
@@ -148,10 +159,11 @@ Note :
     <td>X</td>
     <td>X</td>
     <td></td>
+    <td></td>
   </tr>
 
   <tr>
-    <td>*serverDomain</td>
+    <td>*dao.serverDomain</td>
     <td>localhost</td>
     <td></td>
     <td></td>
@@ -161,10 +173,11 @@ Note :
     <td>X</td>
     <td>X</td>
     <td>X</td>
+    <td></td>
   </tr>
 
   <tr>
-    <td>*serverPort</td>
+    <td>*dao.serverPort</td>
     <td>null</td>
     <td></td>
     <td></td>
@@ -174,10 +187,11 @@ Note :
     <td>X</td>
     <td>X</td>
     <td>X</td>
+    <td></td>
   </tr>
 
   <tr>
-    <td>*cloudBucket</td>
+    <td>*dao.cloudBucket</td>
     <td>null</td>
     <td></td>
     <td></td>
@@ -187,8 +201,22 @@ Note :
     <td>X</td>
     <td>X</td>
     <td></td>
+    <td></td>
   </tr>
 
+  <tr>
+    <td>*computeVersionAsynchronously</td>
+    <td>true</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
 </table>
 
 (*) The default part for the basePath is actually the root path of the underlying protocol. It could C:\ for a disk DAO running on windows or the absolute path of the deployment directory for the webapp DAO.
