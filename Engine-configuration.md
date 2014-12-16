@@ -16,7 +16,7 @@ The possible properties for an engine are tightly coupled to the underlying proj
 
 He is the list of all possible properties for each engine builder. Notes:
 * In headers, '*' at the end of the name should be replaced by 'EngineBuilder'. 
-* In property name, '*' at the beginning of the name should be replaced by 'c.g.wuic.engine.'
+* In property name, '*' at the beginning of the name should be replaced by 'c.g.wuic.'
 * Find description of each property [here](http://gdrouet.github.io/wuic/apidocs/constant-values.html#com.github.wuic.ApplicationConfig) 
 
 <table>
@@ -33,7 +33,7 @@ He is the list of all possible properties for each engine builder. Notes:
   </tr>
 
   <tr>
-    <td>*compress</td>
+    <td>*engine.compress</td>
     <td>true</td>
     <td>X</td>
     <td>X</td>
@@ -42,7 +42,7 @@ He is the list of all possible properties for each engine builder. Notes:
   </tr>
 
   <tr>
-    <td>*lineBreakPos</td>
+    <td>*engine.lineBreakPos</td>
     <td>-1</td>
     <td>X</td>
     <td>X</td>
@@ -51,7 +51,7 @@ He is the list of all possible properties for each engine builder. Notes:
   </tr>
 
   <tr>
-    <td>*preserveLineBreak</td>
+    <td>*engine.preserveLineBreak</td>
     <td>false</td>
     <td></td>
     <td></td>
@@ -60,7 +60,7 @@ He is the list of all possible properties for each engine builder. Notes:
   </tr>
 
   <tr>
-    <td>*obfuscate</td>
+    <td>*engine.obfuscate</td>
     <td>true</td>
     <td>X</td>
     <td></td>
@@ -69,7 +69,7 @@ He is the list of all possible properties for each engine builder. Notes:
   </tr>
 
   <tr>
-    <td>*charset</td>
+    <td>*engine.charset</td>
     <td>UTF-8</td>
     <td>X</td>
     <td>X</td>
@@ -78,7 +78,7 @@ He is the list of all possible properties for each engine builder. Notes:
   </tr>
 
   <tr>
-    <td>*verbose</td>
+    <td>*engine.verbose</td>
     <td>false</td>
     <td>X</td>
     <td></td>
@@ -99,28 +99,28 @@ He is the list of all possible properties for each engine builder. Notes:
   </tr>
 
   <tr>
-    <td>*bestEffort</td>
+    <td>*engine.bestEffort</td>
     <td>false</td>
     <td>X</td>
     <td>X</td>
   </tr>
 
   <tr>
-    <td>*cache</td>
+    <td>*engine.cache</td>
     <td>true</td>
     <td>X</td>
     <td>X</td>
   </tr>
 
   <tr>
-    <td>*timeToLive</td>
+    <td>*engine.timeToLive</td>
     <td>-1</td>
     <td></td>
     <td>X</td>
   </tr>
 
   <tr>
-    <td>*cacheProviderClass</td>
+    <td>*engine.cacheProviderClass</td>
     <td>com.github.wuic.engine.impl.ehcache.DefaultEhCacheProvider</td>
     <td>X</td>
     <td></td>
@@ -139,24 +139,31 @@ He is the list of all possible properties for each engine builder. Notes:
   </tr>
 
   <tr>
-    <td>*aggregate</td>
+    <td>*engine.aggregate</td>
     <td>true</td>
     <td>X</td>
     <td>X</td>
   </tr>
 
   <tr>
-    <td>*packerClassName</td>
+    <td>*engine.packerClassName</td>
     <td>-1</td>
     <td></td>
     <td>X</td>
   </tr>
 
   <tr>
-    <td>*spriteProviderClassName</td>
+    <td>*engine.spriteProviderClassName</td>
     <td>css</td>
     <td></td>
     <td>X</td>
+  </tr>
+
+  <tr>
+    <td>*computeVersionAsynchronously</td>
+    <td>true</td>
+    <td>X</td>
+    <td></td>
   </tr>
 </table>
 
@@ -172,7 +179,7 @@ He is the list of all possible properties for each engine builder. Notes:
   </tr>
 
   <tr>
-    <td>*inspect</td>
+    <td>*engine.inspect</td>
     <td>true</td>
     <td>X</td>
     <td>X</td>
