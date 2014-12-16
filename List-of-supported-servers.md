@@ -100,3 +100,39 @@ public class MimeTypeFilter implements Filter {
     }
 }
 ```
+
+Moreover, any attempt to use a RequestDispatcher outside the HTTP request/response lifecycle and/or in another thread will fail. This lead to the following limitations when you use the RequestDispatcherNutDao, which is the default DAO in the HtmlParserFilter:
+- Warmup strategy must be set to NONE (default setting)
+- Version number must be computed synchronously (done asynchronously by default)
+- Nut polling must be disabled (default setting)
+- Cache engines must disable best effort (default setting)
+
+Considering those points, you should be ok if you configure your wuic.xml like this when you use RequestDispatcherNutDao:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<wuic>
+    <nut-dao-builders>
+        <nut-dao-builder id="wuicDefaultRequestDispatcherNutDaoBuilder" type="RequestDispatcherNutDaoBuilder">
+            <properties>
+                <property key="c.g.wuic.computeVersionAsynchronously">false</property>
+            </properties>
+        </nut-dao-builder>
+    </nut-dao-builders>
+
+    <engine-builders>
+        <engine-builder id="wuicDefaultMemoryMapCacheEngineBuilder" type="MemoryMapCacheEngineBuilder">
+            <properties>
+                <property key="c.g.wuic.engine.bestEffort">true</property>
+            </properties>
+        </engine-builder>
+
+        <engine-builder id="wuicDefaultTextAggregatorEngineBuilder" type="TextAggregatorEngineBuilder">
+            <properties>
+                <property key="c.g.wuic.computeVersionAsynchronously">false</property>
+            </properties>
+        </engine-builder>
+    </engine-builders>
+</wuic>
+```
