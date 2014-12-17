@@ -25,7 +25,7 @@
 
 ### What is the version of the JDK to use ?
 
-WUIC library is currently compiled with the JDK v1.6u31 !
+WUIC library is currently compiled with the JDK v1.6u45 !
 
 ### What about performances ?
 
