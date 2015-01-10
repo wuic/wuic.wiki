@@ -9,12 +9,12 @@ WUIC access provides support for each protocol. A protocol is wrapped by a NutDa
 ```
 
 Here are the possible classes for each protocol:
-* RequestDispatcher: RequestDispatcherNutDaoBuilder
-* Classpath: ClasspathNutDaoBuilder
+* RequestDispatcher: RequestDispatcherNutDaoBuilder (typically for statics under src/main/webapp)
+* Classpath: ClasspathNutDaoBuilder (typically for statics under src/main/resources)
+* Webapp: WebappNutDaoBuilder (typically for statics under src/main/webapp/WEB-INF except src/main/webapp/WEB-INF/lib which is ignored)
 * HTTP: HttpNutDaoBuilder
 * SSH: SshNutDaoBuilder
 * FTP: FtpNutDaoBuilder
-* Webapp: WebappNutDaoBuilder
 * Disk: DiskNutDaoBuilder
 * Amazon S3: S3NutDaoBuilder
 * Google Storage: GStorageNutDaoBuilder
