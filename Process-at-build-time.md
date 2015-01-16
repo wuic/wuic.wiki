@@ -71,5 +71,12 @@ The [website](http://wuic.github.io/) serves statics generated with a simple "mv
 
 If you use templating project like JSP or thymeleaf, then you can build your application as usual and then use the maven plugin to create a file added to the classpath. At runtime, WUIC will read this file which refers statics generated at build time.
 
+### Exemples
+
+#### JSP
+
 You have the sample [here](https://github.com/wuic/wuic-samples/tree/wuic-0.5.x-snapshot/build-time-sample/pom.xml). 
 
+#### Full static
+
+[wuic.github.io](http://wuic.github.io/) is processed by WUIC. You can check the sources in a branch [here](https://github.com/wuic/wuic.github.io/tree/sources). The publish.sh script run WUIC and copy results in [master](https://github.com/wuic/wuic.github.io/tree/master) branch.  
