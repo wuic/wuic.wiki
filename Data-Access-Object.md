@@ -135,6 +135,20 @@ Note :
   </tr>
 
   <tr>
+    <td>*dao.wildcard</td>
+    <td>false</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
     <td>*dao.login</td>
     <td>null</td>
     <td></td>
