@@ -41,14 +41,32 @@ Then create the WuicFacade to expose it as a bean in the ApplicationContext.
     }
 ```
 
-Finally, override addResourceHandlers method to configure all your resolvers.
+Finally, just use the handy WuicHandlerMapping to inject to spring a bean handling resources with WUIC. Core resolvers are WuicPathResourceResolver and WuicVersionStrategy, but you can create additional implementations.
+
+```java
+@Bean
+    public SimpleUrlHandlerMapping handleWuicResources(final ServletContext servletContext,
+                                                       final ResourceUrlProvider resourceUrlProvider,
+                                                       final WuicFacade wuicFacade) {
+        final ResourceResolver versionResourceResolver = new VersionResourceResolver().addVersionStrategy(new WuicVersionStrategy(), "/**/*");
+        final ResourceResolver pathResourceResolver = new WuicPathResourceResolver(applicationContext.getBean(WuicFacade.class));
+        return new WuicHandlerMapping(applicationContext,
+                servletContext,
+                resourceUrlProvider,
+                wuicFacade,
+                Arrays.asList(versionResourceResolver, pathResourceResolver),
+                Collections.<ResourceTransformer>emptyList());
+    }
+```
+ 
+You can also override addResourceHandlers method to configure esolvers/transformers outside WUIC.
 ```java
     @Override
     public void addResourceHandlers(final ResourceHandlerRegistry registry) {
-        registry.addResourceHandler("/wuic/**")
+        final ResourceResolver myResolver = ...,
+        registry.addResourceHandler("/other/**")
                 .resourceChain(true)
-                .addResolver(new VersionResourceResolver().addVersionStrategy(new WuicVersionStrategy(), "/**/*"))
-                .addResolver(new WuicPathResourceResolver(applicationContext.getBean(WuicFacade.class)));
+                .addResolver(myResolver);
     }
 ```
 
