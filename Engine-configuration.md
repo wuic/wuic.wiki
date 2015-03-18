@@ -185,3 +185,44 @@ He is the list of all possible properties for each engine builder. Notes:
     <td>X</td>
   </tr>
 </table>
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Converter</b></td>
+  </tr>
+  <tr>
+    <td>Property key</td>
+    <td>Default value</td>
+    <td>TypeScriptConverter*</td>
+  </tr>
+
+  <tr>
+    <td>*engine.convert</td>
+    <td>true</td>
+    <td>X</td>
+  </tr>
+
+  <tr>
+    <td>*engine.useNodeJs</td>
+    <td>false</td>
+    <td>X</td>
+  </tr>
+
+  <tr>
+    <td>*engine.convert</td>
+    <td>true</td>
+    <td>X</td>
+  </tr>
+
+  <tr>
+    <td>*engine.ecmaScriptVersion</td>
+    <td>ES3</td>
+    <td>X</td>
+  </tr>
+
+  <tr>
+    <td>*engine.computeVersionAsynchronously</td>
+    <td>true</td>
+    <td>X</td>
+  </tr>
+</table>
