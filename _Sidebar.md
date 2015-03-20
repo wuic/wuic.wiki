@@ -6,6 +6,7 @@
  * [3°) Additional process](https://github.com/wuic/wuic/wiki/additional-process)
  * [4°) Sprite computation](https://github.com/wuic/wuic/wiki/sprite-computation)
  * [5°) Monitor changes](https://github.com/wuic/wuic/wiki/monitor-changes)
+ * [6°) Logging](https://github.com/wuic/wuic/wiki/Logging)
 
 ## More 5 minutes turoials
  * [Spring integration](https://github.com/wuic/wuic/wiki/Spring-Integration)
