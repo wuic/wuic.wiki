@@ -13,3 +13,8 @@ WUIC uses `slf4j` as logging facade, which allows you to plug any supported logg
 In addition WUIC provides special loggers using `TRACE` level:
 - `com.github.wuic.Logging.TIMER` will log all measured amount of time taken by process executions
 - `com.github.wuic.Logging.POLLING` will log all polling operations when you monitor nuts or configuration file
+
+As an example, a configuration with `spring-boot` could be:
+
+    logging.level.com.github.wuic.Logging.TIMER: TRACE
+    logging.level.com.github.wuic.Logging.POLLING: TRACE
