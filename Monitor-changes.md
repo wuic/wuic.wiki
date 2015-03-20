@@ -16,15 +16,10 @@ Every 10 seconds, WUIC checks if the file has been modified. If it is the case, 
 
 To specify a different location of wuic.xml file, you can use following init-param in web.xml:
 ```xml
-    <servlet>
-       <description>WUIC servlet</description>
-       <servlet-name>wuic</servlet-name>
-       <servlet-class>com.github.wuic.servlet.WuicServlet</servlet-class>
-        <init-param>
-            <param-name>c.g.w.wuicXmlPath</param-name>
-            <param-value>file:/my_app/wuic.xml</param-value>
-        </init-param>
-   </servlet>
+    <context-param>
+        <param-name>c.g.w.wuicXmlPath</param-name>
+        <param-value>file:/my_app/wuic.xml</param-value>
+    </context-param>
 ```
 
 ### Polling nuts
