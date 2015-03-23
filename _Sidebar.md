@@ -10,6 +10,7 @@
 
 ## More 5 minutes turoials
  * [Spring integration](https://github.com/wuic/wuic/wiki/Spring-Integration)
+ * [AngularJS integration](https://github.com/wuic/wuic/wiki/AngularJS-integration)
  * [Process at build time](https://github.com/wuic/wuic/wiki/Process-at-build-time)
  * [Filter HTML](https://github.com/wuic/wuic/wiki/filter-html)
 
