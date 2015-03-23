@@ -184,6 +184,18 @@ He is the list of all possible properties for each engine builder. Notes:
     <td>X</td>
     <td>X</td>
   </tr>
+  <tr>
+    <td>*engine.charset</td>
+    <td>UTF-8</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>*engine.wrapPattern</td>
+    <td>""</td>
+    <td></td>
+    <td>X</td>
+  </tr>
 </table>
 
 <table>
