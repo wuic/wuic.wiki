@@ -13,6 +13,7 @@
  * [AngularJS integration](https://github.com/wuic/wuic/wiki/AngularJS-integration)
  * [Process at build time](https://github.com/wuic/wuic/wiki/Process-at-build-time)
  * [Filter HTML](https://github.com/wuic/wuic/wiki/filter-html)
+ * [Natural templating and Angular](https://github.com/wuic/wuic/wiki/Natural-Templating-with-AngularJS)
 
 ## Advanced tutorials
  * [Define your own set of engines](https://github.com/wuic/wuic/wiki/Define-your-own-set-of-engines)
