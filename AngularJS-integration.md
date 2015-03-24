@@ -17,7 +17,7 @@ For example, imagine you have the following directory tree:
     |--app
        |--myFeature
           |--directive
-             `-- myTemplate.js
+             `-- myDirective.js
           |--template
              `-- myTemplate.html
 
@@ -25,7 +25,7 @@ myTemplate.html:
 ```html
     <h1>My Template  Title</h1>
 ```
-In you myTemplate.js file, you can refer myTemplate.html with an URL relative to your script location:
+In your myDirective.js file, you can refer myTemplate.html with an URL relative to your script location:
 ```javascript
     myModule.directive('myDirective', function() {
        return {
@@ -50,7 +50,3 @@ WUIC solves two issues:
 ### Best effort
 
 Note that in best effort mode, WUIC serves the content as fast as possible and just rewrite the template URL, without running inlining process.
-
-### Natural templating
-
-TODO
