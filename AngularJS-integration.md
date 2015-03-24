@@ -1,3 +1,7 @@
+### Feature
+
+WUIC provides out of the box an AngularJS support and optimize the templateUrl option by default! This topic gives you the details.
+
 ###  Writing your directives
 
 AngularJS is MV* framework which advises the use of custom directives. As described in [the documentation](https://docs.angularjs.org/guide/directive):
@@ -50,3 +54,7 @@ WUIC solves two issues:
 ### Best effort
 
 Note that in best effort mode, WUIC serves the content as fast as possible and just rewrite the template URL, without running inlining process.
+
+### Natural Templating
+
+If you want to mix natural templating and WUIC's AngularJS optimization feature, you must read [this important page](https://github.com/wuic/wuic/wiki/Natural-Templating-with-AngularJS).
