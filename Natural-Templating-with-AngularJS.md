@@ -1,6 +1,6 @@
 ### Purpose
 
-This part explain an important design consideration when you want to mix naturam templating, WUIC and AngularJS. In fact, WUIC read templateUrl option relatively to the script location declaring the directive, while in a pure HTML page, AngularJS will load it relatively to the page location. This chapter gives details about the workaround you can use to mix natural templating in development and server-side optimization in production.
+This part explain an important design consideration when you want to mix natural templating, WUIC and AngularJS. In fact, WUIC reads templateUrl option relatively to the script location declaring the directive, while in a pure HTML page, AngularJS loads it relatively to the page location. This chapter gives details about the workaround you can use to mix natural templating in development and server-side WUIC optimization in production.
 
 ### Design
 
@@ -42,7 +42,7 @@ So if you want to see your template optimized, you should write your directive l
     });
 ```
 
-The problem is that your template won't work when you display your page without filtering it with WUIC. In fact, because the URL is relative to the page location, the browser will try to load '/app/../template/myTemplate.html', which does not exists! The solution is to provide a function which takes in parameter the relative URL and computes the correct absolute path like WUIC does. This can't be done without a function which returns the location of the current executed script. You can bind it to the declared module:
+The problem is that your template won't work when you display your page without filtering it with WUIC. In fact, because the URL is relative to the page location, the browser will try to load '/app/../template/myTemplate.html', which does not exists! The solution is to provide a function which takes in parameter the relative URL and computes the correct absolute path like WUIC does. This could be done with a function returning the location of the current executed script. You can bind this function to the declared module:
 
 ```javascript
 var myModule = angular.modue('myModule');
@@ -81,13 +81,12 @@ Then in your myDirective.js file, you can use this function like that:
        });
 ```
 
-1. We declare the AngularJS constant which will keep the script location.
-2. We inject the constant.
+1. We declare the AngularJS constant which to keep the script location.
+2. We inject the constant into the directive.
 3. The constant is an object providing a getChild function.
-4. We use the getChild function to get the absolute URL.
+4. We use the getChild function to get the correct absolute URL.
 
 The last thing we have to do is to configure WUIC to not extract getChild(...) as an URL and instead ignore the wrapping function. This could be done by configuring the 'JavascriptInspectorEngine' in your wuic.xml file:
-
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -102,3 +101,5 @@ The last thing we have to do is to configure WUIC to not extract getChild(...) a
     </engine-builders>
 </wuic>
 ```
+
+That's it! you can now develop without any server deployment and then let WUIC optimize your scripts in production!
