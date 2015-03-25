@@ -39,6 +39,8 @@ When WUIC transforms the HTML page, it replaces the initial referenced typescrip
 <script src="/wuic/56321344/myWorkflow/aggregate.ts.js"></script>
 ```
 
+WUIC also serves a sourcemap file referenced in the compiled javascript.
+
 ### Crossplatform configuration ###
 
 By default, you don't need to install Node.JS to compile your typescript source files with WUIC. The extension takes advantage from the [tsc wrapper project](https://www.npmjs.com/package/typescript-compiler), which is run with [trireme](https://github.com/apigee/trireme), a Node.JS compatibility layer for the JVM.
