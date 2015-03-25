@@ -14,6 +14,7 @@
  * [Process at build time](https://github.com/wuic/wuic/wiki/Process-at-build-time)
  * [Filter HTML](https://github.com/wuic/wuic/wiki/filter-html)
  * [Natural templating and Angular](https://github.com/wuic/wuic/wiki/Natural-Templating-with-AngularJS)
+ * [Typescript compilation](https://github.com/wuic/wuic/wiki/Typescript-integration)
 
 ## Advanced tutorials
  * [Define your own set of engines](https://github.com/wuic/wuic/wiki/Define-your-own-set-of-engines)
