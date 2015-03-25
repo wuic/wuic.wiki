@@ -28,9 +28,16 @@ Then, you can write your HTML page by referencing your scripts:
 
 ```html
 <script src="greeter.ts"></script>
+<script src="use.greeter.ts"></script>
 ```
 
 Then you can just include the HTML page in the WUIC process, for instance [by declaring it in your wuic.xml](https://github.com/wuic/wuic/wiki/Understanding-wuic.xml) file or just [filtering it with the servlet filter](https://github.com/wuic/wuic/wiki/filter-html).
+
+When WUIC transforms the HTML page, it replaces the initial referenced typescript file by the compiled javascript file:
+
+```html
+<script src="/wuic/56321344/myWorkflow/aggregate.ts.js"></script>
+```
 
 ### Crossplatform configuration ###
 
