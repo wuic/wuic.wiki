@@ -234,7 +234,7 @@ Note :
 
   <tr>
     <td>*fixedVersionNumber</td>
-    <td>""</td>
+    <td>null</td>
     <td>X</td>
     <td>X</td>
     <td>X</td>
