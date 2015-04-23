@@ -231,6 +231,20 @@ Note :
     <td>X</td>
     <td>X</td>
   </tr>
+
+  <tr>
+    <td>*fixedVersionNumber</td>
+    <td>""</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
 </table>
 
 (*) The default part for the basePath is actually the root path of the underlying protocol. It could C:\ for a disk DAO running on windows or the absolute path of the deployment directory for the webapp DAO.
