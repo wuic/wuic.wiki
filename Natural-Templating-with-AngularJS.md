@@ -97,7 +97,7 @@ The last thing we have to do is to configure WUIC to not extract getChild(...) a
             <properties>
                 <property key="c.g.wuic.engine.wrapPattern">getChild(%s)</property>
             </properties>
-        </engine-builder>>
+        </engine-builder>
     </engine-builders>
 </wuic>
 ```
