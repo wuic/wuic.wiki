@@ -1,3 +1,5 @@
+<b style="color:red">WE ARE MIGRATING THE DOCUMENTATION [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 ### Prerequities
 
 You need to install first:
