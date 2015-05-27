@@ -1,3 +1,5 @@
+<b style="color:red">WE ARE MIGRATING THE DOCUMENTATION [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 ### Applying sprites best practice
 
 You can easily apply your sprites in [css](http://www.w3schools.com/css/css_image_sprites.asp). However, combining your images takes time. This tutorial shows how WUIC help developers to generate sprites.
