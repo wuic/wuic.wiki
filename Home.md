@@ -1,3 +1,5 @@
+<b style="color:red">WE ARE MIGRATING THE DOCUMENTATION [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 ### How to read this wiki
 
 This wiki provides the information you need for several use cases. Before indicating the specific pages to read regarding your profile, you may take a look at the [website](http://wuic.github.io/) for a general introduction ;)
