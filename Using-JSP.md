@@ -1,3 +1,5 @@
+<b style="color:red">WE ARE MIGRATING THE DOCUMENTATION [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 ### Use the maven dependency
 
 You need to add the following dependency in your pom.xml to enable the JSP support:
