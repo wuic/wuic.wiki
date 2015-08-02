@@ -1,3 +1,5 @@
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 ### Purpose
 
 Organizing, processing and serving web assets is related to a lot of technical considerations and settings.
