@@ -1,3 +1,5 @@
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 ### Purpose
 
 When your frameworks stack does not provide a template engine or tag support, you can't take control over the HTML generation to serve nuts provided by WUIC. In that case, WUIC provides the capability to parse HTML, extract script, process their content and replace location in the code.
