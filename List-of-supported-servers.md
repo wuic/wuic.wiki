@@ -1,3 +1,5 @@
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 If the version appears explicitly, it means that WUIC has been tested under it. Otherwise, the version has not been tested yet.
 
 <table>
