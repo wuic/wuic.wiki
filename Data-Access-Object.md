@@ -1,3 +1,5 @@
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 There are several ways to access resources:
 - inside your webapp (Classpath, WAR, RequestDispatcher)
 - or outside (FTP, HTTP, SSH, etc)
