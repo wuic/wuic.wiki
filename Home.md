@@ -1,4 +1,4 @@
-<b style="color:red">WE ARE MIGRATING THE DOCUMENTATION [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+<b style="color:red">THE DOCUMENTATION IS [HERE] NOW (http://wuic.github.io/wuic-documentation.html)</b>
 
 ### How to read this wiki
 
