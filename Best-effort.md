@@ -1,3 +1,5 @@
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 By default, any engine that is able to cache process result executes the entire workflow when the desired resources are not in the cache. This operation could takes time for the first user that retrieves its page. You can consider that it won't be a problem since only the first user will be concerned. However, WUIC can do its best effort to deliver a response faster by applying synchronously only the mandatory operations.
 
 You can enable this feature like that on your cache engine:
