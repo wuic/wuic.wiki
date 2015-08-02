@@ -1,3 +1,5 @@
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 ### Spring resource handling
 
 Spring 4.1 exposes a [pluggable API](http://spring.io/blog/2014/07/24/spring-framework-4-1-handling-static-web-resources) allowing to specify custom web resources resolution and transformation. WUIC provides an extension that comes with:
