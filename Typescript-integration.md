@@ -1,3 +1,5 @@
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 ### The tsc command ###
 
 Typescript could be installed in several ways. If you are a Node.JS user, then you will be able to compile your source files with the 'tsc' command:
