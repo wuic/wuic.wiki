@@ -1,3 +1,5 @@
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 #### Choose the right tool
 
 WUIC provides several features to optimize your statics. Choosing the right feature is important because they will have a different impact on your application in terms of:
