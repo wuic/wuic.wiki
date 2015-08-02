@@ -1,3 +1,5 @@
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 <b>Note:</b> for deep understanding of wuic.xml file purpose, you should take a look at the [WUIC configuration design](https://github.com/wuic/wuic/wiki/Configuration-structure).
 
 The table bellow describes each tag and their hierarchy in the wuic.xml file :
