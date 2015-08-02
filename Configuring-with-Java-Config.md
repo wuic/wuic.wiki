@@ -1,3 +1,5 @@
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 ### Purpose
 
 WUIC could be integrated without necessarily use the XML configuration API. All XML configuration points are directly provided by a Java API which could be preferred in several use cases, especially for frameworks that want integrate WUIC.
