@@ -1,3 +1,5 @@
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 Engines could be configured with specific properties used to define an engine builder. In XML, this looks like this :
 
 ```xml
