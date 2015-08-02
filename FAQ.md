@@ -1,3 +1,5 @@
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 #### Common ####
 * [What is the version of the JDK to use ?](https://github.com/wuic/wuic/wiki/FAQ#wiki-what-is-the-version-of-the-jdk-to-use-)
 * [What about performances ?](https://github.com/wuic/wuic/wiki/FAQ#wiki-what-about-performances-)
