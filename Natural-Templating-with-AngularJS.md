@@ -1,3 +1,5 @@
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 ### Purpose
 
 This part explain an important design consideration when you want to mix natural templating, WUIC and AngularJS. In fact, WUIC reads templateUrl option relatively to the script location declaring the directive, while in a pure HTML page, AngularJS loads it relatively to the page location. This chapter gives details about the workaround you can use to mix natural templating in development and server-side WUIC optimization in production.
