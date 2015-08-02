@@ -1,3 +1,5 @@
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+
 ### Feature
 
 WUIC provides out of the box an AngularJS support and optimize the templateUrl option by default! This topic gives you the details.
