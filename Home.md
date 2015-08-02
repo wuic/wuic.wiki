@@ -1,4 +1,4 @@
-<b style="color:red">THE DOCUMENTATION IS NOW [HERE](http://wuic.github.io/wuic-documentation.html)</b>
+<b style="color:red">THE DOCUMENTATION IS NOW UP TO DATE [HERE](http://wuic.github.io/wuic-documentation.html)</b>
 
 ### How to read this wiki
 
